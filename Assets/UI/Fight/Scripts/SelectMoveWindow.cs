@@ -32,6 +32,12 @@ public class SelectMoveWindow : MonoBehaviour
     public event Action<Target>             TargetSelectionChanged;
     private readonly List<TargetRowUI>      TargetRows = new List<TargetRowUI>();
 
+
+    public void ConfigureFightWindowForFighter(Fighter fighter)
+    {
+        
+    }
+
     public void ConfigureSelectMovePanelForFighter(Fighter fighter)
     {
         SelectedFighter = fighter;

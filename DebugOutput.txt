@@ -10,8 +10,7 @@ Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
 ###################################################################
 ###################################################################
 
-Orc uses Lightning Cloak against all members of team 1!
-
+Orc uses Lightning Cloak against Water Witch!
 
 
 
@@ -19,7 +18,7 @@ Round 2
 
 Orc  +  Water Witch  vs  Katerina
 
-Orc   Overall: 8.515  Health: 100  Mana: 90  Health Co = 1  PowerUps: Lightning Cloak
+Orc   Overall: 7.84  Health: 100  Mana: 90  Health Co = 1
 Water Witch   Overall: 8.445  Health: 100  Mana: 220  Health Co = 1  PowerUps: Lightning Cloak
 
 Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
