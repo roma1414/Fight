@@ -1,25 +1,43 @@
 Round 1
 
-Orc  +  Water Witch  vs  Katerina
+Orc  +  Water Witch  +  Paladin  vs  Katerina  +  Necromancer  +  Fire Mage
 
 Orc   Overall: 7.88  Health: 100  Mana: 100  Health Co = 1
 Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
 Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
+Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Orc uses Berserker Rage!
-
+Orc uses Slash against Katerina!
+It misses Katerina!
+Katerina uses Double Slash against Orc!
+Orc deflects it!
+Necromancer uses Drain Health against Orc!
+It hits Orc and absorbs 17 health!
+Paladin uses Holy Blade against Katerina!
+It misses Katerina!
+Water Witch uses Water Dragon against Katerina!
+Katerina blocks it with Hurricane Wall!
+Fire Mage uses Fire Storm against Team 1!
+It hits Orc and does 34 damage!
+Water Witch blocks it with Tsunami Wall!
+Paladin blocks it with Holy Shield!
 
 
 Round 2
 
-Orc  +  Water Witch  vs  Katerina
+Orc  +  Water Witch  +  Paladin  vs  Katerina  +  Necromancer  +  Fire Mage
 
-Orc   Overall: 8.56  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
-Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+Orc   Overall: 7.367375  Health: 49  Mana: 98  Health Co = 0.93125
+Water Witch   Overall: 7.823  Health: 100  Mana: 157  Health Co = 1
+Paladin   Overall: 7.316  Health: 100  Mana: 114  Health Co = 1
 
-Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
+Katerina   Overall: 8.63  Health: 100  Mana: 196  Health Co = 1
+Necromancer   Overall: 8.308  Health: 100  Mana: 202  Health Co = 1
+Fire Mage   Overall: 8.03  Health: 100  Mana: 180  Health Co = 1
 
