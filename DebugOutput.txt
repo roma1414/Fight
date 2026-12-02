@@ -10,7 +10,7 @@ Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
 ###################################################################
 ###################################################################
 
-Orc uses Lightning Cloak against Water Witch!
+Orc uses Berserker Rage!
 
 
 
@@ -18,8 +18,8 @@ Round 2
 
 Orc  +  Water Witch  vs  Katerina
 
-Orc   Overall: 7.84  Health: 100  Mana: 90  Health Co = 1
-Water Witch   Overall: 8.445  Health: 100  Mana: 220  Health Co = 1  PowerUps: Lightning Cloak
+Orc   Overall: 8.56  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
+Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
 Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
 

@@ -38,7 +38,8 @@ public class DynamicWindow : MonoBehaviour
                                             SpawnedBuffImages = new List<Image>();
                                             /*SpawnedFighterImages = new List<Image>(), SpawnedTargetAttackImages = new List<Image>(),
                                             SpawnedTargetDefenseImages = new List<Image>();*/
-    private List<FighterPanelData>          FighterPanels = new List<FighterPanelData>();
+    [System.NonSerialized]
+    public List<FighterPanelData>           FighterPanels = new List<FighterPanelData>();
     private Coroutine                       TalkingCoroutine, MotionCoroutine, HitCoroutine;
     private List<Coroutine>                 AttackCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>(),
                                             FighterPanelCoroutines = new List<Coroutine>();
@@ -1818,7 +1819,7 @@ public class DynamicWindow : MonoBehaviour
         Destroy(panel);
     }
 
-    private IEnumerator PlayStatus(Image image, AnimationData animation, int startingIndex)
+    public IEnumerator PlayStatus(Image image, AnimationData animation, int startingIndex)
     {
         image.enabled = false;
 
@@ -1850,6 +1851,41 @@ public class DynamicWindow : MonoBehaviour
     public void ResumeAttacks()
     {
         AttacksPaused = false;
+    }
+
+    private void SpawnFighterPanelBuff(FighterPanelData fighterPanelData, Move move)
+    {
+        AnimationData animation = move.GetLoopAnimationData();
+        if (animation == null ||
+            animation.GetFrames() == null ||
+            animation.GetFrames().Length == 0 ||
+            animation.GetFramesPerSecond() <= 0f)
+        {
+            return;
+        }
+
+        GameObject panel = fighterPanelData.GetFighterPanel();
+        if (panel == null)
+        {
+            return;
+        }
+
+        RectTransform buffsContainer = panel.transform.Find("BuffsContainer") as RectTransform;
+        if (buffsContainer == null || BuffPrefab == null)
+        {
+            Debug.LogError($"Cannot display PowerUps on {panel.name}: BuffsContainer or BuffPrefab is missing.", panel);
+            return;
+        }
+
+        buffsContainer.gameObject.SetActive(true);
+        Image image = Instantiate(BuffPrefab, buffsContainer, false);
+        // Keep the effect aligned with containers that use a top pivot (statements).
+        image.rectTransform.pivot = buffsContainer.pivot;
+        image.raycastTarget = false;
+        SpawnedBuffImages.Add(image);
+
+        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation, 0));
+        FighterPanelCoroutines.Add(coroutine);
     }
 
     public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab)
@@ -1952,41 +1988,6 @@ public class DynamicWindow : MonoBehaviour
                 SpawnFighterPanelBuff(fighterPanelData, powerUp.GetPowerUpMove());
             }
         }
-    }
-
-    private void SpawnFighterPanelBuff(FighterPanelData fighterPanelData, Move move)
-    {
-        AnimationData animation = move.GetLoopAnimationData();
-        if (animation == null ||
-            animation.GetFrames() == null ||
-            animation.GetFrames().Length == 0 ||
-            animation.GetFramesPerSecond() <= 0f)
-        {
-            return;
-        }
-
-        GameObject panel = fighterPanelData.GetFighterPanel();
-        if (panel == null)
-        {
-            return;
-        }
-
-        RectTransform buffsContainer = panel.transform.Find("BuffsContainer") as RectTransform;
-        if (buffsContainer == null || BuffPrefab == null)
-        {
-            Debug.LogError($"Cannot display PowerUps on {panel.name}: BuffsContainer or BuffPrefab is missing.", panel);
-            return;
-        }
-
-        buffsContainer.gameObject.SetActive(true);
-        Image image = Instantiate(BuffPrefab, buffsContainer, false);
-        // Keep the effect aligned with containers that use a top pivot (statements).
-        image.rectTransform.pivot = buffsContainer.pivot;
-        image.raycastTarget = false;
-        SpawnedBuffImages.Add(image);
-
-        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation, 0));
-        FighterPanelCoroutines.Add(coroutine);
     }
 
     private void StartHit(Image image)

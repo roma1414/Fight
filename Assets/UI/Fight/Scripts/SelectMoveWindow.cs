@@ -9,33 +9,71 @@ using System.Linq;
 
 public class SelectMoveWindow : MonoBehaviour
 {
-    [SerializeField] private Fight          Fight;
-    [SerializeField] private Fighter        SelectedFighter;
-    [SerializeField] private TMP_Text       NameText, RoundText, HealthText, ManaText, OverallText;
-    [SerializeField] private ToggleGroup    BottomTabs, TopTabs;
-    [SerializeField] private RectTransform  MovesContent;
-    [SerializeField] private MoveRowUI      MoveRowPrefab;
-    [SerializeField] private RectTransform  TargetsContent;
-    [SerializeField] private TargetRowUI    TargetRowPrefab;
-    [SerializeField] private Image          SelectMoveBackground, Portrait;
-    [SerializeField] private FightersInfoPanel FightersInfoPanel;
-    private bool                            SortDescending = true;
-    private bool                            Advance = false;
-    private List<Move>                      Moves = new List<Move>();
-    private MoveRowUI                       SelectedMoveRow;
-    public Move                             SelectedMove { get; private set; }
-    public event Action<Move>               MoveSelectionChanged;
-    private readonly List<MoveRowUI>        MoveRows = new List<MoveRowUI>();
-    private TargetRowUI                     SelectedTargetRow;
-    public Target                           SelectedTarget { get; private set; }
-    private List<Target>                    Targets = new List<Target>();
-    public event Action<Target>             TargetSelectionChanged;
-    private readonly List<TargetRowUI>      TargetRows = new List<TargetRowUI>();
+    [SerializeField] private Fight              Fight;
+    [SerializeField] private Fighter            SelectedFighter;
+    [SerializeField] private TMP_Text           NameText, RoundText, HealthText, ManaText, OverallText;
+    [SerializeField] private ToggleGroup        BottomTabs, TopTabs;
+    [SerializeField] private RectTransform      MovesContent;
+    [SerializeField] private MoveRowUI          MoveRowPrefab;
+    [SerializeField] private RectTransform      TargetsContent;
+    [SerializeField] private TargetRowUI        TargetRowPrefab;
+    [SerializeField] private Image              Portrait, FighterCloseBackground, BuffPrefab;
+    [SerializeField] private FightersInfoPanel  FightersInfoPanel;
+    [SerializeField] private GameObject         FighterCloseFighterPanel, FighterClosePanel;
+    [SerializeField] private Animator           FighterCloseAnimator;
+    [SerializeField] private List<string>       FighterCloseAnimations;
+    private bool                                SortDescending = true;
+    private bool                                Advance = false;
+    private List<Move>                          Moves = new List<Move>();
+    private MoveRowUI                           SelectedMoveRow;
+    public Move                                 SelectedMove { get; private set; }
+    public event Action<Move>                   MoveSelectionChanged;
+    private readonly List<MoveRowUI>            MoveRows = new List<MoveRowUI>();
+    private TargetRowUI                         SelectedTargetRow;
+    public Target                               SelectedTarget { get; private set; }
+    private List<Target>                        Targets = new List<Target>();
+    public event Action<Target>                 TargetSelectionChanged;
+    private readonly List<TargetRowUI>          TargetRows = new List<TargetRowUI>();
+    private List<FighterPanelData>              FighterPanels = new List<FighterPanelData>();
+    private List<Image>                         SpawnedBuffImages = new List<Image>();
+    private List<Coroutine>                     FighterPanelCoroutines = new List<Coroutine>();
+    private int                                 PreviousFighterCloseAnimation = -1;
+    public const float                          FIGHTER_CLOSE_X_ZERO_POINT = -256f;
+    public const float                          FIGHTER_CLOSE_BACKGROUND_MAX_OFFSET = -4284f;
 
 
-    public void ConfigureFightWindowForFighter(Fighter fighter)
+    public void ConfigureFighterClose(Fighter fighter)
     {
-        
+        int team = fighter.GetTeam();
+        FighterCloseBackground.sprite = Fight.GetMapArt().GetBackground(team);
+
+        List<Fighter> teamList = Fight.GetTeamList(team);
+        int teamSize = teamList.Count;
+        float offsetPerFighter = 0f;
+        if (teamSize > 1)
+        {
+            offsetPerFighter = (FIGHTER_CLOSE_BACKGROUND_MAX_OFFSET - FIGHTER_CLOSE_X_ZERO_POINT) / (teamSize - 1);
+        }
+        int fighterTeamIndex = teamList.IndexOf(fighter);
+        float offset = FIGHTER_CLOSE_X_ZERO_POINT + offsetPerFighter * fighterTeamIndex;
+
+        Vector2 position = FighterCloseBackground.rectTransform.anchoredPosition;
+        position.x = offset;
+        FighterCloseBackground.rectTransform.anchoredPosition = position;
+
+        Image fighterImage = FighterCloseFighterPanel.transform.Find("Fighter").GetComponent<Image>();
+        fighterImage.sprite = null;
+        Sprite fighterSprite = fighter.GetArt().GetBody();
+        if (fighterSprite != null)
+        {
+            fighterImage.sprite = fighterSprite;
+        }
+        else
+        {
+            Debug.LogError($"Error! Fighter {fighter.GetName()} has no body sprite in ConfigureFightWindowForAttacker!");
+        }
+        FighterPanelData fighterPanelData = new FighterPanelData(fighter, FighterCloseFighterPanel, null);
+        FighterPanels.Add(fighterPanelData);
     }
 
     public void ConfigureSelectMovePanelForFighter(Fighter fighter)
@@ -63,6 +101,47 @@ public class SelectMoveWindow : MonoBehaviour
         OnBottomTabClickEvent(selectedBottomTab.name);
     }
 
+    public IEnumerator DisplayFighterClose(Fighter fighter)
+    {
+        HidePanels();
+        ConfigureFighterClose(fighter);
+        FighterClosePanel.SetActive(true);
+        string animation = GetFighterCloseAnimation();
+        FighterCloseAnimator.Play(animation, 0, 0f);
+        StartFighterPanelStatuses();
+
+        yield return new WaitForSeconds(3f);
+    }
+
+    public string GetFighterCloseAnimation()
+    {
+        string animation = "";
+        if (FighterCloseAnimations.Count == 0)
+        {
+            return animation;
+        }
+
+        List<string> possibleAnimations = new List<string>();
+        for (int i = 0; i < FighterCloseAnimations.Count; i++)
+        {
+            if (i != PreviousFighterCloseAnimation)
+            {
+                possibleAnimations.Add(FighterCloseAnimations[i]);
+            }
+        }
+
+        if (possibleAnimations.Count > 0)
+        {
+            int index = UnityEngine.Random.Range(0, possibleAnimations.Count);
+            animation = possibleAnimations[index];
+            PreviousFighterCloseAnimation = FighterCloseAnimations.IndexOf(animation);
+            
+            return animation;
+        }
+
+        return FighterCloseAnimations[0];
+    }
+
     public List<Move> GetPossibleMoves(Enums.MoveType moveType)
     {
         List<Move> moves = SelectedFighter.GetMoves(moveType);
@@ -86,6 +165,7 @@ public class SelectMoveWindow : MonoBehaviour
         ConfigureSelectMovePanelForFighter(fighter);
 
         Advance = false;
+        yield return DisplayFighterClose(fighter);
         yield return WaitForSelection();
 
         MoveEvent moveEvent = new MoveEvent();
@@ -134,6 +214,14 @@ public class SelectMoveWindow : MonoBehaviour
         }
 
         onMoveEventSelected(moveEvent);
+    }
+
+    public void HidePanels()
+    {
+        StopFighterPanelStatuses();
+        FighterClosePanel.SetActive(false);
+
+        FighterPanels.Clear();
     }
 
     public void OnAdvanceClickEvent()
@@ -354,6 +442,35 @@ public class SelectMoveWindow : MonoBehaviour
         //MoveSelectionChanged(MovesListView.selectedItems);
     }
 
+    public IEnumerator PlayStatus(Image image, AnimationData animation, int startingIndex)
+    {
+        image.enabled = false;
+
+        Sprite[] frames = animation.GetFrames();
+        float frameDuration = 1f / animation.GetFramesPerSecond();
+
+        int index = startingIndex;
+        while (index < frames.Length)
+        {
+            image.sprite = frames[index];
+            image.enabled = true;
+
+            yield return WaitForAttack(frameDuration);
+
+            if (index == frames.Length - 1)
+            {
+                index = 0;
+            }
+            else
+            {
+                index++;
+            }
+        }
+
+        image.sprite = null;
+        image.enabled = false;
+    }
+
     public void PopulateMoves(IEnumerable<Move> moves)
     {
         SelectedMoveRow = null;
@@ -521,9 +638,85 @@ public class SelectMoveWindow : MonoBehaviour
         PopulateMoves(Moves);
     }
 
-    void Start()
+    private void SpawnFighterPanelBuff(FighterPanelData fighterPanelData, Move move)
     {
-        
+        AnimationData animation = move.GetLoopAnimationData();
+        if (animation == null ||
+            animation.GetFrames() == null ||
+            animation.GetFrames().Length == 0 ||
+            animation.GetFramesPerSecond() <= 0f)
+        {
+            return;
+        }
+
+        GameObject panel = fighterPanelData.GetFighterPanel();
+        if (panel == null)
+        {
+            return;
+        }
+
+        RectTransform buffsContainer = panel.transform.Find("BuffsContainer") as RectTransform;
+        if (buffsContainer == null || BuffPrefab == null)
+        {
+            Debug.LogError($"Cannot display PowerUps on {panel.name}: BuffsContainer or BuffPrefab is missing.", panel);
+            return;
+        }
+
+        buffsContainer.gameObject.SetActive(true);
+        Image image = Instantiate(BuffPrefab, buffsContainer, false);
+        // Keep the effect aligned with containers that use a top pivot (statements).
+        image.rectTransform.pivot = buffsContainer.pivot;
+        image.raycastTarget = false;
+        SpawnedBuffImages.Add(image);
+
+        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation, 0));
+        FighterPanelCoroutines.Add(coroutine);
+    }
+
+    public void StartFighterPanelStatuses()
+    {
+        StopFighterPanelStatuses();
+
+        foreach (FighterPanelData fighterPanelData in FighterPanels)
+        {
+            foreach (PowerUp powerUp in fighterPanelData.GetFighter().GetPowerUps())
+            {
+                SpawnFighterPanelBuff(fighterPanelData, powerUp.GetPowerUpMove());
+            }
+        }
+    }
+
+    public void StopFighterPanelStatuses()
+    {
+        foreach (Coroutine coroutine in FighterPanelCoroutines)
+        {
+            StopCoroutine(coroutine);
+        }
+
+        FighterPanelCoroutines.Clear();
+
+        foreach (Image image in SpawnedBuffImages)
+        {
+            if (image != null)
+            {
+                image.gameObject.SetActive(false);
+                Destroy(image.gameObject);
+            }
+        }
+
+        SpawnedBuffImages.Clear();
+    }
+
+    private IEnumerator WaitForAttack(float seconds)
+    {
+        float remaining = seconds;
+
+        while (remaining > 0f)
+        {
+            yield return null;
+
+            remaining -= Time.deltaTime;
+        }
     }
 
     public IEnumerator WaitForSelection()
