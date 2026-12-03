@@ -2764,6 +2764,8 @@ public class Fight : MonoBehaviour
             moveEvents.Add(moveEvent);
         }
 
+        SelectMoveWindow.StopFighterDisplayAnimations();
+
         mWriter.WriteLine("###################################################################");
         mWriter.WriteLine("###################################################################\n");
 

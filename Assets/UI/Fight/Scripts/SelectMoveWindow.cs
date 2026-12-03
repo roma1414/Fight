@@ -37,6 +37,7 @@ public class SelectMoveWindow : MonoBehaviour
     private List<FighterPanelData>              FighterPanels = new List<FighterPanelData>();
     private List<Image>                         SpawnedBuffImages = new List<Image>();
     private List<Coroutine>                     FighterPanelCoroutines = new List<Coroutine>();
+    private Coroutine                           FighterDisplayCoroutine;
     private int                                 PreviousFighterCloseAnimation = -1, PreviousFighterBodyAnimation = -1;
     public const float                          FIGHTER_CLOSE_X_ZERO_POINT = -128f;
     public const float                          FIGHTER_CLOSE_BACKGROUND_MAX_OFFSET = -4500;
@@ -161,6 +162,48 @@ public class SelectMoveWindow : MonoBehaviour
         yield return new WaitForSeconds(3f);
     }
 
+    private IEnumerator DisplayFightersWhileSelectingMoves()
+    {
+        Fighter previousFighter = null;
+
+        while (true)
+        {
+            List<Fighter> possibleFighters = Fight.GetFighters()
+                .Where(fighter => fighter != previousFighter && fighter.CheckIfAlive())
+                .ToList();
+
+            // There may be no other living fighter to display.
+            if (possibleFighters.Count == 0)
+            {
+                FighterDisplayCoroutine = null;
+                yield break;
+            }
+
+            Fighter fighterToDisplay = possibleFighters[UnityEngine.Random.Range(0, possibleFighters.Count)];
+            previousFighter = fighterToDisplay;
+
+            if (UnityEngine.Random.Range(0, 2) == 0)
+            {
+                yield return DisplayFighterBody(fighterToDisplay);
+            }
+            else
+            {
+                yield return DisplayFighterClose(fighterToDisplay);
+            }
+        }
+    }
+
+    public void StopFighterDisplayAnimations()
+    {
+        if (FighterDisplayCoroutine != null)
+        {
+            StopCoroutine(FighterDisplayCoroutine);
+            FighterDisplayCoroutine = null;
+        }
+
+        HidePanels();
+    }
+
     public string GetFighterBodyAnimation()
     {
         string animation = "";
@@ -242,7 +285,11 @@ public class SelectMoveWindow : MonoBehaviour
         ConfigureSelectMovePanelForFighter(fighter);
 
         Advance = false;
-        yield return DisplayFighterBody(fighter);
+        if (FighterDisplayCoroutine == null)
+        {
+            FighterDisplayCoroutine = StartCoroutine(DisplayFightersWhileSelectingMoves());
+        }
+
         yield return WaitForSelection();
 
         MoveEvent moveEvent = new MoveEvent();
@@ -297,6 +344,7 @@ public class SelectMoveWindow : MonoBehaviour
     {
         StopFighterPanelStatuses();
         FighterClosePanel.SetActive(false);
+        FighterBodyPanel.SetActive(false);
 
         FighterPanels.Clear();
     }
@@ -323,6 +371,7 @@ public class SelectMoveWindow : MonoBehaviour
     private void OnDisable()
     {
         MoveSelectionChanged -= OnMoveSelected;
+        StopFighterDisplayAnimations();
     }
 
     private void OnEnable()
