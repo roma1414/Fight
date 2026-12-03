@@ -147,7 +147,7 @@ public class SelectMoveWindow : MonoBehaviour
         FighterBodyAnimator.Play(animation, 0, 0f);
         StartFighterPanelStatuses();
 
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSeconds(4f);
     }
 
     public IEnumerator DisplayFighterClose(Fighter fighter)
@@ -159,7 +159,7 @@ public class SelectMoveWindow : MonoBehaviour
         FighterCloseAnimator.Play(animation, 0, 0f);
         StartFighterPanelStatuses();
 
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSeconds(4f);
     }
 
     private IEnumerator DisplayFightersWhileSelectingMoves()
