@@ -17,11 +17,11 @@ public class SelectMoveWindow : MonoBehaviour
     [SerializeField] private MoveRowUI          MoveRowPrefab;
     [SerializeField] private RectTransform      TargetsContent;
     [SerializeField] private TargetRowUI        TargetRowPrefab;
-    [SerializeField] private Image              Portrait, FighterCloseBackground, BuffPrefab;
+    [SerializeField] private Image              Portrait, FighterCloseBackground, BuffPrefab, FighterBodyBackground;
     [SerializeField] private FightersInfoPanel  FightersInfoPanel;
-    [SerializeField] private GameObject         FighterCloseFighterPanel, FighterClosePanel;
-    [SerializeField] private Animator           FighterCloseAnimator;
-    [SerializeField] private List<string>       FighterCloseAnimations;
+    [SerializeField] private GameObject         FighterCloseFighterPanel, FighterClosePanel, FighterBodyPanel, FighterBodyFighterPanel;
+    [SerializeField] private Animator           FighterCloseAnimator, FighterBodyAnimator;
+    [SerializeField] private List<string>       FighterCloseAnimations, FighterBodyAnimations;
     private bool                                SortDescending = true;
     private bool                                Advance = false;
     private List<Move>                          Moves = new List<Move>();
@@ -37,10 +37,46 @@ public class SelectMoveWindow : MonoBehaviour
     private List<FighterPanelData>              FighterPanels = new List<FighterPanelData>();
     private List<Image>                         SpawnedBuffImages = new List<Image>();
     private List<Coroutine>                     FighterPanelCoroutines = new List<Coroutine>();
-    private int                                 PreviousFighterCloseAnimation = -1;
-    public const float                          FIGHTER_CLOSE_X_ZERO_POINT = -256f;
-    public const float                          FIGHTER_CLOSE_BACKGROUND_MAX_OFFSET = -4284f;
+    private int                                 PreviousFighterCloseAnimation = -1, PreviousFighterBodyAnimation = -1;
+    public const float                          FIGHTER_CLOSE_X_ZERO_POINT = -128f;
+    public const float                          FIGHTER_CLOSE_BACKGROUND_MAX_OFFSET = -4500;
+    public const float                          FIGHTER_BODY_X_ZERO_POINT = -128f;
+    public const float                          FIGHTER_BODY_BACKGROUND_MAX_OFFSET = -1300f;
 
+
+    public void ConfigureFighterBody(Fighter fighter)
+    {
+        int team = fighter.GetTeam();
+        FighterBodyBackground.sprite = Fight.GetMapArt().GetBackground(team);
+
+        List<Fighter> teamList = Fight.GetTeamList(team);
+        int teamSize = teamList.Count;
+        float offsetPerFighter = 0f;
+        if (teamSize > 1)
+        {
+            offsetPerFighter = (FIGHTER_BODY_BACKGROUND_MAX_OFFSET - FIGHTER_BODY_X_ZERO_POINT) / (teamSize - 1);
+        }
+        int fighterTeamIndex = teamList.IndexOf(fighter);
+        float offset = FIGHTER_BODY_X_ZERO_POINT + offsetPerFighter * fighterTeamIndex;
+
+        Vector2 position = FighterBodyBackground.rectTransform.anchoredPosition;
+        position.x = offset;
+        FighterBodyBackground.rectTransform.anchoredPosition = position;
+
+        Image fighterImage = FighterBodyFighterPanel.transform.Find("Fighter").GetComponent<Image>();
+        fighterImage.sprite = null;
+        Sprite fighterSprite = fighter.GetArt().GetBody();
+        if (fighterSprite != null)
+        {
+            fighterImage.sprite = fighterSprite;
+        }
+        else
+        {
+            Debug.LogError($"Error! Fighter {fighter.GetName()} has no body sprite in ConfigureFighterBody!");
+        }
+        FighterPanelData fighterPanelData = new FighterPanelData(fighter, FighterBodyFighterPanel, null);
+        FighterPanels.Add(fighterPanelData);
+    }
 
     public void ConfigureFighterClose(Fighter fighter)
     {
@@ -70,7 +106,7 @@ public class SelectMoveWindow : MonoBehaviour
         }
         else
         {
-            Debug.LogError($"Error! Fighter {fighter.GetName()} has no body sprite in ConfigureFightWindowForAttacker!");
+            Debug.LogError($"Error! Fighter {fighter.GetName()} has no body sprite in ConfigureFighterClose!");
         }
         FighterPanelData fighterPanelData = new FighterPanelData(fighter, FighterCloseFighterPanel, null);
         FighterPanels.Add(fighterPanelData);
@@ -101,6 +137,18 @@ public class SelectMoveWindow : MonoBehaviour
         OnBottomTabClickEvent(selectedBottomTab.name);
     }
 
+    public IEnumerator DisplayFighterBody(Fighter fighter)
+    {
+        HidePanels();
+        ConfigureFighterBody(fighter);
+        FighterBodyPanel.SetActive(true);
+        string animation = GetFighterBodyAnimation();
+        FighterBodyAnimator.Play(animation, 0, 0f);
+        StartFighterPanelStatuses();
+
+        yield return new WaitForSeconds(3f);
+    }
+
     public IEnumerator DisplayFighterClose(Fighter fighter)
     {
         HidePanels();
@@ -111,6 +159,35 @@ public class SelectMoveWindow : MonoBehaviour
         StartFighterPanelStatuses();
 
         yield return new WaitForSeconds(3f);
+    }
+
+    public string GetFighterBodyAnimation()
+    {
+        string animation = "";
+        if (FighterBodyAnimations.Count == 0)
+        {
+            return animation;
+        }
+
+        List<string> possibleAnimations = new List<string>();
+        for (int i = 0; i < FighterBodyAnimations.Count; i++)
+        {
+            if (i != PreviousFighterBodyAnimation)
+            {
+                possibleAnimations.Add(FighterBodyAnimations[i]);
+            }
+        }
+
+        if (possibleAnimations.Count > 0)
+        {
+            int index = UnityEngine.Random.Range(0, possibleAnimations.Count);
+            animation = possibleAnimations[index];
+            PreviousFighterBodyAnimation = FighterBodyAnimations.IndexOf(animation);
+            
+            return animation;
+        }
+
+        return FighterBodyAnimations[0];
     }
 
     public string GetFighterCloseAnimation()
@@ -165,7 +242,7 @@ public class SelectMoveWindow : MonoBehaviour
         ConfigureSelectMovePanelForFighter(fighter);
 
         Advance = false;
-        yield return DisplayFighterClose(fighter);
+        yield return DisplayFighterBody(fighter);
         yield return WaitForSelection();
 
         MoveEvent moveEvent = new MoveEvent();
