@@ -225,6 +225,7 @@ public class SelectMoveWindow : MonoBehaviour
     private IEnumerator DisplayFightersWhileSelectingMoves()
     {
         Fighter previousFighter = null;
+        Enums.SelectMoveAnimationType previousAnimationType = Enums.SelectMoveAnimationType.Fighter;
 
         while (true)
         {
@@ -242,17 +243,27 @@ public class SelectMoveWindow : MonoBehaviour
             Fighter fighterToDisplay = possibleFighters[UnityEngine.Random.Range(0, possibleFighters.Count)];
             previousFighter = fighterToDisplay;
 
-            int randomNum = UnityEngine.Random.Range(0, 3);
+            // We don't want two team animations in a row
+            int randomRange = 3;
+            if (previousAnimationType == Enums.SelectMoveAnimationType.Team)
+            {
+                randomRange = 2;
+            }
+
+            int randomNum = UnityEngine.Random.Range(0, randomRange);
             if (randomNum == 0)
             {
+                previousAnimationType = Enums.SelectMoveAnimationType.Fighter;
                 yield return DisplayFighterBody(fighterToDisplay);
             }
             else if (randomNum == 1)
             {
+                previousAnimationType = Enums.SelectMoveAnimationType.Fighter;
                 yield return DisplayFighterClose(fighterToDisplay);
             }
             else
             {
+                previousAnimationType = Enums.SelectMoveAnimationType.Team;
                 yield return DisplayTeam(fighterToDisplay);
             }
         }
