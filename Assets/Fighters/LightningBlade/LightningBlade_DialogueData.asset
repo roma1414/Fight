@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2062f618c0946478a98164a1059809fc, type: 3}
+  m_Name: LightningBlade_DialogueData
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  AttackingStatements:
+  - "Keep your eyes open or you\u2019ll miss it!"
+  - You had your warning. Here comes the storm!
+  - Nice outfit. Does it conduct electricity?
+  - Thunder, answer my blade!
+  - "Let\u2019s see how long your guard holds."
+  - Can you handle my power?
+  AngryStatements: []
+  BlockedStatements:
+  - Good strike. Wrong opponent.
+  - My guard holds. Will yours?
+  - Almost. Try again.
+  - 'That''s not enough. '
+  DeflectedStatements: []
+  HurtStatements: []
+  TooFastStatements:
+  - "You\u2019ll have to be faster than that!"
+  - I was there a moment ago!
+  - "Missed me. That\u2019ll cost you."
+  - "Lightning doesn\u2019t wait!"
+  - Too slow!
+  VictoryStatements:
+  - "The storm\u2019s passed. Stay down."
+  - I warned you about the lightning.
+  - "One flash. That\u2019s all it took."
+  - There's no other way this could've ended.
+  SummonedStatements:
+  - Sorry for what I'm about to do to you!
+  LoopDialogue: 1

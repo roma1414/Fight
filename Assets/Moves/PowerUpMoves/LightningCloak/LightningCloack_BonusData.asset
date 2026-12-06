@@ -18,8 +18,8 @@ MonoBehaviour:
   Strength: 1
   Intelligence: 0
   Spellcraft: 0
-  Melee: 0.5
-  Psychic: 0.5
+  Melee: 1
+  Psychic: 1
   DamageResistance: 0.25
   Moves: []
   Natures: 0600

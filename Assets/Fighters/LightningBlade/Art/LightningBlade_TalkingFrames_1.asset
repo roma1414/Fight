@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbf29160547f84b66a0c694f1f8d44c5, type: 3}
+  m_Name: LightningBlade_TalkingFrames_1
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationFrames
+  Frames:
+  - {fileID: -7794751592419522596, guid: 966c30d910f7d4633b42b7ef1840fbbf, type: 3}
+  - {fileID: -3440868946054459073, guid: 3fc7d724a2d25408199a091cd394c410, type: 3}
+  - {fileID: -8346697889581661322, guid: e8227fd20d9bb4ee2b56ebf92586b563, type: 3}

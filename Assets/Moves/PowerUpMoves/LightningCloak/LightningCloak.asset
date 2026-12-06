@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LightningCloak
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Lightning Cloak
-  Level: 1
+  Level: 7
   Mana: 10
   RoundsToCast: 0
   UsesPerFight: 1
@@ -22,7 +22,7 @@ MonoBehaviour:
   Occular: 0
   UseMeleSkill: 0
   RequiredTargetStatuses: 
-  TargetType: 5
+  TargetType: 4
   MoveType: 6
   Natures: 
   AnimationData: {fileID: 11400000, guid: e84729cad6106495b8cf74dcd98db3e8, type: 2}

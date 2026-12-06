@@ -1819,14 +1819,14 @@ public class DynamicWindow : MonoBehaviour
         Destroy(panel);
     }
 
-    public IEnumerator PlayStatus(Image image, AnimationData animation, int startingIndex)
+    public IEnumerator PlayStatus(Image image, AnimationData animation)
     {
         image.enabled = false;
 
         Sprite[] frames = animation.GetFrames();
         float frameDuration = 1f / animation.GetFramesPerSecond();
 
-        int index = startingIndex;
+        int index = UnityEngine.Random.Range(0, animation.GetFrames().Length);//startingIndex;
         while (index < frames.Length)
         {
             image.sprite = frames[index];
@@ -1884,7 +1884,7 @@ public class DynamicWindow : MonoBehaviour
         image.raycastTarget = false;
         SpawnedBuffImages.Add(image);
 
-        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation, 0));
+        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation));
         FighterPanelCoroutines.Add(coroutine);
     }
 
