@@ -15,98 +15,21 @@ Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
 Lightning Blade uses Lightning Cloak against Lightning Blade!
 
-Paladin uses Holy Blade against Orc!
-It misses Orc!
-Water Witch uses Shark Missile against Necromancer!
-Necromancer blocks it with Arcane Wall!
-Necromancer uses Drain Health against Paladin!
-It hits Paladin and absorbs 18 health!
 Orc uses Berserker Rage!
 
-Fire Mage uses Fire Storm against Team 1!
-It misses Lightning Blade!
-Water Witch blocks it with Tsunami Wall!
-Paladin blocks it with Holy Shield!
+Necromancer uses Summon Skeleton Hero!
 
 
 Round 2
 
-Lightning Blade  +  Water Witch  +  Paladin  vs  Orc  +  Necromancer  +  Fire Mage
+Lightning Blade  +  Water Witch  +  Paladin  vs  Orc  +  Necromancer  +  Fire Mage  +  Skeleton Hero
 
 Lightning Blade   Overall: 7.8  Health: 100  Mana: 210  Health Co = 1  PowerUps: Lightning Cloak
-Water Witch   Overall: 7.949  Health: 100  Mana: 171  Health Co = 1
-Paladin   Overall: 7.316  Health: 82  Mana: 114  Health Co = 1
+Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
 Orc   Overall: 8.56  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
-Necromancer   Overall: 8.146  Health: 100  Mana: 184  Health Co = 1
-Fire Mage   Overall: 8.03  Health: 100  Mana: 180  Health Co = 1
-
-###################################################################
-###################################################################
-
-Orc uses Slash against Paladin!
-It hits Paladin and does 30 damage!
-Fire Mage uses Summon Fire Spirit!
-Lightning Blade uses Slash against Orc!
-Orc deflects it!
-Water Witch uses Water Dragon against Orc!
-It hits Orc and does 27 damage!
-Paladin uses Holy Orb against Fire Mage!
-Fire Mage blocks it with Fire Tempest Wall!
-Necromancer uses Summon Skeleton Hero!
-
-
-Round 3
-
-Lightning Blade  +  Water Witch  +  Paladin  vs  Orc  +  Necromancer  +  Fire Mage  +  Fire Spirit  +  Skeleton Hero
-
-Lightning Blade   Overall: 7.795  Health: 100  Mana: 209  Health Co = 1  PowerUps: Lightning Cloak
-Water Witch   Overall: 7.679  Health: 100  Mana: 141  Health Co = 1
-Paladin   Overall: 6.912  Health: 52  Mana: 96  Health Co = 0.95
-
-Orc   Overall: 8.556  Health: 73  Mana: 59  Health Co = 1  PowerUps: Berserker Rage
-Necromancer   Overall: 7.849  Health: 100  Mana: 151  Health Co = 1
-Fire Mage   Overall: 7.67  Health: 100  Mana: 140  Health Co = 1
-Fire Spirit   Overall: 6.5  Health: 100  Mana: 180  Health Co = 1
+Necromancer   Overall: 8.173  Health: 100  Mana: 187  Health Co = 1
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 Skeleton Hero   Overall: 6.04  Health: 100  Mana: 80  Health Co = 1
-
-###################################################################
-###################################################################
-
-Lightning Blade uses Slash against Fire Spirit!
-It hits Fire Spirit and does 36 damage!
-Orc uses Slash against Water Witch!
-It hits Water Witch and does 59 damage!
-Skeleton Hero uses Slash against Water Witch!
-Water Witch blocks it with Wall of Water!
-Fire Mage uses Fire Flares against Team 1!
-It hits Lightning Blade and does 24 damage!
-Water Witch blocks it with Wall of Water!
-Paladin blocks it with Holy Shield!
-Paladin uses Holy Blade against Skeleton Hero!
-It hits Skeleton Hero and does 121 damage!
-Skeleton Hero is defeated!
-Fire Spirit uses Fireball against Water Witch!
-Water Witch blocks it with Wall of Water!
-Necromancer uses Drain Health against Lightning Blade!
-It misses Lightning Blade!
-Water Witch uses Tsunami Wave against Team 2!
-It hits Orc and does 21 damage!
-It hits Necromancer and does 83 damage!
-Fire Mage blocks it with Fire Tempest Wall!
-It hits Fire Spirit and does 111 damage!
-Fire Spirit is defeated!
-
-
-Round 4
-
-Lightning Blade  +  Water Witch  +  Paladin  vs  Orc  +  Necromancer  +  Fire Mage
-
-Lightning Blade   Overall: 7.79  Health: 76  Mana: 208  Health Co = 1  PowerUps: Lightning Cloak
-Water Witch   Overall: 6.6825  Health: 41  Mana: 32  Health Co = 0.80625
-Paladin   Overall: 6.0255  Health: 52  Mana: 30  Health Co = 0.85625
-
-Orc   Overall: 8.1415  Health: 52  Mana: 58  Health Co = 0.95  PowerUps: Berserker Rage
-Necromancer   Overall: 7.660125  Health: 17  Mana: 133  Health Co = 0.73125
-Fire Mage   Overall: 7.301  Health: 100  Mana: 99  Health Co = 1
 

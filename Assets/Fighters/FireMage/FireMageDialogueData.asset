@@ -17,14 +17,44 @@ MonoBehaviour:
   - Can you survive this?
   - Prepare yourself. I'm not holding back!
   - This will probably destroy you!
+  - Try not to scream. It ruins my concentration.
+  - I'd tell you to run, but I doubt it would help.
+  - You'll be reduced to ash!
+  - I command the flame, and the flame obeys.
+  - Every great inferno begins with a spark.
+  - You look cold. I'll warm you up!
+  - This will be fun!
   AngryStatements: []
   BlockedStatements:
   - That won't break through my defenses!
   - Far too weak!
   - You'll have to do better than that!
+  - How wonderfully unimpressive!
+  - And that is why we study magic.
+  - A delightful display of wasted energy.
+  - Impressive enthusiasm. Terrible results.
+  - Was that your strongest attack?
   DeflectedStatements: []
   HurtStatements: []
   TooFastStatements:
   - I'm faster than that!
-  VictoryStatements: []
+  - Careful! These robes are expensive!
+  - You'll have to be quicker than that.
+  - Missed me by a considerable margin.
+  - You have to aim!
+  - Perhaps you should stick to stationary targets.
+  VictoryStatements:
+  - This result is not surprising.
+  - You did well to last that long.
+  - Your defeat was inevitable.
+  - At last, some peace and quiet.
+  - Your struggle was amusing, if pointless.
+  - The only difference between us is skill. And talent. And the fact that I'm alive.
+  - Another brilliant display of magical superiority.
+  - And that's how you extinguish the competition.
+  - I'd offer a rematch, but you look rather well done.
+  - What a magnificent display of talent! Mine, of course.
+  SummonedStatements:
+  - 'I''ve been resurrected..? Things are about to heat up! '
+  - Who would dare to resurrect me?
   LoopDialogue: 1

@@ -17,8 +17,8 @@ MonoBehaviour:
   AngryStatements: []
   BlockedStatements:
   - You aren't spiteful enough!
-  DeflectedStatements:
-  - 
+  - That's all you got? Come at me bro!
+  DeflectedStatements: []
   HurtStatements: []
   TooFastStatements:
   - I move like the wind!

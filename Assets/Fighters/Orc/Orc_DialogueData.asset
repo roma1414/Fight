@@ -17,18 +17,44 @@ MonoBehaviour:
   - Here I come!
   - Who wants to be destroyed?
   - I will crush you!
+  - I'll split you in two!
+  - Strength is the only law!
+  - My ancestors demand blood!
+  - My ancestors demand blood!
+  - Enough talking! More fighting!
+  - I've been waiting for a good fight!
   AngryStatements: []
   BlockedStatements:
   - Puny insect!
   - You are weak!
   - 'That''s it?! '
+  - Try again, little warrior!
+  - You'll need a bigger weapon!
+  - Is that all the strength you have?
+  - Hit harder! Make it interesting!
+  - You'll break your weapon before you break me!
+  - Don't insult me with such a weak strike!
   DeflectedStatements: []
   HurtStatements: []
-  TooFastStatements: []
+  TooFastStatements:
+  - Ha! You missed all of me!
+  - You couldn't hit a sleeping troll!
+  - Ha! Too slow!
+  - I've seen drunken ogres move faster!
   VictoryStatements:
   - Victory is glorious!
   - There's nothing better than standing over a conquered foe!
   - It was good fight!
+  - Nothing stands before my fury!
+  - The strongest survives!
+  - Your weapon belongs to me now.
+  - Tonight, we feast!
+  - Another scar, another story.
+  - I told you my axe was hungry!
+  - Another skull for my collection!
+  - Glory is earned through blood and steel!
+  - Already over? I was having fun!
   SummonedStatements:
   - How dare you resurrect me?!
+  - Resurrected? Cowardly dark magic!
   LoopDialogue: 1

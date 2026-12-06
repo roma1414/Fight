@@ -1,10 +1,37 @@
 fileFormatVersion: 2
-guid: 111f7027793c94ba1aa4979825a327f6
+guid: 4242f47172a1b4f29a2387c937e19fdf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5529190694909556591
-    second: WaterWitch_Body_0
+      213: 2806477876122377514
+    second: WaterWitch_Body 1_0
+  - first:
+      213: 6070092665318985526
+    second: WaterWitch_Body 1_1
+  - first:
+      213: 7244758727499819369
+    second: WaterWitch_Body 1_2
+  - first:
+      213: -6227588021546665908
+    second: WaterWitch_Body 1_3
+  - first:
+      213: 3754233519662239797
+    second: WaterWitch_Body 1_4
+  - first:
+      213: 1733488531727285264
+    second: WaterWitch_Body 1_5
+  - first:
+      213: -5218841688332122933
+    second: WaterWitch_Body 1_6
+  - first:
+      213: 8304953694755908890
+    second: WaterWitch_Body 1_7
+  - first:
+      213: -3931574773459691541
+    second: WaterWitch_Body 1_8
+  - first:
+      213: 1098037499198911675
+    second: WaterWitch_Body 1_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,23 +153,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WaterWitch_Body_0
+      name: WaterWitch_Body 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1254
+        width: 1155
         height: 1254
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 198458e9b5e5443b0800000000000000
-      internalID: -5529190694909556591
+      spriteID: a2d544c42cc92f620800000000000000
+      internalID: 2806477876122377514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_1
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 933
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fca0e4e1d4d3450800000000000000
+      internalID: 6070092665318985526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_2
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 920
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969a904adad8a8460800000000000000
+      internalID: 7244758727499819369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_3
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 885
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48bb3880b92399a0800000000000000
+      internalID: -6227588021546665908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_4
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 885
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530155fce77b91430800000000000000
+      internalID: 3754233519662239797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_5
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 865
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c71db92a69e0810800000000000000
+      internalID: 1733488531727285264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_6
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 779
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4c6f39223f297b0800000000000000
+      internalID: -5218841688332122933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_7
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d6ef3426f114370800000000000000
+      internalID: 8304953694755908890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 130
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be75c0ce29d3079c0800000000000000
+      internalID: -3931574773459691541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterWitch_Body 1_9
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 47
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb43fc1b9430d3f00800000000000000
+      internalID: 1098037499198911675
       vertices: []
       indices: 
       edges: []
@@ -151,7 +376,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 1387eba56e55c4f3087badc95d4f58c9
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +386,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WaterWitch_Body_0: -5529190694909556591
+      WaterWitch_Body 1_0: 2806477876122377514
+      WaterWitch_Body 1_1: 6070092665318985526
+      WaterWitch_Body 1_2: 7244758727499819369
+      WaterWitch_Body 1_3: -6227588021546665908
+      WaterWitch_Body 1_4: 3754233519662239797
+      WaterWitch_Body 1_5: 1733488531727285264
+      WaterWitch_Body 1_6: -5218841688332122933
+      WaterWitch_Body 1_7: 8304953694755908890
+      WaterWitch_Body 1_8: -3931574773459691541
+      WaterWitch_Body 1_9: 1098037499198911675
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

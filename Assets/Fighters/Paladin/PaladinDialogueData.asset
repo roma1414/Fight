@@ -17,13 +17,49 @@ MonoBehaviour:
   - I have divine righteousness on my side!
   - 'You stand no chance against my blade or my magic! '
   - My power isn't from this world. Let's see how you handle it.
+  - May the Light guide my blade!
+  - Justice shall be served!
+  - Stand against me and face divine judgment!
+  - By my sacred oath, I shall strike you down!
+  - May the heavens grant me strength.
+  - Darkness cannot withstand the Light!
+  - Witness the strength of conviction!
+  - May the Light have mercy upon you!
+  - With faith and steel, I stand against you.
+  - Prepare to answer for your deeds!
   AngryStatements: []
   BlockedStatements:
   - That won't be enough to stop me!
   - Far too weak!
   - My holy shield is almost impenetrable!
+  - The Light is my protector!
+  - My resolve is stronger than steel!
+  - You shall not break me!
+  - Faith is the greatest shield.
+  - I have sworn never to yield.
+  - Your fury cannot overcome my faith!
+  - The mightiest blow cannot shatter my resolve!
+  - I will endure!
+  - Your strength is no match for my conviction!
   DeflectedStatements: []
   HurtStatements: []
-  TooFastStatements: []
-  VictoryStatements: []
+  TooFastStatements:
+  - You must learn patience.
+  - Your haste betrays you.
+  - I saw through your intentions.
+  - The heavens favor me still.
+  - You fight without restraint.
+  VictoryStatements:
+  - My blade serves a higher purpose.
+  - The Light has prevailed.
+  - Justice has been served.
+  - May you find peace in the next life.
+  - Another victory against the darkness.
+  - Another victory against the darkness.
+  - I claim no glory. I merely serve.
+  - The righteous shall endure.
+  - May your soul find redemption.
+  - My oath remains unbroken.
+  - There is no triumph in needless suffering.
+  SummonedStatements: []
   LoopDialogue: 1

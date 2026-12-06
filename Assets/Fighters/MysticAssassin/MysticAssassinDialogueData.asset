@@ -16,13 +16,38 @@ MonoBehaviour:
   - Let's see you how good your reflexes are.
   - You're lucky to see me before I've struck.
   - I'd prefer to strike you down from the shadows, but I won't run away from a fight!
+  - Every defense has a weakness.
+  - One strike is all I need.
+  - Let me show you the art of killing.
+  - Watch closely. You won't get another chance.
+  - Precision beats brute force.
+  - Death approaches.
   AngryStatements: []
-  BlockedStatements: []
+  BlockedStatements:
+  - You'll have to be more creative.
+  - Brute force. How uninspired.
+  - You lack finesse.
+  - All that strength, wasted.
+  - You won't strike me down that easily.
+  - An amateur's attack.
   DeflectedStatements: []
   HurtStatements: []
   TooFastStatements:
   - Not nearly quick enough!
   - You won't hit me with that!
   - Not even close!
-  VictoryStatements: []
+  - You're striking at shadows!
+  - Try to keep up!
+  - You telegraph your moves!
+  - You move like you're under water!
+  - Exactly as I anticipated.
+  VictoryStatements:
+  - The shadows leave no witnesses.
+  - Flawless execution.
+  - You never stood a chance.
+  - Let the darkness take you.
+  - The dead keep their secrets.
+  SummonedStatements:
+  - I've been resurrected? Someone has a powerful new weapon.
+  - I'm back? Prepare for my blades.
   LoopDialogue: 1

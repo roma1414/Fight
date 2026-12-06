@@ -16,14 +16,48 @@ MonoBehaviour:
   - I wonder if you can outrun my waves?
   - There is more energy in water than you know!
   - I won't take it easy on you!
+  - The tide is turning against you.
+  - Let me show you the fury of the ocean!
+  - You cannot withstand the coming tide!
+  - I hope you know how to swim!
+  - The depths are calling your name!
+  - Let the waters consume you!
+  - You're about to find yourself in deep water!
+  - The ocean bends to my will.
+  - Let me wash away that arrogance.
+  - The sea shows mercy to no one!
   AngryStatements: []
   BlockedStatements:
   - It will take more than that!
   - You're underestimating my defenses!
   - That won't be enough!
+  - You're fighting against the tide.
+  - Even the sharpest blade cannot cut the sea!
+  - Such force, swallowed by a wave!
+  - Water bends, but it does not break!
+  - A pebble against the ocean!
+  - Your fury is but a ripple.
+  - Against the sea, your strength is meaningless.
+  - All that effort, washed away.
   DeflectedStatements: []
   HurtStatements: []
   TooFastStatements:
   - You'll have to be faster than that!
-  VictoryStatements: []
+  - Like water through your fingers!
+  - How terribly clumsy!
+  - Water never stands still!
+  - You'll exhaust yourself at this rate!
+  - I move as the river flows!
+  VictoryStatements:
+  - The sea shows mercy to no one!
+  - And now, the waters are calm again.
+  - Another soul lost to the depths.
+  - The ocean claims another.
+  - In the end, everything returns to the sea.
+  - Washed away, just like the rest.
+  - Perhaps the next challenger will fare better.
+  - A little humility would have served you well.
+  SummonedStatements:
+  - This is vile magic!
+  - This magic is an abomination!
   LoopDialogue: 1

@@ -1338,10 +1338,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1384330528907906549, guid: 8b9807a644ceb409d9021bb32fcba309, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3477936110841682139, guid: 8b9807a644ceb409d9021bb32fcba309, type: 3}
       propertyPath: m_Name
       value: FireMage
@@ -5810,10 +5806,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5664951683968972860, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
       propertyPath: m_LocalPosition.x
       value: 997.67236
@@ -7635,10 +7627,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1456250450688340999, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
       propertyPath: m_Name
       value: WaterWitch
@@ -11619,10 +11607,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2229793835027650889, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
       propertyPath: m_Name
       value: Orc
@@ -11887,10 +11871,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6096195619903858234, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
       propertyPath: m_Name
       value: Necromancer
@@ -11986,10 +11966,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 611664274068945863, guid: e33f09b20c857454aa6295a971491eb0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2429084419416812759, guid: e33f09b20c857454aa6295a971491eb0, type: 3}
-      propertyPath: ControlType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9016119570599244216, guid: e33f09b20c857454aa6295a971491eb0, type: 3}

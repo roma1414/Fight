@@ -14,20 +14,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   AttackingStatements:
   - Everyone has skeletons in their closet! Might as well use them.
-  - I'm never alone if there are bodies nearby!
-  - I take my friends everywhere!
+  - I'm never alone if there are corpses nearby!
+  - Your life is mine to take.
+  - Death comes for us all. Yours comes early.
+  - Your suffering shall fuel my power!
+  - Do not fear death. Fear what comes after.
+  - Every heartbeat brings you closer to serving me.
+  - Your soul will serve me!
+  - The grave is calling your name.
   AngryStatements: []
   BlockedStatements:
   - I'm not dead yet!
   - That won't take me down!
   - It'll take more than that!
+  - Such a desperate attempt!
+  - That was unimpressive.
+  - A futile attack.
+  - You cannot overpower death itself.
+  - Was that meant to hurt?
+  - You underestimate my power.
+  - I have survived far worse!
+  - Embrace oblivion!
   DeflectedStatements: []
   HurtStatements: []
   TooFastStatements:
   - Too slow!
   - Not fast enough!
-  VictoryStatements: []
+  - How embarrassingly predictable.
+  VictoryStatements:
+  - And now... your service begins.
+  - Death is not the end. Not when I am involved.
+  - Another soul for my collection.
+  - In death, you may finally have a purpose.
+  - Your next battle shall be fought on my behalf.
   SummonedStatements:
   - Ressurected? I guess I shouldn't be surprised...
-  - Ressurected? Ha! Cool!
+  - Ressurected? Ha! Excellent!
   LoopDialogue: 1
