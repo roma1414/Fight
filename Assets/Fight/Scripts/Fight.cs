@@ -24,7 +24,7 @@ public class Fight : MonoBehaviour
         new Color(0.15f, 0.15f, 0.15f, 1f);
     protected List<Clone>                       Clones;
     protected List<Fighter>                     Fighters, OriginalFighters, OriginalTeam1, OriginalTeam2, OriginalTeam3;
-    private readonly List<Fighter>             DefeatedFighters = new List<Fighter>();
+    private readonly List<Fighter>              DefeatedFighters = new List<Fighter>();
     protected List<Protection>                  Protections;
     protected int                               RoundNumber;
     protected List<Summon>                      Summons;
@@ -1624,6 +1624,24 @@ public class Fight : MonoBehaviour
         yield break;
     }
 
+    // Unlike Fighters, this roster retains defeated fighters, including summons.
+    // Summons that expire or disappear while alive are no longer in the fight.
+    public List<Fighter> GetAllFighters()
+    {
+        List<Fighter>[] rosters =
+        {
+            OriginalFighters, OriginalTeam1, OriginalTeam2, OriginalTeam3,
+            DefeatedFighters, Fighters, Team1, Team2, Team3
+        };
+
+        return rosters.Where(roster => roster != null)
+            .SelectMany(roster => roster)
+            .Where(fighter => fighter != null)
+            .Distinct()
+            .OrderBy(fighter => fighter.GetTeam())
+            .ToList();
+    }
+
     public AttackBools GetAttackBoolsForOffensiveMoves(List<Move> offensiveMoves)
     {
         bool touchSuccess = false;
@@ -2447,6 +2465,8 @@ public class Fight : MonoBehaviour
         return deflectHit;
     }
 
+    public List<Fighter> GetFighters() { return Fighters; }
+
     // Adds certain natures to the move if the fighter is relevantly powered up. Ex: Sage mana.
     // TODO Might want to only add certain natures.
     public List<Enums.Nature> GetFinalNaturesInMove(Fighter fighter, Move move)
@@ -2865,24 +2885,23 @@ public class Fight : MonoBehaviour
         return moveEvent;
     }
 
-    public List<Fighter> GetFighters() { return Fighters; }
-
-    // Unlike Fighters, this roster retains defeated fighters, including summons.
-    // Summons that expire or disappear while alive are no longer in the fight.
-    public List<Fighter> GetAllFighters()
+    public List<Fighter> GetOriginalTeamList(int team)
     {
-        List<Fighter>[] rosters =
+        if (team < 1 || team > 3)
         {
-            OriginalFighters, OriginalTeam1, OriginalTeam2, OriginalTeam3,
-            DefeatedFighters, Fighters, Team1, Team2, Team3
-        };
+            Debug.LogError("Unexpected team [" + team + "] in GetOriginalTeamList!");
+        }
+        
+        if (team == 1)
+        {
+            return OriginalTeam1;
+        }
+        else if (team == 2)
+        {
+            return OriginalTeam2;
+        }
 
-        return rosters.Where(roster => roster != null)
-            .SelectMany(roster => roster)
-            .Where(fighter => fighter != null)
-            .Distinct()
-            .OrderBy(fighter => fighter.GetTeam())
-            .ToList();
+        return OriginalTeam3;
     }
 
     public List<Fighter> GetProtectors(Fighter fighter)
@@ -2958,6 +2977,34 @@ public class Fight : MonoBehaviour
     }
 
     public int GetTeams() { return Teams; }
+
+    // This returns every memnber of a team (dead or alive) and their current summons. Summons will follow their summoner
+    // in the list
+    public List<Fighter> GetTeamToDisplay(int team)
+    {
+        List<Fighter> teamToDisplay = new List<Fighter>();
+        List<Fighter> origTeam = GetOriginalTeamList(team);
+
+        foreach (Fighter fighter in origTeam)
+        {
+            teamToDisplay.Add(fighter);
+            foreach(Summon summon in Summons)
+            {
+                if (summon.GetSummoners().Contains(fighter))
+                {
+                    foreach(Fighter summoned in summon.GetSummoned())
+                    {
+                        if (teamToDisplay.Contains(summoned) == false && summoned.CheckIfAlive() == true)
+                        {
+                            teamToDisplay.Add(summoned);
+                        }
+                    }
+                }
+            }
+        }
+
+        return teamToDisplay;
+    }
 
     public void InitFight()
     {
