@@ -149,10 +149,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1237
+        width: 1254
         height: 1254
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -165,143 +165,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1205
-        width: 5
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e09bca3760e26ee90800000000000000
-      internalID: -6996854365828105970
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_2
-      rect:
-        serializedVersion: 2
-        x: 1163
-        y: 471
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ac8b5d57ad5431f0800000000000000
-      internalID: -1066124238372762461
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_3
-      rect:
-        serializedVersion: 2
-        x: 1107
-        y: 419
-        width: 41
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 95ae5cfd6b4655cc0800000000000000
-      internalID: -3722958780350731687
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_4
-      rect:
-        serializedVersion: 2
-        x: 1145
-        y: 415
-        width: 16
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 13cf836cb044362a0800000000000000
-      internalID: -6745472999509918671
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_5
-      rect:
-        serializedVersion: 2
-        x: 1176
-        y: 359
-        width: 7
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae8e88e28c25135d0800000000000000
-      internalID: -3084593250044417814
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LightningBlade_Back_6
-      rect:
-        serializedVersion: 2
-        x: 1196
-        y: 300
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e87ef9a405373e2d0800000000000000
-      internalID: -3250627717344794738
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 092bd7f9ae949495d99a303fac8fa864
     internalID: 0
     vertices: []
     indices: 
@@ -309,15 +177,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1254.0,"y":1254.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       LightningBlade_Back_0: 5603543273163545572
-      LightningBlade_Back_1: -6996854365828105970
-      LightningBlade_Back_2: -1066124238372762461
-      LightningBlade_Back_3: -3722958780350731687
-      LightningBlade_Back_4: -6745472999509918671
-      LightningBlade_Back_5: -3084593250044417814
-      LightningBlade_Back_6: -3250627717344794738
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

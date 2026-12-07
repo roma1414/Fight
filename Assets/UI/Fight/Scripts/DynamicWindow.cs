@@ -25,17 +25,18 @@ public class DynamicWindow : MonoBehaviour
                                             FightersDefendersContainer, TargetDefendersContainer, TargetAttacksContainer,
                                             TargetDefensesContainer, TeamAttacksContainer, SummonersContainer, SummonsContainer,
                                             SummonAnimationsContainer, FightersDefendersMovementContainer, TargetDefendersMovementContainer,
-                                            FightersDefeatedContainer, SummonsDefeatedContainer, FightersDefendersDeflectContainer;
+                                            FightersDefeatedContainer, SummonsDefeatedContainer, FightersDefendersDeflectContainer,
+                                            FightersMedicalsContainer;
     [SerializeField] private Animator       StatementAnimator, FighterAnimator, FightersAnimator, TargetAnimator;
     [SerializeField] private List<string>   StatementAnimations, FighterAnimations, TargetAnimations;
     [SerializeField] private AnimationData  HitAnimationData;
     private int                             PreviousStatementAnimation = -1, PreviousFighterAnimation = -1, PreviousTargetAnimation = -1;
     private List<GameObject>                SpawnedAttackerPanels = new List<GameObject>(), SpawnedDefenderPanels = new List<GameObject>(),
                                             SpawnedFightersPanels = new List<GameObject>(), SpawnedSummonPanels = new List<GameObject>(),
-                                            SpawnedFightersDefeatedPanels = new List<GameObject>(), SpawnedSummonDefeatedPanels = new List<GameObject>();
+                                            SpawnedFightersDefeatedPanels = new List<GameObject>(), SpawnedSummonDefeatedPanels = new List<GameObject>(),
+                                            SpawnedDefenderDeflectPanels = new List<GameObject>();
     private List<Image>                     SpawnedAttackImages = new List<Image>(), SpawnedDefenseImages = new List<Image>(),
-                                            SpawnedDefenderMovementImages = new List<Image>(), SpawnedDefenderDeflectImages = new List<Image>(),
-                                            SpawnedBuffImages = new List<Image>();
+                                            SpawnedDefenderMovementImages = new List<Image>(), SpawnedBuffImages = new List<Image>();
                                             /*SpawnedFighterImages = new List<Image>(), SpawnedTargetAttackImages = new List<Image>(),
                                             SpawnedTargetDefenseImages = new List<Image>();*/
     [System.NonSerialized]
@@ -467,8 +468,12 @@ public class DynamicWindow : MonoBehaviour
                     spawnedDefenderMovementImage.rectTransform.localScale = movementScale;
 
                     // Instantiate the defender's deflect image
-                    Image spawnedDefenderDeflectImage = Instantiate(FightersDefendersDeflectPrefab, FightersDefendersDeflectContainer, false);
-                    SpawnedDefenderDeflectImages.Add(spawnedDefenderDeflectImage);
+                    GameObject spawnedDefenderDeflectPanel = Instantiate(FightersPrefab, FightersDefendersDeflectContainer, false);
+                    SpawnedDefenderDeflectPanels.Add(spawnedDefenderDeflectPanel);
+                    FighterPanelData spawnedDefenderDeflectPanelData = new FighterPanelData(defender, spawnedDefenderDeflectPanel, SpawnedDefenderDeflectPanels);
+                    FighterPanels.Add(spawnedDefenderDeflectPanelData);
+
+                    Image spawnedDefenderDeflectImage = spawnedDefenderDeflectPanel.transform.Find("Fighters").GetComponent<Image>();
                     spawnedDefenderDeflectImage.sprite = defender.GetArt().GetDeflect();
                     Vector3 defenderDeflectScale = spawnedDefenderDeflectImage.rectTransform.localScale;
                     if (randomDeflectScale == 0)
@@ -513,12 +518,13 @@ public class DynamicWindow : MonoBehaviour
             HorizontalLayoutGroup defendersDeflectLayoutGroup = FightersDefendersDeflectContainer.GetComponent<HorizontalLayoutGroup>();
             float availableWidthDefendersDeflect = FightersDefendersDeflectContainer.rect.width - defendersDeflectLayoutGroup.padding.left - defendersDeflectLayoutGroup.padding.right;
             float totalDefenderDeflectWidths = 0f;
-            foreach (Image image in SpawnedDefenderDeflectImages)
+            foreach (GameObject panel in SpawnedDefenderDeflectPanels)
             {
-                totalDefenderDeflectWidths += image.rectTransform.rect.width;
+                RectTransform rectTransform = panel.GetComponent<RectTransform>();
+                totalDefenderDeflectWidths += rectTransform.rect.width;
             }
-            float defenderDeflectLayoutGroupSpacing = SpawnedDefenderDeflectImages.Count > 1
-                ? Mathf.Min(0f, (availableWidthDefendersDeflect - totalDefenderDeflectWidths) / (SpawnedDefenderDeflectImages.Count - 1))
+            float defenderDeflectLayoutGroupSpacing = SpawnedDefenderDeflectPanels.Count > 1
+                ? Mathf.Min(0f, (availableWidthDefendersDeflect - totalDefenderDeflectWidths) / (SpawnedDefenderDeflectPanels.Count - 1))
                 : 0f;
 
             defendersDeflectLayoutGroup.spacing = defenderDeflectLayoutGroupSpacing;
@@ -1435,7 +1441,7 @@ public class DynamicWindow : MonoBehaviour
             moves.Add(moveEvent.GetMoves()[0]);
             delays.Add(0f);
         }
-        StartMedicals(moves, delays, DefensesContainer, MedicalsPrefab, medicalAddToTargets);
+        StartMedicals(moves, delays, FightersMedicalsContainer, MedicalsPrefab, medicalAddToTargets);
         DynamicText.text = resultString;
 
         yield return new WaitUntil(() => SpawnedAttackerPanels.Count == 0);
@@ -1670,14 +1676,14 @@ public class DynamicWindow : MonoBehaviour
         }
         SpawnedDefenderPanels.Clear();
 
-        foreach (Image spawnedDefenderDeflectImage in SpawnedDefenderDeflectImages)
+        foreach (GameObject spawnedDefenderDeflectPanel in SpawnedDefenderDeflectPanels)
         {
-            if (spawnedDefenderDeflectImage != null)
+            if (spawnedDefenderDeflectPanel != null)
             {
-                Destroy(spawnedDefenderDeflectImage.gameObject);
+                Destroy(spawnedDefenderDeflectPanel);
             }
         }
-        SpawnedDefenderDeflectImages.Clear();
+        SpawnedDefenderDeflectPanels.Clear();
 
         foreach (GameObject spawnedSummonPanel in SpawnedSummonPanels)
         {
@@ -2014,7 +2020,7 @@ public class DynamicWindow : MonoBehaviour
                 
             GameObject spawnedMedicalPanel = Instantiate(
                 MedicalsPrefab,
-                DefensesContainer,
+                FightersMedicalsContainer,
                 false
             );
 

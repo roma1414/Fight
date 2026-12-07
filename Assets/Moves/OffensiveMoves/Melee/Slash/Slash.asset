@@ -27,6 +27,7 @@ MonoBehaviour:
   Natures: 
   AnimationData: {fileID: 11400000, guid: bab8a425c14654169983847f0aa263b0, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0
@@ -39,7 +40,7 @@ MonoBehaviour:
   HealthAmount: 0
   ManaRestoreAmount: 0
   HealType: 0
-  Damage: 18
+  Damage: 20
   Duration: 0
   Accuracy: 0
   Absorbed: 0

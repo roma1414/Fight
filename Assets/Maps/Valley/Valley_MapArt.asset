@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa26e39525c634470b0220ed71a061c1, type: 3}
+  m_Name: Valley_MapArt
+  m_EditorClassIdentifier: Assembly-CSharp::MapArt
+  Background_1: {fileID: -6677675890816192353, guid: a1fe4073ab5764274941f0585b6e7768, type: 3}
+  Background_2: {fileID: 5322485558577015926, guid: e570650d687c54f77ae2ec480682c690, type: 3}
+  Background_3: {fileID: 2149579140770146619, guid: 050d43b69eef9430bab9240f203f621c, type: 3}
+  MotionFrameList:
+  - {fileID: 11400000, guid: 5cccc9beca7ad42dfbd61bc26a19692c, type: 2}
+  - {fileID: 11400000, guid: 72621b64ad8e64a58b0ade4aab3f9dfa, type: 2}
+  - {fileID: 11400000, guid: 9a7c04e0b660042fcac3f64b965813e1, type: 2}
