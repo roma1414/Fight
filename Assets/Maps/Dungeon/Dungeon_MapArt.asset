@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa26e39525c634470b0220ed71a061c1, type: 3}
+  m_Name: Dungeon_MapArt
+  m_EditorClassIdentifier: Assembly-CSharp::MapArt
+  Background_1: {fileID: -3097257655239084695, guid: 78ad17115fb424f5ab5d8ae706e71338, type: 3}
+  Background_2: {fileID: -1972095592326014256, guid: 89ca89d01b4dd4cf59c312bdd3decaa7, type: 3}
+  Background_3: {fileID: 607417628156627899, guid: 976ac29d5d5b74ee1b769188e5dcdb4e, type: 3}
+  MotionFrameList:
+  - {fileID: 11400000, guid: a94af41d798a04ccab605e2fcab53d4f, type: 2}
+  - {fileID: 11400000, guid: 21bca319099f34d11962c3e585133a2f, type: 2}
+  - {fileID: 11400000, guid: 70e8c78ad46b44f0093982c95372c17b, type: 2}

@@ -1,0 +1,161 @@
+{
+  "cell_height" : 512,
+  "cell_width" : 512,
+  "columns" : 8,
+  "frame_count" : 8,
+  "frames" : [
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        154,
+        276,
+        328,
+        413
+      ],
+      "file" : "LightningSlash_01.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 14072,
+      "transparent_pixels" : 248072,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        120,
+        192,
+        368,
+        415
+      ],
+      "file" : "LightningSlash_02.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 27888,
+      "transparent_pixels" : 234256,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        96,
+        137,
+        396,
+        415
+      ],
+      "file" : "LightningSlash_03.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 42877,
+      "transparent_pixels" : 219267,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        71,
+        105,
+        414,
+        417
+      ],
+      "file" : "LightningSlash_04.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 56789,
+      "transparent_pixels" : 205355,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        97,
+        94,
+        413,
+        422
+      ],
+      "file" : "LightningSlash_05.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 54331,
+      "transparent_pixels" : 207813,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        111,
+        111,
+        400,
+        419
+      ],
+      "file" : "LightningSlash_06.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 43930,
+      "transparent_pixels" : 218214,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        107,
+        117,
+        394,
+        404
+      ],
+      "file" : "LightningSlash_07.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 33927,
+      "transparent_pixels" : 228217,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    },
+    {
+      "alignment" : "shared cell coordinates",
+      "alpha_bbox" : [
+        134,
+        119,
+        387,
+        404
+      ],
+      "file" : "LightningSlash_08.png",
+      "height" : 512,
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 19899,
+      "transparent_pixels" : 242245,
+      "uniform_scale" : 1.05,
+      "width" : 512
+    }
+  ],
+  "padding" : 0,
+  "rows" : 1,
+  "sheet" : {
+    "alpha_bbox" : [
+      154,
+      94,
+      3971,
+      422
+    ],
+    "height" : 512,
+    "max_boundary_alpha" : 0,
+    "opaque_pixels" : 0,
+    "partial_alpha_pixels" : 293713,
+    "transparent_pixels" : 1803439,
+    "width" : 4096
+  },
+  "spacing" : 0
+}

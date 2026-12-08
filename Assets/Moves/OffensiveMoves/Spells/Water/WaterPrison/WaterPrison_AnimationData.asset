@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: WaterPrison_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 777069650857735260, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 6118800179984878423, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 4882825538110031401, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 469073934936173519, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: -3132379858193036410, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 1211735796, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 1030204689, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: -1939249627, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 1097963067, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: -1740507749, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 5575194, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  - {fileID: 327674102, guid: 7c042021b33fb4f76bc25ff2265c1008, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 4

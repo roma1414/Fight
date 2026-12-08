@@ -1,0 +1,93 @@
+FRAME 01
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 1.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. Bottom charging sparks only. Keep the upper approximately 80 percent of the square EMPTY and transparent. Preserve the three low sparks and horizontal lower energy baseline.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 02
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 2.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. Three tall rising lightning channels, open at the top, beginning to form the wall. Preserve the gaps and partially open silhouette.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 03
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 3.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. A nearly connected full-height wall, the three bright vertical channels and internal cross-arcs beginning to stabilize.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 04
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 4.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. Fully formed maximum-height active lightning wall with three strong bright vertical channels, fine branching arcs and a translucent blue membrane.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 05
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 5.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. Fully formed maximum-height active wall, preserving this frame's flickering branch pattern. Keep its same silhouette and footprint.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 06
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 6.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. The connected lightning wall is weakening, with a softer membrane and interrupted branches, preserving its reduced brightness relative to the peak.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 07
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 7.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. A fading tall barrier of weakened interrupted bolts and dissolving membrane. Preserve the same diminished stage; do not turn it into a peak-bright wall.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.
+
+--------------------
+
+FRAME 08
+Use case: precise-object-edit
+Edit target: the provided SINGLE lightning wall animation frame, stage 8.
+Primary request: rebuild this same frame with MUCH SHARPER HIGH-RESOLUTION DETAIL. Produce ONE large SQUARE transparent image, preferably 2160x2160 or higher-detail square output, for final downsampling to exactly 1080x1080. This is ONE sprite, not a sprite sheet, collage or grid.
+Preserve the existing visual design, blue and cyan palette, white-core lightning, stage-specific silhouette, normalized placement, and animation state. The last lingering fragmented lightning channels and faint residual membrane, preserving the large central gap, the fading intensity and the low baseline sparks.
+Improve clarity: crisp precisely drawn jagged white lightning cores, fine thin branching electrical filaments, clearly separated detailed arcs, clean defined blue energy edges. Use only a narrow soft cyan glow immediately beside the sharp cores. Reduce milky blur, broad hazy bloom, smudged paint, fog, smeared edges and low-resolution fuzz. The translucent membrane may remain softly textured, but its lightning detail must be sharply resolved. Reconstruct clean fine detail at high resolution.
+Alignment: preserve the source's proportions and exact relative placement within the square. Its bottom baseline stays very near the bottom edge, corresponding to y=1050 in the final 1080x1080 canvas. When the wall is fully formed it occupies almost the whole vertical frame, from about y=18 to y=1058, with only a tiny clear margin around the outer glow. Keep its existing centered width, about x=180..910 in the final 1080 square. Maintain the intended small transparent safety margin; no clipped tips. Charging and fading stages must retain their original stage-specific shape.
+Transparency: TRUE transparent alpha background and clear empty margins; the blue membrane is translucent. No black, white, gray or checkerboard background. No labels, frame number, border, weapon, character, ground, pedestal, scenery or added objects.
+Constraints: change resolution and sharpness only; preserve this specific animation stage and its alignment. SINGLE square frame only. No text.

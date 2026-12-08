@@ -1,0 +1,31 @@
+Lightning Slash
+
+Eight sequential animation frames of the lightning strike only; no weapon or character.
+Each individual PNG is exactly 512 x 512 pixels with transparent RGBA background.
+Horizontal sheet: LightningSlash_8x512.png, exactly 4096 x 512 pixels.
+Frame order: left to right. Zero gaps or padding between frame cells.
+All frames use the same scale and shared cell coordinates.
+Every exported PNG was reopened to verify dimensions, transparent pixels, and fully transparent outer edges.
+
+Unity import: Sprite Mode Multiple; Max Size 4096; Grid by Cell Size 512 x 512; Offset 0; Padding 0.
+
+Creation: built-in image generator, followed by exact frame sizing and PNG assembly.
+
+Initial generation prompt:
+Use case: stylized-concept
+Asset type: production game combat VFX sprite animation: LIGHTNING SLASH, only the visible energy strike.
+Primary request: create EIGHT consecutive animation frames of a powerful curved lightning slash attack. Show ONLY the electric strike: a sweeping crescent-shaped blue-white energy arc, a crisp white-hot leading edge, jagged electric forks, and trailing cyan sparks. NO weapon, sword, blade object, handle, character, hand, body, ground or environment. The energy trail itself may be blade-like, but do not depict any physical weapon.
+Style: polished fantasy fighting-game VFX, luminous saturated electric blue and cyan glow surrounding a white-hot core, crisp branching lightning, clean readable silhouettes. Match the supplied reference's blue-white lightning rendering style while creating a completely new curved slash silhouette.
+Composition: a diagonal crescent slash sweeping from lower left through the center toward upper right. The motion and temporal progression must clearly read as a SLASH rather than a vertical bolt or an explosion. The sweep follows a fixed path around a fixed cell center at (256,256); no camera movement, recentering, changing scale, or origin drift between frames.
+Animation frames, reading left to right on the first row then left to right on the second row: 1 a short initial electric stroke at lower left; 2 the growing crescent sweeps upward; 3 a longer, thicker electric slash spans the middle; 4 the fully extended bright diagonal crescent with jagged forks; 5 maximum intensity with a broad curved white-blue strike and a few concentrated sparks following the slash path; 6 the leading edge fades into multiple thin curved electric ribbons; 7 scattered curved lightning fragments along the same diagonal sweep; 8 a few residual cyan sparks at the end of the path.
+Layout: EXACTLY EIGHT equal square cells in a 4-column by 2-row atlas. Intended atlas 2048 x 1024, each cell 512 x 512. Every effect, spark and glow must remain fully within its own square cell, with at least 55 pixels fully transparent clearance from all cell edges, including the brightest maximum extent. Do not let arcs overlap cells. Keep fixed alignment and uniform scale across the eight frames.
+Background: TRUE TRANSPARENT ALPHA throughout all empty areas and the generous margins. No black or dark rectangular matte, no white background, no checkerboard, no grid lines, borders, numbers, labels or watermark. Preserve soft glow transparency. The final deliverable will be precisely exported as eight 512 x 512 frames and one horizontal 4096 x 512 sprite sheet.
+Constraints: eight distinct sequential frames, no physical weapon visible, only the lightning slash and its sparks, diagonal curved attack silhouette, all effects fully contained within each square cell.
+
+Refinement prompt:
+Edit this eight-frame lightning slash atlas. Keep exactly eight frames on the existing four-column, two-row grid and keep the saturated blue, cyan and white electric rendering style. No physical weapon or character.
+Refine the attack silhouette to read as a sweeping LIGHTNING SLASH: a sharp curved crescent ribbon of white-hot electricity with pointed ends, thin forked blue lightning along its bowed edge, and sparks trailing along the curved stroke. Reduce the broad solid blue cloud filling behind it; emphasize the clean bright curved energy arc. Show ONLY the magical electric strike.
+Correct framing: every effect must be completely contained in its own equal square cell with generous CLEAR TRANSPARENT gutters. Shrink each effect around the same fixed center to roughly 65 percent of its current size. In each 512x512 cell, all visible effect pixels, including the farthest glow, must stay within x=64..448 and y=64..448. Restore all missing cropped tips and sparks. No cross-cell overlaps. No glow extending to the atlas edges.
+Keep the slash's path consistent across all eight frames: a sweep rising from lower left toward upper right with a curved crescent energy edge, early short stroke, growing slash, full slash, brightest slash, then thinning ribbons, broken arcs and final sparse sparks. Fixed orientation, scale and alignment from frame to frame; the charge-up frames reveal only part of the same path. Do not add a bolt shooting vertically from a ground ring.
+Actual transparent alpha background, especially completely empty margins around each of the eight effects. No grid, labels, numbers, borders, checkerboard, black matte, scenery, weapons, swords, handles or people.
+

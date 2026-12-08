@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: LightningSpray_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 3438218156650264205, guid: f642646ae14344bff823f10300209c57, type: 3}
+  - {fileID: 88221168, guid: f642646ae14344bff823f10300209c57, type: 3}
+  - {fileID: 872830781, guid: f642646ae14344bff823f10300209c57, type: 3}
+  - {fileID: -313866307, guid: f642646ae14344bff823f10300209c57, type: 3}
+  - {fileID: 358233453, guid: f642646ae14344bff823f10300209c57, type: 3}
+  - {fileID: 792601249, guid: f642646ae14344bff823f10300209c57, type: 3}
+  FramesPerSecond: 8
+  ImpactFrame: 3

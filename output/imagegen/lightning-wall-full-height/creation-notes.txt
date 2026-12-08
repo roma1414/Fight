@@ -1,0 +1,24 @@
+Lightning Wall — Full Height Revision
+
+Eight animation frames, each exactly 512 x 512 pixels with a transparent RGBA background.
+The wall has been extended vertically while keeping its blue-white lightning design and shared frame alignment.
+Peak frame 04 visible height: 495 pixels.
+Peak frame 05 visible height: 498 pixels (97.3 percent of the 512-pixel canvas).
+All frames retain a fully transparent outer border.
+Horizontal sheet: LightningWall_FullHeight_8x512.png, exactly 4096 x 512 pixels.
+Frame order: left to right. Zero spacing or padding between frame cells.
+
+Unity import: Sprite Mode Multiple; Max Size 4096; Grid by Cell Size 512 x 512; Offset 0; Padding 0.
+
+Creation: built-in image generator using the supplied wall as the edit target, followed by exact frame sizing, shared vertical framing and PNG assembly.
+Every final PNG was reopened and checked for dimensions, alpha transparency and visible height.
+
+Edit prompt:
+Use case: precise-object-edit
+Edit target: the attached eight-frame lightning wall sprite atlas. It is almost correct. Preserve its electric-blue and cyan colors, three white-hot vertical lightning channels, branching cross-arcs, softly glowing translucent membrane, and formation/hold/dissipation timing. Change the HEIGHT and framing only.
+Critical requirement: at maximum size, the ACTUAL LIGHTNING WALL must occupy essentially the ENTIRE HEIGHT of each 512x512 frame. Make the main active wall run from local y=12 at the very top down to y=500 at the very bottom: about 488 pixels tall out of 512. Only a tiny 4-to-10-pixel transparent safety margin may surround its outer glow vertically. Do not leave large empty space above or below the active wall. The white lightning rails themselves, not just faint halo, must extend nearly top to bottom.
+Keep the current width and recognizable wall design; extend the wall vertically to make it tall rather than merely expanding a hazy glow. Set the same fixed bottom baseline at y=496 in every frame. Fully active frames 4 and 5 share the same height, width and alignment, with a slight flicker of the internal bolts. Preserve the progression: 1 bottom charging sparks; 2 vertical channels climb from the fixed bottom; 3 the tall wall connects; 4 full-height bright wall; 5 full-height wall flicker; 6 wall weakens; 7 broken fragments; 8 residual sparks.
+Layout: EXACTLY EIGHT equal square cells, FOUR COLUMNS and TWO ROWS, reading left to right on the top row then on the bottom row. Every cell represents exactly the same 512x512 coordinate system. No camera shifts, no independent frame scaling, no top/bottom padding at maximum height. Keep all effects within their cell and restore any clipped lightning tips.
+Transparency: true transparent alpha background. All empty areas, gutters and corners must be clear transparent, and the membrane stays translucent. Let the existing soft glow taper away within each cell, with no bleeding into neighboring frames. No black or white matte, no checkerboard, grid lines, borders, text, numbers, scenery, ground, objects, weapons or characters.
+The requested final output is eight transparent 512x512 PNG frames and a horizontal 4096x512 sheet. For this generation keep the same four-by-two atlas arrangement, so I can export the exact dimensions afterward.
+

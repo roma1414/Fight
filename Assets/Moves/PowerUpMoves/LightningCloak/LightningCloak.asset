@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Lightning Cloak
   Level: 7
-  Mana: 10
+  Mana: 30
   RoundsToCast: 0
   UsesPerFight: 1
   CastingSpeed: 10

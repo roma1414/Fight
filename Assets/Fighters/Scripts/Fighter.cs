@@ -41,6 +41,7 @@ public class Fighter : MonoBehaviour
     public const float  MIN_INTELLIGENCE_TO_REMOVE_PSYCHIC_CONTROL = 4f;
     public const float  QUICK_DRAW_TRAIT_CASTING_SPEED_INCREASE = 1.5f;
     public const float  WEAKENED_HEALTH_CO = 0.94f;
+    public const float  MAX_DAMAGE_RESISTANCE = 0.85f;
 
     //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -444,7 +445,7 @@ public class Fighter : MonoBehaviour
 
     public Enums.ControlType GetControlType() { return ControlType; }
     public float GetDamageCo() { return Mathf.Max(1 - GetDamageResistance(), MIN_DAMAGE_RESISTANCE_CO); }
-    public float GetDamageResistance() { return DamageResistance + GetTotalAttributeBonus(Enums.Attribute.DamageResistance); }
+    public float GetDamageResistance() { return Mathf.Min(MAX_DAMAGE_RESISTANCE, DamageResistance + GetTotalAttributeBonus(Enums.Attribute.DamageResistance)); }
 
     // This is currently not used. Avoid moves need to be added to the getdefensivemove logic.
     public List<Move> GetDefensiveMoves() 

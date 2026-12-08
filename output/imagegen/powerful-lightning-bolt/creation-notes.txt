@@ -1,0 +1,29 @@
+Powerful Lightning Bolt
+
+8 animation frames, exactly 512 x 512 pixels each.
+Horizontal PNG sheet: PowerfulLightningBolt_8x512.png, exactly 4096 x 512 pixels.
+True RGBA transparency; zero spacing and padding between frame cells.
+Shared charge-origin alignment near bottom center; impact above frame center.
+Each PNG was reopened to verify dimensions, transparent pixels, and fully transparent outer edges.
+The original project artwork was retained.
+
+Unity import: Sprite Mode Multiple; Max Size 4096; Grid by Cell Size 512 x 512; Offset 0; Padding 0.
+
+Creation: built-in image generator, followed by exact frame sizing, shared alignment and PNG assembly.
+
+Initial generation prompt:
+Use case: stylized-concept
+Asset type: a new powerful lightning attack game sprite animation, eight frames.
+Primary request: create a DIFFERENT, MUCH LARGER AND MORE POWERFUL lightning bolt attack than the supplied reference. Use the reference only for the electric blue/cyan palette and magical rendering style. This is a new heavy attack, visibly distinct: a thick white-hot jagged main bolt, multiple forked parallel blue lightning branches, a large sharp starburst impact, and energetic outward sparks. Clear bolt silhouettes and readable temporal progression.
+Layout: EXACTLY EIGHT square equal-size animation cells in a 4-column by 2-row grid, reading top row left to right, then bottom row left to right. Intended atlas 2048 x 1024; each cell 512 x 512. Absolutely no labels, numerals, dividers, outlines, borders or checkerboard. Actual transparent alpha background throughout all empty space.
+Shared alignment: in each 512-square cell the origin is fixed near bottom center at (256,460). The attack travels UPWARD and hits a fixed target just ABOVE the center at (256,224). Keep the charge and residual origin at the same point in every frame. The largest impact flash is centered at (256,224). Maximum branches and sparks may fill a broad area around the target but must stay inside their cell, with at least 32 pixels transparent clearance from all four edges. Never shift the origin or zoom between cells. Do not stretch the animation across neighboring cells.
+Progression: 1 a dense bright charge orb and rising tendrils at origin; 2 a thick jagged bolt shoots upward halfway to target; 3 the massive bolt reaches the target and forks outward; 4 a huge brilliant white-blue starburst erupts at the target, with three thick lightning channels joining it to the origin; 5 the maximum-power flash, branching electric crown and broad cyan sparks occupy most of the middle area, still connected to origin; 6 the main bolt narrows as strong outward shock arcs break away from target; 7 the connection disappears and scattered blue arc fragments fade around target with a faint origin spark; 8 a small sparse afterglow of residual sparks fading at the same target.
+Style: polished hand-painted fantasy combat VFX, luminous white core, saturated electric blue and cyan halo, crisp jagged branching details, strong bright maximum-power contrast. Make it visibly heavier and more dramatic than the reference, not merely a resized duplicate.
+Constraints: eight distinct consecutive frames, true transparent PNG alpha, square cells, constant alignment and scale, all glow contained within each cell, no background scene, ground, character, weapon, text, grid, or watermark.
+
+Framing correction prompt:
+Edit this eight-frame powerful lightning atlas. Preserve its blue-white lightning style, thicker multiple bolt channels, large dramatic impact flash and eight-step timing. Correct ONLY the framing, containment and transparent space.
+Keep exactly four columns and two rows of equal square cells. Each cell must have WIDE EMPTY TRANSPARENT MARGINS on every side. Repaint and restore any truncated branches so the ENTIRE effect is visible. Shrink each existing effect to 70 percent of its current size about its bottom origin, keeping its full silhouette, so even the largest flashes in frames four and five have at least 50 pixels of truly transparent space on ALL sides of their 512x512 cell. No effects may cross from one cell into a neighboring cell.
+All eight origins must be at the exact SAME relative coordinate, (256,450) in each 512x512 cell. For frames with contact flashes, the flash center is at the SAME target (256,225). The bolt travels from bottom origin UPWARD to target. Frame order remains left to right along the top row then the bottom row. Keep frame 1 charging, 2 rising, 3 first contact, 4 powerful burst, 5 maximum burst, 6 decay, 7 broken arcs, 8 fading residue.
+True transparent alpha background, including the generous gutters around all eight effects. No grid lines, borders, labels, numbers, checkerboard, ground or scene. Retain the larger heavier attack identity but ensure no crop and no overlap.
+

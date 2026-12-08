@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f22992ffeb079114cabf4a66b094a39c, type: 3}
   m_Name: SummonSkeleton
   m_EditorClassIdentifier: Assembly-CSharp::Move
-  Name: Sumon Skeleton
+  Name: Summon Skeleton
   Level: 4
   Mana: 8
   RoundsToCast: 0
-  UsesPerFight: 2
+  UsesPerFight: 1
   CastingSpeed: 3
   ID: 0
   Occular: 0
@@ -27,6 +27,7 @@ MonoBehaviour:
   Natures: 1100
   AnimationData: {fileID: 11400000, guid: 98f5253d1f41649e2a33bbdb859945aa, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

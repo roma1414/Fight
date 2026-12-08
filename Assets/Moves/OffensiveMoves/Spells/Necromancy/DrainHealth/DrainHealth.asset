@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: DrainHealth
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Drain Health
-  Level: 8
-  Mana: 18
+  Level: 7
+  Mana: 16
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 4
@@ -27,6 +27,7 @@ MonoBehaviour:
   Natures: 1100
   AnimationData: {fileID: 11400000, guid: ebc94b7b3d2044429be33a360caf4e7a, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

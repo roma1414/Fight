@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Wall of Wind
   Level: 5
-  Mana: 18
+  Mana: 15
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 6
@@ -27,6 +27,7 @@ MonoBehaviour:
   Natures: 0d00
   AnimationData: {fileID: 11400000, guid: 18b2d9b949a3140fbbc2b83d35496dfc, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

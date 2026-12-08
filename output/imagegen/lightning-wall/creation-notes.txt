@@ -1,0 +1,35 @@
+Lightning Wall — Defensive Move
+
+Eight animation frames of a blue-white lightning wall forming, holding and dissipating.
+Only the defensive energy barrier is visible; no character, weapon or environment.
+Individual frames: exactly 512 x 512 pixels, transparent RGBA PNG.
+Horizontal sheet: LightningWall_8x512.png, exactly 4096 x 512 pixels.
+Frame order: left to right. Zero spacing or padding between frame cells.
+All frames share the same cell coordinates and scale.
+
+Unity import: Sprite Mode Multiple; Max Size 4096; Grid by Cell Size 512 x 512; Offset 0; Padding 0.
+
+Creation: built-in image generator, followed by exact frame sizing, transparent border cleanup and PNG assembly.
+Every final PNG was reopened and checked for dimensions and alpha transparency.
+
+Generation prompt:
+Use case: stylized-concept
+Asset type: production fantasy fighting-game combat VFX sprite animation, LIGHTNING WALL defensive move.
+Primary request: create EIGHT sequential animation frames of a tall magical lightning wall that forms a defensive barrier. Show ONLY the lightning energy wall, with no character, weapon, scenery, ground or objects.
+Appearance: a broad upright rectangular wall of electric-blue and cyan branching lightning, white-hot vertical bolts connecting the top and bottom of the barrier, horizontal cross-arcs weaving between the upright bolts, fine electric sparks around the edges, and a subtle translucent blue energy membrane. The center remains partially transparent so it reads as an energy barrier, not a solid blue rectangle. Mostly straight vertical wall silhouette with energized irregular edges. This must clearly read as a protective WALL, not a single lightning bolt, slash, orb, explosion, dome or shield icon.
+Style: polished hand-painted fantasy game VFX, luminous white cores, saturated electric blue and cyan glow, crisp branching filaments and sparking detail, consistent with blue-white magical electricity.
+Shared composition: each frame is a 512x512 square. The fully developed wall occupies approximately x=115..397 and y=65..447, centered horizontally. Fixed base along y=440 and fixed wall center at (256,256); identical camera, scale and placement across frames. ALL sparks and glow stay within x=60..452 and y=40..472, with generous fully transparent clearance from each cell edge. Keep top and bottom of wall inside the frame. No floor or pedestal.
+Animation: 1 sparse small electric sparks along the bottom line where the wall will appear; 2 three thin lightning channels climb upward from the same bottom line; 3 additional vertical channels and connecting cross-arcs form the full wall outline; 4 a strong bright complete rectangular lightning barrier with a translucent center; 5 a sustained peak barrier with different branching flicker, no change to its fixed size or location; 6 the wall begins to weaken, membrane dissolves and some channels break; 7 scattered vertical lightning fragments and small edge sparks linger along the former wall; 8 only a few faint residual sparks at the bottom and sides. Eight distinct consecutive time steps, clear build-up, hold and dissipation.
+Atlas layout: EXACTLY EIGHT equal square cells arranged FOUR COLUMNS and TWO ROWS. Read frames left to right on the first row, then left to right on the second row. Intended atlas 2048x1024, cells 512x512. No overlaps between cells and no cropped glow. Do not independently recenter each frame.
+Background: TRUE TRANSPARENT ALPHA in every empty area and around every effect. The wall membrane is translucent and its outer margins are fully clear. No black, white or checkerboard background, no opaque rectangular matte, no grid lines, labels, numbers, borders or watermark.
+Constraints: only the lightning defensive WALL is visible; eight frames; constant alignment; true transparency; no characters, weapons, environment, ground, rock pillars, physical fence or UI shield symbol.
+
+
+Framing and glow refinement prompt:
+Edit this eight-frame lightning wall animation. Preserve the eight-stage sequence, the electric-blue and white lightning wall design, and the 4-column by 2-row square-cell layout.
+Correct the excessive glow and framing. REMOVE the huge gray-white fog, smoke, cloudy halo and diffuse opaque-looking aura around every wall. Replace it with a tight clean cyan neon glow close to the lightning filaments. Keep a subtle translucent blue membrane only BETWEEN the wall's outer lightning rails. The area outside the wall must be truly CLEAR TRANSPARENT, not foggy blue, gray, white or black.
+Shrink every complete effect, including every spark and glow, to roughly 70 percent of its current size about the SAME cell center. Every square cell must have generous clear transparent margins on all four sides. Nothing can reach or cross any cell boundary. Restore any previously cropped lightning tips. In a 512x512 cell, ALL effect pixels should lie within x=85..427 and y=50..462. The fixed bottom edge is at y=425, and the top of the fully formed wall is around y=90. Keep alignment and size fixed across all frames.
+Keep EXACTLY eight square frames, FOUR COLUMNS and TWO ROWS. Reading order: top row left to right, then bottom row left to right. 1 small bottom sparks, 2 thin upright bolts rising, 3 wall beginning to connect, 4 bright full defensive wall, 5 active flickering full wall, 6 wall weakening, 7 broken electric fragments, 8 faint residual sparks.
+A defensive WALL of lightning only. No character, weapon, ground, scenery, pedestal, fence, physical poles, smoke, fog, labels, grid lines, borders, checkerboard or watermark. Actual transparent alpha background with transparent gutters.
+
+

@@ -1,0 +1,217 @@
+{
+  "cell_height" : 512,
+  "cell_width" : 512,
+  "columns" : 8,
+  "frame_count" : 8,
+  "frames" : [
+    {
+      "alpha_bbox" : [
+        155,
+        265,
+        354,
+        493
+      ],
+      "file" : "PowerfulLightningBolt_01.png",
+      "height" : 512,
+      "impact_centroid" : [
+        253.63247425051213,
+        289.45036387095507
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 28992,
+      "transparent_pixels" : 233152,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        147,
+        191,
+        363,
+        495
+      ],
+      "file" : "PowerfulLightningBolt_02.png",
+      "height" : 512,
+      "impact_centroid" : [
+        250.73085089568929,
+        278.66320754756845
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 40927,
+      "transparent_pixels" : 221217,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        113,
+        128,
+        379,
+        495
+      ],
+      "file" : "PowerfulLightningBolt_03.png",
+      "height" : 512,
+      "impact_centroid" : [
+        257.57810059388123,
+        252.58299163844049
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 63927,
+      "transparent_pixels" : 198217,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        73,
+        95,
+        430,
+        496
+      ],
+      "file" : "PowerfulLightningBolt_04.png",
+      "height" : 512,
+      "impact_centroid" : [
+        258.33559515070465,
+        242.15183021041031
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 90466,
+      "transparent_pixels" : 171678,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        51,
+        94,
+        450,
+        497
+      ],
+      "file" : "PowerfulLightningBolt_05.png",
+      "height" : 512,
+      "impact_centroid" : [
+        256.81736026613601,
+        241.74093343782829
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 109426,
+      "transparent_pixels" : 152718,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        52,
+        107,
+        437,
+        493
+      ],
+      "file" : "PowerfulLightningBolt_06.png",
+      "height" : 512,
+      "impact_centroid" : [
+        256.50126540364738,
+        241.06138246138443
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 95789,
+      "transparent_pixels" : 166355,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        66,
+        119,
+        440,
+        491
+      ],
+      "file" : "PowerfulLightningBolt_07.png",
+      "height" : 512,
+      "impact_centroid" : [
+        252.9850744075498,
+        239.7682694341454
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 81398,
+      "transparent_pixels" : 180746,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    },
+    {
+      "alpha_bbox" : [
+        100,
+        132,
+        420,
+        484
+      ],
+      "file" : "PowerfulLightningBolt_08.png",
+      "height" : 512,
+      "impact_centroid" : [
+        261.71229949601394,
+        233.9022473559574
+      ],
+      "max_boundary_alpha" : 0,
+      "opaque_pixels" : 0,
+      "origin" : [
+        256,
+        460
+      ],
+      "partial_alpha_pixels" : 55300,
+      "transparent_pixels" : 206844,
+      "uniform_scale" : 1.3300000000000001,
+      "width" : 512
+    }
+  ],
+  "padding" : 0,
+  "rows" : 1,
+  "sheet" : {
+    "alpha_bbox" : [
+      155,
+      94,
+      4004,
+      497
+    ],
+    "height" : 512,
+    "max_boundary_alpha" : 0,
+    "opaque_pixels" : 0,
+    "partial_alpha_pixels" : 566225,
+    "transparent_pixels" : 1530927,
+    "width" : 4096
+  },
+  "spacing" : 0
+}

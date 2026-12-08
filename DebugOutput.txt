@@ -1,25 +1,29 @@
 Round 1
 
-Lightning Blade  +  Water Witch  +  Paladin  vs  Orc  +  Necromancer  +  Fire Mage  +  Mystic Assassin
+Water Witch  +  Lightning Blade  vs  Paladin
 
+Water Witch   Overall: 8.51  Health: 100  Mana: 220  Health Co = 1
 Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
-Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+
 Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
-Orc   Overall: 7.88  Health: 100  Mana: 100  Health Co = 1
-Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
-Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
-Mystic Assassin   Overall: 7.15  Health: 100  Mana: 140  Health Co = 1
-
 ###################################################################
 ###################################################################
 
-Lightning Blade uses Lightning Cloak!
+Lightning Blade uses Lightning Cloak against Lightning Blade!
 
-Mystic Assassin uses Throwing Knife against Lightning Blade!
-It misses Lightning Blade!
-Paladin uses Heal Team on all members of team 1!
-Lightning Blade recovers 0 health!
-Water Witch recovers 0 health!
-Paladin recovers 0 health!
-Orc uses Berserker Rage!
+Paladin uses Holy Blade against Water Witch!
+It misses Water Witch!
+Water Witch uses Water Bubble against Lightning Blade!
+
+
+
+Round 2
+
+Water Witch  +  Lightning Blade  vs  Paladin
+
+Water Witch   Overall: 8.33  Health: 100  Mana: 200  Health Co = 1
+Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak Water Bubble
+
+Paladin   Overall: 7.448  Health: 100  Mana: 147  Health Co = 1
+

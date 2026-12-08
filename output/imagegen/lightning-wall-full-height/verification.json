@@ -1,0 +1,173 @@
+{
+  "cell_height": 512,
+  "cell_width": 512,
+  "columns": 8,
+  "frame_count": 8,
+  "frames": [
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        84,
+        410,
+        427,
+        504
+      ],
+      "file": "LightningWall_FullHeight_01.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 18168,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 243976,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        88,
+        16,
+        427,
+        504
+      ],
+      "file": "LightningWall_FullHeight_02.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 117754,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 144390,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        91,
+        13,
+        424,
+        504
+      ],
+      "file": "LightningWall_FullHeight_03.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 138874,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 123270,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        86,
+        9,
+        428,
+        504
+      ],
+      "file": "LightningWall_FullHeight_04.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 152972,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 109172,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        86,
+        6,
+        431,
+        504
+      ],
+      "file": "LightningWall_FullHeight_05.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 157185,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 104959,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        79,
+        7,
+        432,
+        507
+      ],
+      "file": "LightningWall_FullHeight_06.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 161318,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 100826,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        77,
+        8,
+        426,
+        507
+      ],
+      "file": "LightningWall_FullHeight_07.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 152089,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 110055,
+      "width": 512
+    },
+    {
+      "alignment": "shared cell coordinates",
+      "alpha_bbox": [
+        78,
+        14,
+        429,
+        507
+      ],
+      "file": "LightningWall_FullHeight_08.png",
+      "height": 512,
+      "max_boundary_alpha": 0,
+      "opaque_pixels": 0,
+      "partial_alpha_pixels": 101279,
+      "scale_x": 0.92,
+      "scale_y": 1.15,
+      "transparent_pixels": 160865,
+      "width": 512
+    }
+  ],
+  "padding": 0,
+  "rows": 1,
+  "sheet": {
+    "alpha_bbox": [
+      84,
+      6,
+      4013,
+      507
+    ],
+    "height": 512,
+    "max_boundary_alpha": 0,
+    "opaque_pixels": 0,
+    "partial_alpha_pixels": 999639,
+    "transparent_pixels": 1097513,
+    "width": 4096
+  },
+  "spacing": 0,
+  "peak_visible_heights_px": [
+    495,
+    498
+  ]
+}

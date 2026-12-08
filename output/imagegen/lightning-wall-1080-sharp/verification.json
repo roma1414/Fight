@@ -1,0 +1,167 @@
+{
+  "atlas" : {
+    "columns" : 4,
+    "file" : "LightningWall_1080_Atlas4x2.png",
+    "height" : 2160,
+    "rows" : 2,
+    "width" : 4320
+  },
+  "cell_height" : 1080,
+  "cell_width" : 1080,
+  "frame_count" : 8,
+  "frames" : [
+    {
+      "alpha_bbox" : [
+        171,
+        860,
+        908,
+        1064
+      ],
+      "file" : "LightningWall_1080_01.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 148,
+      "partial_alpha_pixels" : 79934,
+      "transparent_pixels" : 1086318,
+      "visible_height" : 204,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        177,
+        23,
+        903,
+        1064
+      ],
+      "file" : "LightningWall_1080_02.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 889,
+      "partial_alpha_pixels" : 507872,
+      "transparent_pixels" : 657639,
+      "visible_height" : 1041,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        186,
+        21,
+        893,
+        1064
+      ],
+      "file" : "LightningWall_1080_03.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 1921,
+      "partial_alpha_pixels" : 610980,
+      "transparent_pixels" : 553499,
+      "visible_height" : 1043,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        182,
+        21,
+        898,
+        1063
+      ],
+      "file" : "LightningWall_1080_04.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 1682,
+      "partial_alpha_pixels" : 663752,
+      "transparent_pixels" : 500966,
+      "visible_height" : 1042,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        181,
+        10,
+        901,
+        1061
+      ],
+      "file" : "LightningWall_1080_05.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 1416,
+      "partial_alpha_pixels" : 682536,
+      "transparent_pixels" : 482448,
+      "visible_height" : 1051,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        164,
+        11,
+        915,
+        1067
+      ],
+      "file" : "LightningWall_1080_06.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 894,
+      "partial_alpha_pixels" : 721539,
+      "transparent_pixels" : 443967,
+      "visible_height" : 1056,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        34,
+        14,
+        904,
+        1056
+      ],
+      "file" : "LightningWall_1080_07.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 344,
+      "partial_alpha_pixels" : 673174,
+      "transparent_pixels" : 492882,
+      "visible_height" : 1042,
+      "width" : 1080
+    },
+    {
+      "alpha_bbox" : [
+        169,
+        28,
+        905,
+        1055
+      ],
+      "file" : "LightningWall_1080_08.png",
+      "height" : 1080,
+      "max_boundary_alpha" : 0,
+      "native_source_height" : 1254,
+      "native_source_width" : 1254,
+      "opaque_pixels" : 713,
+      "partial_alpha_pixels" : 415267,
+      "transparent_pixels" : 750420,
+      "visible_height" : 1027,
+      "width" : 1080
+    }
+  ],
+  "padding" : 0,
+  "spacing" : 0,
+  "strip" : {
+    "columns" : 8,
+    "file" : "LightningWall_1080_8x1080.png",
+    "height" : 1080,
+    "rows" : 1,
+    "width" : 8640
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Water Prison",
+  "frame_width": 512,
+  "frame_height": 512,
+  "loop": false,
+  "sheet": {
+    "file": "Water_Prison_SpriteSheet_4x3_512.png",
+    "columns": 4,
+    "rows": 3,
+    "order": "left_to_right_then_top_to_bottom"
+  },
+  "frames": [
+    {"file": "frames/water_prison_01.png", "seconds": 0.08},
+    {"file": "frames/water_prison_02.png", "seconds": 0.08},
+    {"file": "frames/water_prison_03.png", "seconds": 0.08},
+    {"file": "frames/water_prison_04.png", "seconds": 0.10},
+    {"file": "frames/water_prison_05.png", "seconds": 0.20},
+    {"file": "frames/water_prison_06.png", "seconds": 0.20},
+    {"file": "frames/water_prison_07.png", "seconds": 0.20},
+    {"file": "frames/water_prison_08.png", "seconds": 0.10},
+    {"file": "frames/water_prison_09.png", "seconds": 0.08},
+    {"file": "frames/water_prison_10.png", "seconds": 0.08},
+    {"file": "frames/water_prison_11.png", "seconds": 0.08},
+    {"file": "frames/water_prison_12.png", "seconds": 0.12}
+  ]
+}

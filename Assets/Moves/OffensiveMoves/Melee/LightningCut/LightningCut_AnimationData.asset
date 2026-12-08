@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: LightningCut_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 3563534744603124654, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: -461614083, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: 2077852650, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: 288288248, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: -1536639172, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: 501726989, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: 837469484, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  - {fileID: 1136642918, guid: e1b791644ae634713a3575573f037efe, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 4

@@ -1,0 +1,26 @@
+Lightning Slash — Left to Right
+
+Eight frames of a lightning slash traveling from the left toward the right along a slight downward arc.
+Only the electric strike and its fading trail are visible; no physical weapon or character.
+Individual frames: exactly 512 x 512 pixels, transparent RGBA PNG.
+Horizontal sheet: LightningSlash_LeftToRight_8x512.png, exactly 4096 x 512 pixels.
+Frame order: left to right. Zero spacing or padding between frame cells.
+Shared cell coordinates and consistent scale across all eight frames.
+
+Unity import: Sprite Mode Multiple; Max Size 4096; Grid by Cell Size 512 x 512; Offset 0; Padding 0.
+
+Creation: built-in image generator, followed by exact frame sizing, transparent border cleanup and PNG assembly.
+Every final PNG was reopened and checked for dimensions and alpha transparency.
+
+Generation prompt:
+Use case: stylized-concept
+Asset type: production fighting-game VFX sprite animation, lightning SLASH ONLY.
+Primary request: EIGHT sequential frames of an electric slash that starts on the LEFT and travels toward the RIGHT in a SLIGHT DOWNWARD ARC. Show only the blue-white energy strike and trailing sparks. No physical weapon, sword, handle, character, hand, body, ground, or environment.
+Use electric-blue/cyan color and painted luminous white-core rendering. The slash has a new shallow, nearly horizontal silhouette.
+Motion and geometry: a primarily HORIZONTAL slash traveling LEFT TO RIGHT, with a gentle downward bow. In each local 512x512 frame, the fixed slash path begins around (70,215), bends gently downward through (250,235), and ends around (440,295). The curve should look like a wide, very shallow curve that descends smoothly toward the right, not a vertical crescent and not a diagonal rising stroke. Its width is roughly THREE TIMES its height. The trailing tail is on the LEFT; the leading bright point advances toward the RIGHT. Tiny electric forks and sparks follow the same shallow path.
+Animation: 1 a short white-blue initial streak at the left starting point; 2 the bright leading point moves right to x=140 with a short trailing streak; 3 it reaches x=230 as the arc bends gently downward; 4 it reaches x=330 with a long curved energy ribbon trailing left; 5 it reaches the right endpoint x=430 and the shallow horizontal slash is fully visible; 6 the rightward tip and long left trail begin breaking into thin electric strands; 7 fragmented sparks and short jagged electric lines fade along the same shallow horizontal arc; 8 a few faint remaining sparks near the right endpoint. Show distinct time progression. Maintain the SAME coordinate system and path in every cell; do not center or independently enlarge each time step.
+Style: crisp white-hot narrow leading edge, vivid electric-blue and cyan halo, a few jagged branching lightning filaments, polished hand-painted fantasy attack effect. Keep negative transparent space above and below the shallow horizontal arc. Avoid a large blue cloud, thick feather shape, explosion ball, or vertical bolt.
+Atlas layout: EXACTLY EIGHT equal square cells, FOUR COLUMNS and TWO ROWS, read left to right in the top row then left to right in the bottom row. Intended 2048x1024 atlas, eight 512x512 cells. All visible pixels and glow must stay within x=45..467 and y=130..380 of their own cell, leaving ample TRANSPARENT margins on all sides. No cross-cell overlap, no clipping.
+Background: actual transparent alpha in all empty space. No black matte, white rectangle, checkerboard, grid lines, borders, labels, numbers or watermark.
+Constraints: left-to-right travel, only a SLIGHT DOWNWARD ARC, horizontal width much greater than height, no weapon visible, eight distinct sequential frames, constant scale and placement, truly transparent background.
+

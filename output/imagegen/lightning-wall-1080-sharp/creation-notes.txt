@@ -1,0 +1,19 @@
+Lightning Wall — Sharp 1080 Edition
+
+8 transparent RGBA PNG animation frames, exactly 1080 x 1080 pixels each.
+The lightning filaments were rebuilt individually at higher native detail, with narrower glow and cleaner edges, then downsampled to the final dimensions.
+The active wall still occupies almost the entire height of its frame.
+All frames preserve the centered wall placement and lower baseline; the outer borders are fully transparent.
+
+Files:
+LightningWall_1080_01.png through LightningWall_1080_08.png: individual frames.
+LightningWall_1080_8x1080.png: horizontal strip, 8640 x 1080 pixels, frames left to right.
+LightningWall_1080_Atlas4x2.png: four columns by two rows, 4320 x 2160 pixels; top row left to right, then bottom row left to right.
+No spacing or padding between cells in either sheet.
+verification.json: dimensions, source resolution and alpha measurements for every final frame.
+generation-prompts.txt: the exact edit prompt used for each frame.
+
+Unity import: Sprite Mode Multiple; Grid by Cell Size 1080 x 1080; Offset 0; Padding 0. Import at the image's native dimensions to preserve the 1080-pixel frame size. The 4x2 atlas provides the same frames in a more compact sheet.
+
+Creation: built-in image generator for all eight individual frame edits, followed by exact-size PNG export and sheet assembly. Each exported PNG was reopened to verify its dimensions and transparency.
+

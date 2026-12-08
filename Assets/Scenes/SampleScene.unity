@@ -4519,6 +4519,63 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1001 &821224475
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 856.0282
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 523.78345
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431560189901666705, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7832033495795296238, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
+      propertyPath: m_Name
+      value: FireSpirit
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4b58290f40e5a4bcbb1ae5c6e378dd37, type: 3}
 --- !u!1 &821776309
 GameObject:
   m_ObjectHideFlags: 0
@@ -5066,17 +5123,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &898992118 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
-  m_PrefabInstance: {fileID: 6504874435088330228}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &908108378
 GameObject:
   m_ObjectHideFlags: 0
@@ -5891,10 +5937,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
-      propertyPath: ControlType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5664951683968972860, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
       propertyPath: m_LocalPosition.x
       value: 997.67236
@@ -7717,6 +7759,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
+      propertyPath: Speed
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
       propertyPath: ControlType
       value: 0
       objectReference: {fileID: 0}
@@ -8468,17 +8514,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1542622629}
   m_CullTransparentMesh: 1
---- !u!114 &1546368968 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
-  m_PrefabInstance: {fileID: 1791903755187291977}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1550053192
 GameObject:
   m_ObjectHideFlags: 0
@@ -8974,7 +9009,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -80}
-  m_SizeDelta: {x: 1280, y: 540}
+  m_SizeDelta: {x: 1400, y: 540}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1628559928
 MonoBehaviour:
@@ -9953,17 +9988,6 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
---- !u!114 &1839092190 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3090061917713705068, guid: 8696b875ec2f94bfca85204a54ec1bc0, type: 3}
-  m_PrefabInstance: {fileID: 1979974253}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1845298608
 GameObject:
   m_ObjectHideFlags: 0
@@ -11310,16 +11334,12 @@ MonoBehaviour:
   NarutoMode: 0
   Teams: 2
   Team1:
-  - {fileID: 706071924}
   - {fileID: 1395846310}
-  - {fileID: 1220586814}
+  - {fileID: 706071924}
   Team2:
-  - {fileID: 1546368968}
-  - {fileID: 898992118}
-  - {fileID: 175420731}
-  - {fileID: 1839092190}
+  - {fileID: 1220586814}
   Team3: []
-  MapArt: {fileID: 11400000, guid: 8db9935284372459cb088b91cb4fa35c, type: 2}
+  MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}
   SelectMoveWindow: {fileID: 646679253}
   DynamicPanel: {fileID: 38690770}
@@ -11956,6 +11976,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
+      propertyPath: ControlType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7351039366559630243, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
       propertyPath: m_Name
       value: LightningBlade
@@ -12096,4 +12120,5 @@ SceneRoots:
   - {fileID: 933464908}
   - {fileID: 1791903755187291977}
   - {fileID: 5374974486738129342}
+  - {fileID: 821224475}
   - {fileID: 800475761}

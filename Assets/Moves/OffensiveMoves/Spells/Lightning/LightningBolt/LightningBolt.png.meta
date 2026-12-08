@@ -1,0 +1,749 @@
+fileFormatVersion: 2
+guid: b384ca44659614458a672f7f10759de2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6278663978556736651
+    second: LightningBolt_0
+  - first:
+      213: -3367161271319429426
+    second: LightningBolt_1
+  - first:
+      213: -4856906298093138296
+    second: LightningBolt_2
+  - first:
+      213: -1531476392709230814
+    second: LightningBolt_3
+  - first:
+      213: -2266621665907121011
+    second: LightningBolt_4
+  - first:
+      213: -6912179747299553392
+    second: LightningBolt_5
+  - first:
+      213: -3274856220604481564
+    second: LightningBolt_6
+  - first:
+      213: 2471522844723295094
+    second: LightningBolt_7
+  - first:
+      213: 616405264716253483
+    second: LightningBolt_8
+  - first:
+      213: 5989973274402215670
+    second: LightningBolt_9
+  - first:
+      213: -8261826173669893943
+    second: LightningBolt_10
+  - first:
+      213: -6030608823443981075
+    second: LightningBolt_11
+  - first:
+      213: 4805480360787222578
+    second: LightningBolt_12
+  - first:
+      213: -6855703039008032800
+    second: LightningBolt_13
+  - first:
+      213: -3653244759824703057
+    second: LightningBolt_14
+  - first:
+      213: -544192533355211044
+    second: LightningBolt_15
+  - first:
+      213: 2501228194463481864
+    second: LightningBolt_16
+  - first:
+      213: -4406925874030944275
+    second: LightningBolt_17
+  - first:
+      213: -6473247809169995810
+    second: LightningBolt_18
+  - first:
+      213: -379963427778238825
+    second: LightningBolt_19
+  - first:
+      213: -2215103787044922146
+    second: LightningBolt_20
+  - first:
+      213: 6186243736621001648
+    second: LightningBolt_21
+  - first:
+      213: -8583833832780035979
+    second: LightningBolt_22
+  - first:
+      213: -6181264477922523553
+    second: LightningBolt_23
+  - first:
+      213: -6877570790850251883
+    second: LightningBolt_24
+  - first:
+      213: 7302550616879600670
+    second: LightningBolt_25
+  - first:
+      213: -1659718107579232229
+    second: LightningBolt_26
+  - first:
+      213: 7910517264000721292
+    second: LightningBolt_27
+  - first:
+      213: -1825656160366487970
+    second: LightningBolt_28
+  - first:
+      213: 6241002428325170480
+    second: LightningBolt_29
+  - first:
+      213: -4901529720527270798
+    second: LightningBolt_30
+  - first:
+      213: 387599137440183451
+    second: LightningBolt_31
+  - first:
+      213: 327776119653919578
+    second: LightningBolt_32
+  - first:
+      213: 2759267619323453958
+    second: LightningBolt_33
+  - first:
+      213: -6477674013224349431
+    second: LightningBolt_34
+  - first:
+      213: -408193456924220892
+    second: LightningBolt_35
+  - first:
+      213: 4443925205403323568
+    second: LightningBolt_36
+  - first:
+      213: -3915912358577709156
+    second: LightningBolt_37
+  - first:
+      213: -1602562104883400241
+    second: LightningBolt_38
+  - first:
+      213: 4791233964336610580
+    second: LightningBolt_39
+  - first:
+      213: 8746949467052197748
+    second: LightningBolt_40
+  - first:
+      213: 2733442782488447189
+    second: LightningBolt_41
+  - first:
+      213: -8163248066801129616
+    second: LightningBolt_42
+  - first:
+      213: -9001891749871192745
+    second: LightningBolt_43
+  - first:
+      213: -4354096631732511144
+    second: LightningBolt_44
+  - first:
+      213: -3665986450655230059
+    second: LightningBolt_45
+  - first:
+      213: -6086455098673269456
+    second: LightningBolt_46
+  - first:
+      213: -8469808192430067755
+    second: LightningBolt_47
+  - first:
+      213: -5928479007229359691
+    second: LightningBolt_48
+  - first:
+      213: 8302816684454504364
+    second: LightningBolt_49
+  - first:
+      213: 8008719336215193824
+    second: LightningBolt_50
+  - first:
+      213: 9160251483211346590
+    second: LightningBolt_51
+  - first:
+      213: -3586919555748665233
+    second: LightningBolt_52
+  - first:
+      213: 1406782423007025892
+    second: LightningBolt_53
+  - first:
+      213: -8690721748971762557
+    second: LightningBolt_54
+  - first:
+      213: 3264835004772953521
+    second: LightningBolt_55
+  - first:
+      213: 4614642045599462265
+    second: LightningBolt_56
+  - first:
+      213: -2083900836210215250
+    second: LightningBolt_57
+  - first:
+      213: 5530903766715681855
+    second: LightningBolt_58
+  - first:
+      213: -9012702266218244162
+    second: LightningBolt_59
+  - first:
+      213: 7761949276680887933
+    second: LightningBolt_60
+  - first:
+      213: -7422588981208986528
+    second: LightningBolt_61
+  - first:
+      213: 6348317264429863243
+    second: LightningBolt_62
+  - first:
+      213: 7092509547447868809
+    second: LightningBolt_63
+  - first:
+      213: 9169685306500028565
+    second: LightningBolt_64
+  - first:
+      213: 2828261843727658188
+    second: LightningBolt_65
+  - first:
+      213: 1981151576204459784
+    second: LightningBolt_66
+  - first:
+      213: 5206657959678641130
+    second: LightningBolt_67
+  - first:
+      213: -6848529884012164271
+    second: LightningBolt_68
+  - first:
+      213: 6781075239451300818
+    second: LightningBolt_69
+  - first:
+      213: 1257701806612044145
+    second: LightningBolt_70
+  - first:
+      213: -2500031453056769117
+    second: LightningBolt_71
+  - first:
+      213: -4185749623106532986
+    second: LightningBolt_72
+  - first:
+      213: 6832874191436256197
+    second: LightningBolt_73
+  - first:
+      213: 5182154380704060816
+    second: LightningBolt_74
+  - first:
+      213: -7805255811351185601
+    second: LightningBolt_75
+  - first:
+      213: 6711013208053153898
+    second: LightningBolt_76
+  - first:
+      213: -1333140879345575887
+    second: LightningBolt_77
+  - first:
+      213: -5752117277335312972
+    second: LightningBolt_78
+  - first:
+      213: 9042839904593952424
+    second: LightningBolt_79
+  - first:
+      213: -5513392964701370260
+    second: LightningBolt_80
+  - first:
+      213: -7697540302306176498
+    second: LightningBolt_81
+  - first:
+      213: -5718472733421325801
+    second: LightningBolt_82
+  - first:
+      213: 7783866241601457463
+    second: LightningBolt_83
+  - first:
+      213: -1809703798707104639
+    second: LightningBolt_84
+  - first:
+      213: 3721840474945204904
+    second: LightningBolt_85
+  - first:
+      213: 2407332324539887242
+    second: LightningBolt_86
+  - first:
+      213: 5273072584920648244
+    second: LightningBolt_87
+  - first:
+      213: 2567586728114479506
+    second: LightningBolt_88
+  - first:
+      213: 4682865118598743487
+    second: LightningBolt_89
+  - first:
+      213: 3110359945239706257
+    second: LightningBolt_90
+  - first:
+      213: -6624481795196742495
+    second: LightningBolt_91
+  - first:
+      213: 1847579723605310662
+    second: LightningBolt_92
+  - first:
+      213: 7927790062641453135
+    second: LightningBolt_93
+  - first:
+      213: 5955340505665995054
+    second: LightningBolt_94
+  - first:
+      213: -4837953248134154198
+    second: LightningBolt_95
+  - first:
+      213: 5216139015594247227
+    second: LightningBolt_96
+  - first:
+      213: -3884204350189897693
+    second: LightningBolt_97
+  - first:
+      213: -7174969227815592678
+    second: LightningBolt_98
+  - first:
+      213: -605705089704184788
+    second: LightningBolt_99
+  - first:
+      213: -2109610942002789826
+    second: LightningBolt_100
+  - first:
+      213: 5939804213827873136
+    second: LightningBolt_101
+  - first:
+      213: -2383189239610341791
+    second: LightningBolt_102
+  - first:
+      213: -5818601641141904251
+    second: LightningBolt_103
+  - first:
+      213: 6195635654541213356
+    second: LightningBolt_104
+  - first:
+      213: 6929150735262633279
+    second: LightningBolt_105
+  - first:
+      213: 7180146797412439130
+    second: LightningBolt_106
+  - first:
+      213: -3027990762149523769
+    second: LightningBolt_107
+  - first:
+      213: -6841355470186070777
+    second: LightningBolt_108
+  - first:
+      213: -3874699364084484368
+    second: LightningBolt_109
+  - first:
+      213: -3404996459052354978
+    second: LightningBolt_110
+  - first:
+      213: -8930599330218238686
+    second: LightningBolt_111
+  - first:
+      213: -909723126422139133
+    second: LightningBolt_112
+  - first:
+      213: -5929524509891634610
+    second: LightningBolt_113
+  - first:
+      213: -4652020527886292011
+    second: LightningBolt_114
+  - first:
+      213: 8844356298547946740
+    second: LightningBolt_115
+  - first:
+      213: -8070073140730090841
+    second: LightningBolt_116
+  - first:
+      213: -1182793381599421596
+    second: LightningBolt_117
+  - first:
+      213: -1978722698844715982
+    second: LightningBolt_118
+  - first:
+      213: -544707434922366789
+    second: LightningBolt_119
+  - first:
+      213: -5043541741965891673
+    second: LightningBolt_120
+  - first:
+      213: -324037632823170706
+    second: LightningBolt_121
+  - first:
+      213: -4932238932919931058
+    second: LightningBolt_122
+  - first:
+      213: 4228375197917798101
+    second: LightningBolt_123
+  - first:
+      213: 5989609255846582326
+    second: LightningBolt_124
+  - first:
+      213: 3277135318492059522
+    second: LightningBolt_125
+  - first:
+      213: -3325009448331436723
+    second: LightningBolt_126
+  - first:
+      213: 8048053491576347000
+    second: LightningBolt_127
+  - first:
+      213: 5330456535855334394
+    second: LightningBolt_128
+  - first:
+      213: 3794225482982845449
+    second: LightningBolt_129
+  - first:
+      213: -8476057010656618373
+    second: LightningBolt_130
+  - first:
+      213: -8967659123208584449
+    second: LightningBolt_131
+  - first:
+      213: -2625388297989662313
+    second: LightningBolt_132
+  - first:
+      213: 8255515173713768453
+    second: LightningBolt_133
+  - first:
+      213: -7324653336156895085
+    second: LightningBolt_134
+  - first:
+      213: -3480505752383846287
+    second: LightningBolt_135
+  - first:
+      213: 6715565665688811086
+    second: LightningBolt_136
+  - first:
+      213: -8144487521530845729
+    second: LightningBolt_137
+  - first:
+      213: -875040280734416316
+    second: LightningBolt_138
+  - first:
+      213: 4344830071404268699
+    second: LightningBolt_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningBolt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bb5169064bdd8a0800000000000000
+      internalID: -6278663978556736651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_1
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece7d89e9a07541d0800000000000000
+      internalID: -3367161271319429426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e0dc2747dc89cb0800000000000000
+      internalID: -4856906298093138296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_3
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f6baeb55a1fbae0800000000000000
+      internalID: -1531476392709230814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84e66b9a975b80e0800000000000000
+      internalID: -2266621665907121011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f8f8264210310a0800000000000000
+      internalID: -6912179747299553392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef34684e9f5d82d0800000000000000
+      internalID: -3274856220604481564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBolt_7
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673befdbeec9c4220800000000000000
+      internalID: 2471522844723295094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6db6e6a6212ac4f34a2f80764e625dea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":443.0,"y":443.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LightningBolt_0: -6278663978556736651
+      LightningBolt_1: -3367161271319429426
+      LightningBolt_2: -4856906298093138296
+      LightningBolt_3: -1531476392709230814
+      LightningBolt_4: -2266621665907121011
+      LightningBolt_5: -6912179747299553392
+      LightningBolt_6: -3274856220604481564
+      LightningBolt_7: 2471522844723295094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

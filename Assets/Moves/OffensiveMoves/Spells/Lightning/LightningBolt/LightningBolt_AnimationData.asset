@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: LightningBolt_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: -6278663978556736651, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -3367161271319429426, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -4856906298093138296, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -1531476392709230814, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -2266621665907121011, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -6912179747299553392, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: -3274856220604481564, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  - {fileID: 2471522844723295094, guid: b384ca44659614458a672f7f10759de2, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 4

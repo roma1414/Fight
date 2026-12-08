@@ -20,6 +20,24 @@ TextureImporter:
   - first:
       213: -7739939881270325005
     second: LightningBlade_Body_5
+  - first:
+      213: 7021534374761681781
+    second: LightningBlade_Body_6
+  - first:
+      213: -6545829998119803096
+    second: LightningBlade_Body_7
+  - first:
+      213: 8320674119412574304
+    second: LightningBlade_Body_8
+  - first:
+      213: -7189698063561180831
+    second: LightningBlade_Body_9
+  - first:
+      213: -4691812594382918406
+    second: LightningBlade_Body_10
+  - first:
+      213: -5158529966369547735
+    second: LightningBlade_Body_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -166,7 +184,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 92852a0a327264443a6dfb2fdb03ba34
+    spriteID: aa98c03c8f6444e5d80eb5d2f42139e8
     internalID: 0
     vertices: []
     indices: 

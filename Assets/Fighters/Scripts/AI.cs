@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "New AI", menuName = "Assets/AIs/New AI")]
+[CreateAssetMenu(fileName = "New AI", menuName = "Assets/AI/New AI")]
 public class AI : ScriptableObject
 {
     [SerializeField] protected float        SpellFraction;
