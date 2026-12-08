@@ -19,5 +19,5 @@ MonoBehaviour:
   - {fileID: -313866307, guid: f642646ae14344bff823f10300209c57, type: 3}
   - {fileID: 358233453, guid: f642646ae14344bff823f10300209c57, type: 3}
   - {fileID: 792601249, guid: f642646ae14344bff823f10300209c57, type: 3}
-  FramesPerSecond: 8
+  FramesPerSecond: 10
   ImpactFrame: 3

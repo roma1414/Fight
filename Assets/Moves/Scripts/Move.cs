@@ -82,6 +82,7 @@ public class Move : ScriptableObject
     public bool CheckOccular() { return Occular; }
     public bool CheckTouchFail() { return TouchFail; }
     public bool CheckTouchSuccess() { return TouchSuccess; }
+    public bool CheckTrapsTarget() { return StatusTypes.Contains(Enums.StatusType.Trapped); }
     public float GetAccuracy() { return Accuracy; }
     public AnimationData GetAnimationData() { return AnimationData; }
     public BonusData GetBonusData() { return BonusData; }

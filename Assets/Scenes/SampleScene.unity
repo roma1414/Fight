@@ -4124,17 +4124,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 676613769}
   m_CullTransparentMesh: 1
---- !u!114 &706071924 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
-  m_PrefabInstance: {fileID: 5374974486738129342}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &715409441
 GameObject:
   m_ObjectHideFlags: 0
@@ -6701,10 +6690,10 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
---- !u!114 &1220586814 stripped
+--- !u!114 &1222661063 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
-  m_PrefabInstance: {fileID: 1089934232}
+  m_CorrespondingSourceObject: {fileID: 8987420360953825968, guid: cd73d84f571a443aaad31702303b2512, type: 3}
+  m_PrefabInstance: {fileID: 933464908}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -11335,9 +11324,8 @@ MonoBehaviour:
   Teams: 2
   Team1:
   - {fileID: 1395846310}
-  - {fileID: 706071924}
   Team2:
-  - {fileID: 1220586814}
+  - {fileID: 1222661063}
   Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}

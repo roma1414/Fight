@@ -1,29 +1,15 @@
 Round 1
 
-Water Witch  +  Lightning Blade  vs  Paladin
+Water Witch  vs  Skeleton
 
 Water Witch   Overall: 8.51  Health: 100  Mana: 220  Health Co = 1
-Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
 
-Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
+Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Lightning Blade uses Lightning Cloak against Lightning Blade!
-
-Paladin uses Holy Blade against Water Witch!
+Skeleton uses Straight Punch against Water Witch!
 It misses Water Witch!
-Water Witch uses Water Bubble against Lightning Blade!
-
-
-
-Round 2
-
-Water Witch  +  Lightning Blade  vs  Paladin
-
-Water Witch   Overall: 8.33  Health: 100  Mana: 200  Health Co = 1
-Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak Water Bubble
-
-Paladin   Overall: 7.448  Health: 100  Mana: 147  Health Co = 1
-
+Water Witch uses Water Prison against Skeleton!
+It hits Skeleton and does 0 damage!

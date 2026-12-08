@@ -1080,7 +1080,6 @@ public class DynamicWindow : MonoBehaviour
             {
                 FightersAnimator.Play("Fighters_Deflect", 0, 0f);
 
-                
                 /*Image fighterImage = SpawnedFightersPanels[0].transform.Find("Fighters").GetComponent<Image>();
                 fighterImage.sprite = null;
                 Sprite deflectSprite = target.GetArt().GetDeflect();
@@ -1097,6 +1096,32 @@ public class DynamicWindow : MonoBehaviour
             if (hitResult == Enums.HitResult.Deflected)
             {
                 StopAttacks();
+            }
+        }
+        // Stop attacks that trap the target and begin their loop animations.
+        if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartiallyDeflected ||
+            hitResult == Enums.HitResult.PartiallyBlocked)
+        {
+            List<int> trappingMoveIndices = new List<int>();
+            List<Move> moves = moveEvent.GetMoves();
+            for (int i = 0; i < moves.Count; i++)
+            {
+                Move move = moves[i];
+                if (move.CheckTrapsTarget() == true)
+                {
+                    trappingMoveIndices.Add(i);
+                }
+            }
+
+            StopAttacks(trappingMoveIndices);
+            FighterPanelData targetFighterPanelData = GetFighterPanelData(target);
+
+            for (int i = 0; i < trappingMoveIndices.Count; i++)
+            {
+                int index = trappingMoveIndices[i];
+                Move move = moves[index];
+                //SpawnFighterPanelBuff(targetFighterPanelData, move);
+                StartFighterPanelBuff(target, move);
             }
         }
 
@@ -1566,6 +1591,19 @@ public class DynamicWindow : MonoBehaviour
         return FighterAnimations[0];
     }
 
+    public FighterPanelData GetFighterPanelData(Fighter fighter)
+    {
+        foreach (FighterPanelData fighterPanelData in FighterPanels)
+        {
+            if (fighterPanelData.GetFighter() == fighter)
+            {
+                return fighterPanelData;
+            }
+        }
+
+        return null;
+    }
+
     public string GetStatementAnimation()
     {
         string animation = "";
@@ -1993,6 +2031,11 @@ public class DynamicWindow : MonoBehaviour
             {
                 SpawnFighterPanelBuff(fighterPanelData, powerUp.GetPowerUpMove());
             }
+
+            foreach (Status status in fighterPanelData.GetFighter().GetStatuses())
+            {
+                SpawnFighterPanelBuff(fighterPanelData, status.GetMove());
+            }
         }
     }
 
@@ -2179,6 +2222,27 @@ public class DynamicWindow : MonoBehaviour
         SpawnedAttackImages.Clear();
 
         AttacksPaused = false;
+    }
+
+    public void StopAttacks(List<int> indicesToStop)
+    {
+        for (int i = 0; i < AttackCoroutines.Count; i++)
+        {
+            if (indicesToStop.Contains(i))
+            {
+                Coroutine coroutine = AttackCoroutines[i];
+                if (coroutine != null)
+                {
+                    StopCoroutine(coroutine);
+                }
+                AttackCoroutines.RemoveAt(i);
+
+                Image image = SpawnedAttackImages[i];
+                if (image != null)
+                    Destroy(image.gameObject);
+                SpawnedAttackImages.RemoveAt(i);
+            }
+        }
     }
 
     public void StopDefenses()
