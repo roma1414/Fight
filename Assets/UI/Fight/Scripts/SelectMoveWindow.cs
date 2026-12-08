@@ -224,7 +224,6 @@ public class SelectMoveWindow : MonoBehaviour
 
     private IEnumerator DisplayFightersWhileSelectingMoves()
     {
-        //Fighter previousFighter = null;
         Enums.SelectMoveAnimationType previousAnimationType = Enums.SelectMoveAnimationType.Fighter;
 
         // Randomize the order of the fighters to display
@@ -241,19 +240,6 @@ public class SelectMoveWindow : MonoBehaviour
 
         while (true)
         {
-            /*List<Fighter> possibleFighters = Fight.GetFighters()
-                .Where(fighter => fighter != previousFighter && fighter.CheckIfAlive())
-                .ToList();
-
-            // There may be no other living fighter to display.
-            if (possibleFighters.Count == 0)
-            {
-                FighterDisplayCoroutine = null;
-                yield break;
-            }
-
-            Fighter fighterToDisplay = possibleFighters[UnityEngine.Random.Range(0, possibleFighters.Count)];
-            previousFighter = fighterToDisplay;*/
             if (fighterIndex > fighters.Count - 1)
             {
                 fighterIndex = 0;
