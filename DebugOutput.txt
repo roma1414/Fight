@@ -1,15 +1,12 @@
 Round 1
 
-Water Witch  vs  Skeleton
+Water Witch  +  Lightning Blade  +  Necromancer  vs  Orc  +  Fire Mage  +  Paladin
 
-Water Witch   Overall: 8.51  Health: 100  Mana: 220  Health Co = 1
+Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
+Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
 
-Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1
+Orc   Overall: 7.88  Health: 100  Mana: 100  Health Co = 1
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
+Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
-###################################################################
-###################################################################
-
-Skeleton uses Straight Punch against Water Witch!
-It misses Water Witch!
-Water Witch uses Water Prison against Skeleton!
-It hits Skeleton and does 0 damage!

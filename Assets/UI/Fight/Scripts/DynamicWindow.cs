@@ -35,15 +35,30 @@ public class DynamicWindow : MonoBehaviour
                                             SpawnedFightersPanels = new List<GameObject>(), SpawnedSummonPanels = new List<GameObject>(),
                                             SpawnedFightersDefeatedPanels = new List<GameObject>(), SpawnedSummonDefeatedPanels = new List<GameObject>(),
                                             SpawnedDefenderDeflectPanels = new List<GameObject>();
-    private List<Image>                     SpawnedAttackImages = new List<Image>(), SpawnedDefenseImages = new List<Image>(),
+    private List<Image>                     SpawnedDefenseImages = new List<Image>(),
                                             SpawnedDefenderMovementImages = new List<Image>(), SpawnedBuffImages = new List<Image>();
                                             /*SpawnedFighterImages = new List<Image>(), SpawnedTargetAttackImages = new List<Image>(),
                                             SpawnedTargetDefenseImages = new List<Image>();*/
     [System.NonSerialized]
     public List<FighterPanelData>           FighterPanels = new List<FighterPanelData>();
     private Coroutine                       TalkingCoroutine, MotionCoroutine, HitCoroutine;
-    private List<Coroutine>                 AttackCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>(),
+    private List<Coroutine>                 MedicalCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>(),
                                             FighterPanelCoroutines = new List<Coroutine>();
+    private readonly List<AttackAnimation>  ActiveAttacks = new List<AttackAnimation>();
+
+    private sealed class AttackAnimation
+    {
+        public readonly int MoveIndex;
+        public readonly Image Image;
+        public Coroutine Coroutine;
+
+        public AttackAnimation(int moveIndex, Image image)
+        {
+            MoveIndex = moveIndex;
+            Image = image;
+        }
+    }
+
     private bool                            AttacksPaused;
     public const float FIGHTER_BACKGROUND_MAX_OFFSET = -3950;
     public const float FIGHTER_X_ZERO_POINT = -128f;
@@ -1053,9 +1068,10 @@ public class DynamicWindow : MonoBehaviour
         }
 
         bool playHitAnimation = false;
-        if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartialHit
-        || hitResult == Enums.HitResult.PartiallyAvoided || hitResult == Enums.HitResult.PartiallyBlocked
-        || hitResult == Enums.HitResult.PartiallyDeflected || hitResult == Enums.HitResult.PartiallyAvoided)
+        if (moveEvent.CheckDoesDamage() == true && 
+            (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartialHit
+            || hitResult == Enums.HitResult.PartiallyAvoided || hitResult == Enums.HitResult.PartiallyBlocked
+            || hitResult == Enums.HitResult.PartiallyDeflected || hitResult == Enums.HitResult.PartiallyAvoided))
         {
             playHitAnimation = true;
         }
@@ -1079,18 +1095,6 @@ public class DynamicWindow : MonoBehaviour
             else
             {
                 FightersAnimator.Play("Fighters_Deflect", 0, 0f);
-
-                /*Image fighterImage = SpawnedFightersPanels[0].transform.Find("Fighters").GetComponent<Image>();
-                fighterImage.sprite = null;
-                Sprite deflectSprite = target.GetArt().GetDeflect();
-                if (deflectSprite != null)
-                {
-                    fighterImage.sprite = deflectSprite;
-                }
-                else
-                {
-                    Debug.LogError($"Error! Fighter {target.GetName()} has no body sprite in ConfigureFightWindowForAttackAgainstTarget!");
-                }*/
             }
 
             if (hitResult == Enums.HitResult.Deflected)
@@ -1131,8 +1135,7 @@ public class DynamicWindow : MonoBehaviour
             FightersAnimator.Play("Fighters_Defeated", 0, 0f);
         }
 
-        yield return new WaitUntil(() => (SpawnedAttackImages.Count == 0 && SpawnedDefenseImages.Count == 0));
-        AttackCoroutines.Clear();
+        yield return new WaitUntil(() => (ActiveAttacks.Count == 0 && SpawnedDefenseImages.Count == 0));
         DefenseCoroutines.Clear();
 
         // Play successful hit animation
@@ -1239,8 +1242,7 @@ public class DynamicWindow : MonoBehaviour
             TargetAnimator.Play("Target_Defeated", 0, 0f);
         }
 
-        yield return new WaitUntil(() => (SpawnedAttackImages.Count == 0 && SpawnedDefenseImages.Count == 0));
-        AttackCoroutines.Clear();
+        yield return new WaitUntil(() => (ActiveAttacks.Count == 0 && SpawnedDefenseImages.Count == 0));
         DefenseCoroutines.Clear();
 
         // Play successful hit animation
@@ -1286,7 +1288,6 @@ public class DynamicWindow : MonoBehaviour
         yield return new WaitForSeconds(.05f);
 
         StopAttacks();
-        AttackCoroutines.Clear();
         DefenseCoroutines.Clear();
 
         yield break;
@@ -1344,14 +1345,13 @@ public class DynamicWindow : MonoBehaviour
         DynamicText.text = resultString;
 
         yield return new WaitForSeconds(animationTimes.GetImpactTime());
-        //yield return new WaitUntil(() => (SpawnedAttackImages.Count == 0 && SpawnedDefenseImages.Count == 0));
+        //yield return new WaitUntil(() => (ActiveAttacks.Count == 0 && SpawnedDefenseImages.Count == 0));
 
         //PauseAttacks();
         StopAttacks();
         StartFighterPanelBuff(fighter, moveEvent.GetMoves()[0]);
         yield return new WaitForSeconds(1.5f);
 
-        AttackCoroutines.Clear();
         DefenseCoroutines.Clear();
 
         yield break;
@@ -1388,7 +1388,6 @@ public class DynamicWindow : MonoBehaviour
         //yield return new WaitUntil(() => SpawnedAttackerPanels.Count == 0);
         yield return new WaitForSeconds(animationTimes.GetImpactTime());
         StopMedicals();
-        AttackCoroutines.Clear();
         DefenseCoroutines.Clear();
 
         foreach (Fighter target in moveEvent.GetTargets())
@@ -1434,8 +1433,7 @@ public class DynamicWindow : MonoBehaviour
         StartAttacks(moveEvent.GetMoves(), animationTimes.GetAttackDelays(), TargetDefensesContainer, TargetDefensesPrefab);
         DynamicText.text = resultString;
 
-        yield return new WaitUntil(() => (SpawnedAttackImages.Count == 0 && SpawnedDefenseImages.Count == 0));
-        AttackCoroutines.Clear();
+        yield return new WaitUntil(() => (ActiveAttacks.Count == 0 && SpawnedDefenseImages.Count == 0));
         DefenseCoroutines.Clear();
 
         yield return new WaitForSeconds(1.25f);
@@ -1470,7 +1468,7 @@ public class DynamicWindow : MonoBehaviour
         DynamicText.text = resultString;
 
         yield return new WaitUntil(() => SpawnedAttackerPanels.Count == 0);
-        AttackCoroutines.Clear();
+        MedicalCoroutines.Clear();
         DefenseCoroutines.Clear();
 
         yield return new WaitForSeconds(1.25f);
@@ -1556,7 +1554,6 @@ public class DynamicWindow : MonoBehaviour
         SummonsContainer.gameObject.SetActive(true);
 
         yield return new WaitUntil(() => SpawnedDefenseImages.Count == 0);
-        AttackCoroutines.Clear();
         DefenseCoroutines.Clear();
 
         yield return new WaitForSeconds(.75f);
@@ -1768,8 +1765,9 @@ public class DynamicWindow : MonoBehaviour
         AttacksPaused = true;
     }
 
-    private IEnumerator PlayAttack(Image image, AnimationData animation, float delay)
+    private IEnumerator PlayAttack(AttackAnimation attack, AnimationData animation, float delay)
     {
+        Image image = attack.Image;
         // Hide the image during its delay, but keep its place in the layout.
         image.enabled = false;
         yield return WaitForAttack(delay);
@@ -1787,9 +1785,7 @@ public class DynamicWindow : MonoBehaviour
             yield return WaitForAttack(frameDuration);
         }
 
-        SpawnedAttackImages.Remove(image);
-        //SpawnedTargetAttackImages.Remove(image);
-        Destroy(image.gameObject);
+        RemoveAttack(attack);
     }
 
     private IEnumerator PlayDefense(Image image, AnimationData animation, float delay)
@@ -1950,22 +1946,22 @@ public class DynamicWindow : MonoBehaviour
 
             Image image = Instantiate(prefab, container, false);
             image.raycastTarget = false;
-            SpawnedAttackImages.Add(image);
 
             float delay = delays != null && i < delays.Count ? Mathf.Max(0f, delays[i]) : 0f;
-            Coroutine coroutine = StartCoroutine(PlayAttack(image, animation, delay));
-            AttackCoroutines.Add(coroutine);
+            AttackAnimation attack = new AttackAnimation(i, image);
+            ActiveAttacks.Add(attack);
+            attack.Coroutine = StartCoroutine(PlayAttack(attack, animation, delay));
         }
 
         HorizontalLayoutGroup attacksLayoutGroup = container.GetComponent<HorizontalLayoutGroup>();
         float availableWidthAttacks = container.rect.width - attacksLayoutGroup.padding.left - attacksLayoutGroup.padding.right;
         float totalAttackImageWidths = 0f;
-        foreach (Image image in SpawnedAttackImages)
+        foreach (AttackAnimation attack in ActiveAttacks)
         {
-            totalAttackImageWidths += image.rectTransform.rect.width;
+            totalAttackImageWidths += attack.Image.rectTransform.rect.width;
         }
-        float attacksLayoutGroupSpacing = SpawnedAttackImages.Count > 1
-            ? Mathf.Min(0f, (availableWidthAttacks - totalAttackImageWidths) / (SpawnedAttackImages.Count - 1))
+        float attacksLayoutGroupSpacing = ActiveAttacks.Count > 1
+            ? Mathf.Min(0f, (availableWidthAttacks - totalAttackImageWidths) / (ActiveAttacks.Count - 1))
             : 0f;
 
         attacksLayoutGroup.spacing = attacksLayoutGroupSpacing;
@@ -2085,7 +2081,7 @@ public class DynamicWindow : MonoBehaviour
             bool hideAnimation = addToTargetsForMedical && i == moves.Count - 1;
 
             Coroutine coroutine = StartCoroutine(PlayMedical(spawnedMedicalPanel, animation, delay, hideAnimation));
-            AttackCoroutines.Add(coroutine);
+            MedicalCoroutines.Add(coroutine);
         }
 
         HorizontalLayoutGroup medicalsLayoutGroup = container.GetComponent<HorizontalLayoutGroup>();
@@ -2129,41 +2125,7 @@ public class DynamicWindow : MonoBehaviour
 
     public void StartTargetAttacks(List<Move> moves, List<float> delays = null)
     {
-        StopAttacks();
-
-        for (int i = 0; i < moves.Count; i++)
-        {
-            AnimationData animation = moves[i].GetAnimationData();
-
-            if (animation == null ||
-                animation.GetFrames() == null ||
-                animation.GetFrames().Length == 0 ||
-                animation.GetFramesPerSecond() <= 0f)
-            {
-                continue;
-            }
-
-            Image image = Instantiate(TargetAttacksPrefab, TargetAttacksContainer, false);
-            image.raycastTarget = false;
-            SpawnedAttackImages.Add(image);
-
-            float delay = delays != null && i < delays.Count ? Mathf.Max(0f, delays[i]) : 0f;
-            Coroutine coroutine = StartCoroutine(PlayAttack(image, animation, delay));
-            AttackCoroutines.Add(coroutine);
-        }
-
-        HorizontalLayoutGroup attacksLayoutGroup = TargetAttacksContainer.GetComponent<HorizontalLayoutGroup>();
-        float availableWidthAttacks = TargetAttacksContainer.rect.width - attacksLayoutGroup.padding.left - attacksLayoutGroup.padding.right;
-        float totalAttackImageWidths = 0f;
-        foreach (Image image in SpawnedAttackImages)
-        {
-            totalAttackImageWidths += image.rectTransform.rect.width;
-        }
-        float attacksLayoutGroupSpacing = SpawnedAttackImages.Count > 1
-            ? Mathf.Min(0f, (availableWidthAttacks - totalAttackImageWidths) / (SpawnedAttackImages.Count - 1))
-            : 0f;
-
-        attacksLayoutGroup.spacing = attacksLayoutGroupSpacing;
+        StartAttacks(moves, delays, TargetAttacksContainer, TargetAttacksPrefab);
     }
 
     public void StartTargetDefenses(List<Move> moves, List<float> delays = null)
@@ -2207,41 +2169,49 @@ public class DynamicWindow : MonoBehaviour
 
     public void StopAttacks()
     {
-        foreach (Coroutine coroutine in AttackCoroutines)
+        for (int i = ActiveAttacks.Count - 1; i >= 0; i--)
+        {
+            StopAttack(ActiveAttacks[i]);
+        }
+
+        // Medical animations share the same display lifecycle, but own panels instead of attack images.
+        foreach (Coroutine coroutine in MedicalCoroutines)
         {
             StopCoroutine(coroutine);
         }
-
-        AttackCoroutines.Clear();
-
-        foreach (Image image in SpawnedAttackImages)
-        {
-            if (image != null)
-                Destroy(image.gameObject);
-        }
-        SpawnedAttackImages.Clear();
+        MedicalCoroutines.Clear();
 
         AttacksPaused = false;
     }
 
     public void StopAttacks(List<int> indicesToStop)
     {
-        for (int i = 0; i < AttackCoroutines.Count; i++)
+        for (int i = ActiveAttacks.Count - 1; i >= 0; i--)
         {
-            if (indicesToStop.Contains(i))
+            AttackAnimation attack = ActiveAttacks[i];
+            if (indicesToStop.Contains(attack.MoveIndex))
             {
-                Coroutine coroutine = AttackCoroutines[i];
-                if (coroutine != null)
-                {
-                    StopCoroutine(coroutine);
-                }
-                AttackCoroutines.RemoveAt(i);
-
-                Image image = SpawnedAttackImages[i];
-                if (image != null)
-                    Destroy(image.gameObject);
-                SpawnedAttackImages.RemoveAt(i);
+                StopAttack(attack);
             }
+        }
+    }
+
+    private void StopAttack(AttackAnimation attack)
+    {
+        if (attack.Coroutine != null)
+        {
+            StopCoroutine(attack.Coroutine);
+        }
+
+        RemoveAttack(attack);
+    }
+
+    private void RemoveAttack(AttackAnimation attack)
+    {
+        ActiveAttacks.Remove(attack);
+        if (attack.Image != null)
+        {
+            Destroy(attack.Image.gameObject);
         }
     }
 
@@ -2275,7 +2245,7 @@ public class DynamicWindow : MonoBehaviour
 
     public void StopMedicals()
     {
-        // Medical animations use the shared attack coroutines and attacker panel collection.
+        // Medical animations use the shared display lifecycle and attacker panel collection.
         StopAttacks();
 
         foreach (GameObject panel in SpawnedAttackerPanels)

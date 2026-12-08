@@ -224,12 +224,24 @@ public class SelectMoveWindow : MonoBehaviour
 
     private IEnumerator DisplayFightersWhileSelectingMoves()
     {
-        Fighter previousFighter = null;
+        //Fighter previousFighter = null;
         Enums.SelectMoveAnimationType previousAnimationType = Enums.SelectMoveAnimationType.Fighter;
+
+        // Randomize the order of the fighters to display
+        List<Fighter> fighters = new List<Fighter>(Fight.GetFighters());
+        for (int i = fighters.Count - 1; i > 0; i--)
+        {
+            int j = UnityEngine.Random.Range(0, i + 1);
+
+            Fighter temp = fighters[i];
+            fighters[i] = fighters[j];
+            fighters[j] = temp;
+        }
+        int fighterIndex = 0;
 
         while (true)
         {
-            List<Fighter> possibleFighters = Fight.GetFighters()
+            /*List<Fighter> possibleFighters = Fight.GetFighters()
                 .Where(fighter => fighter != previousFighter && fighter.CheckIfAlive())
                 .ToList();
 
@@ -241,7 +253,13 @@ public class SelectMoveWindow : MonoBehaviour
             }
 
             Fighter fighterToDisplay = possibleFighters[UnityEngine.Random.Range(0, possibleFighters.Count)];
-            previousFighter = fighterToDisplay;
+            previousFighter = fighterToDisplay;*/
+            if (fighterIndex > fighters.Count - 1)
+            {
+                fighterIndex = 0;
+            }
+            Fighter fighterToDisplay = fighters[fighterIndex];
+            fighterIndex++;
 
             // We don't want two team animations in a row
             int randomRange = 3;
@@ -935,6 +953,11 @@ public class SelectMoveWindow : MonoBehaviour
             foreach (PowerUp powerUp in fighterPanelData.GetFighter().GetPowerUps())
             {
                 SpawnFighterPanelBuff(fighterPanelData, powerUp.GetPowerUpMove());
+            }
+
+            foreach (Status status in fighterPanelData.GetFighter().GetStatuses())
+            {
+                SpawnFighterPanelBuff(fighterPanelData, status.GetMove());
             }
         }
     }

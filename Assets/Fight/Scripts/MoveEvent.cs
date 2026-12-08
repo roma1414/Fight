@@ -68,6 +68,18 @@ public class MoveEvent
         return true;
     }
 
+    public bool CheckDoesDamage()
+    {
+        foreach (Move move in Moves)
+        {
+            if (move.GetDamage() > 0)
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
     public bool CheckResurrection()
     {
         if (Moves.Count > 0)
