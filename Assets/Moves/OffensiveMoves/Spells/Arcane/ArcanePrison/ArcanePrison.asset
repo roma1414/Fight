@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: ArcanePrison
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Arcane Prison
-  Level: 7
-  Mana: 16
+  Level: 8
+  Mana: 18
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 7

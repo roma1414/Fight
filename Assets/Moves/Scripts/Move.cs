@@ -109,6 +109,7 @@ public class Move : ScriptableObject
     public Enums.StatusType[] GetRequiredTargetStatuses() { return RequiredTargetStatuses; }
     public List<Enums.StatusType> GetRequiredTargetStatusesList() { return new List<Enums.StatusType>(RequiredTargetStatuses); }
     public Enums.StatusType[] GetStatusTypes() { return StatusTypes; }
+    public List<Enums.StatusType> GetStatusTypesList() { return new List<Enums.StatusType>(StatusTypes); }
     public Fighter[] GetSummons() { return Summons; }
     public List<Fighter> GetSummonsList() { return new List<Fighter>(Summons); }
     public bool GetUseMeleeSkill() { return UseMeleSkill; }

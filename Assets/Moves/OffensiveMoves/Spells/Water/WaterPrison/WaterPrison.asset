@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: WaterPrison
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Water Prison
-  Level: 7
+  Level: 8
   Mana: 16
   RoundsToCast: 0
   UsesPerFight: 0

@@ -265,6 +265,34 @@ public class MoveEvent
     public List<Fighter> GetTargets() { return Targets; }
     public int GetTargetTeam() { return TargetTeam; }
     public Enums.TargetType GetTargetType() { return TargetType; }
+
+    public List<Move> GetTrappingMoves()
+    {
+        List<Move> trappingMoves = new List<Move>();
+        foreach (Move move in Moves)
+        {
+            if (move.GetStatusTypesList().Contains(Enums.StatusType.Trapped))
+            {
+                trappingMoves.Add(move);
+            }
+        }
+
+        return trappingMoves;
+    }
+
+    public float GetTrappingPower()
+    {
+        List<float> attackPowers = new List<float>();
+        for (int i = 0; i < Fighters.Count; ++i)
+        {
+            if (Moves[i].GetStatusTypesList().Contains(Enums.StatusType.Trapped))
+            {
+                attackPowers.Add(Fight.MovePower(Fighters[i], Moves[i], RandomAdds[i]));
+            }
+        }
+        return Fight.SumList(attackPowers);
+    }
+
     public void SetEffectiveMoveEventCastingSpeed(float moveEventCastingSpeed) { EffectiveMoveEventCastingSpeed = moveEventCastingSpeed; }
     public void SetMoveType(Enums.MoveType moveType) { MoveType = moveType; }
     public void SetTargetTeam(int targetTeam) { TargetTeam = targetTeam; }

@@ -188,7 +188,7 @@ public class Fighter : MonoBehaviour
     public void AddStatus(Status status)
     {
         Enums.StatusType statusType = status.GetStatusType();
-        if (CheckStatus(statusType) == true)
+        if (statusType != Enums.StatusType.Trapped && CheckStatus(statusType) == true)
         {
             RemoveStatus(statusType);
         }
@@ -198,7 +198,7 @@ public class Fighter : MonoBehaviour
 
     public void AddStatus(Enums.StatusType statusType, Move move, float movePower, int endingRoundNumber)
     {
-        if (CheckStatus(statusType) == true)
+        if (statusType != Enums.StatusType.Trapped && CheckStatus(statusType) == true)
         {
             RemoveStatus(statusType);
         }

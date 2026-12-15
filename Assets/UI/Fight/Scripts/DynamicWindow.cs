@@ -37,15 +37,15 @@ public class DynamicWindow : MonoBehaviour
                                             SpawnedFightersDefeatedPanels = new List<GameObject>(), SpawnedSummonDefeatedPanels = new List<GameObject>(),
                                             SpawnedDefenderDeflectPanels = new List<GameObject>();
     private List<Image>                     SpawnedDefenseImages = new List<Image>(),
-                                            SpawnedDefenderMovementImages = new List<Image>(), SpawnedBuffImages = new List<Image>();
+                                            SpawnedDefenderMovementImages = new List<Image>();
                                             /*SpawnedFighterImages = new List<Image>(), SpawnedTargetAttackImages = new List<Image>(),
                                             SpawnedTargetDefenseImages = new List<Image>();*/
     [System.NonSerialized]
     public List<FighterPanelData>           FighterPanels = new List<FighterPanelData>();
     private Coroutine                       TalkingCoroutine, MotionCoroutine, HitCoroutine;
-    private List<Coroutine>                 MedicalCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>(),
-                                            FighterPanelCoroutines = new List<Coroutine>();
+    private List<Coroutine>                 MedicalCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>();
     private readonly List<AttackAnimation>  ActiveAttacks = new List<AttackAnimation>();
+    private readonly List<BuffAnimation>    ActiveBuffs = new List<BuffAnimation>();
 
     private sealed class AttackAnimation
     {
@@ -56,6 +56,21 @@ public class DynamicWindow : MonoBehaviour
         public AttackAnimation(int moveIndex, Image image)
         {
             MoveIndex = moveIndex;
+            Image = image;
+        }
+    }
+
+    private sealed class BuffAnimation
+    {
+        public readonly Fighter Fighter;
+        public readonly Move Move;
+        public readonly Image Image;
+        public Coroutine Coroutine;
+
+        public BuffAnimation(Fighter fighter, Move move, Image image)
+        {
+            Fighter = fighter;
+            Move = move;
             Image = image;
         }
     }
@@ -1533,7 +1548,7 @@ public class DynamicWindow : MonoBehaviour
         yield break;
     }
 
-    public IEnumerator DisplayStatusChange(MoveEvent moveEvent, Fighter fighter, string resultString, bool removeStatus,bool removePsychic, Move psychicMove, bool removeTrapped, Move trappingMove)
+    public IEnumerator DisplayStatusChange(MoveEvent moveEvent, Fighter fighter, string resultString, bool removeStatuses, List<Move> movesToRemove)
     {
         HidePanels();
         ConfigureFightWindowForAttackAgainstTarget(moveEvent, null, fighter);
@@ -1541,41 +1556,31 @@ public class DynamicWindow : MonoBehaviour
         DynamicTextPanel.SetActive(true);
         StartFighterPanelStatuses();
         DynamicText.text = resultString;
-        if (removeStatus == true)
+        if (removeStatuses == true)
         {
-            if (removePsychic == true)
+            foreach (Move move in movesToRemove)
             {
-                StartFighterPanelBuff(fighter, psychicMove);
-            }
-            if (removeTrapped == true)
-            {
-                StartFighterPanelBuff(fighter, trappingMove);
+                StartFighterPanelBuff(fighter, move);
             }
         }
 
         yield return new WaitForSeconds(.5f);
 
-        if (removeStatus == true)
+        if (removeStatuses == true)
         {
-            List<Move> moves = new List<Move>();
             List<float> delays = new List<float>();
             
-            if (removePsychic == true)
+            foreach (Move move in movesToRemove)
             {
-                StopFighterPanelBuff(fighter, psychicMove);
-                moves.Add(psychicMove);
-                delays.Add(0f);
-            }
-            if (removeTrapped == true)
-            {
-                StopFighterPanelBuff(fighter, trappingMove);
-                moves.Add(trappingMove);
+                StopFighterPanelBuff(fighter, move);
                 delays.Add(0f);
             }
 
-            StartAttacks(moves, delays, TargetAttacksContainer, TargetAttacksPrefab, true);
+            StartAttacks(movesToRemove, delays, TargetDefensesContainer, TargetDefensesPrefab, true);
 
             yield return new WaitUntil(() => (ActiveAttacks.Count == 0));
+
+            yield return new WaitForSeconds(1.5f);
         }
         else
         {
@@ -2022,10 +2027,10 @@ public class DynamicWindow : MonoBehaviour
         // Keep the effect aligned with containers that use a top pivot (statements).
         image.rectTransform.pivot = buffsContainer.pivot;
         image.raycastTarget = false;
-        SpawnedBuffImages.Add(image);
 
-        Coroutine coroutine = StartCoroutine(PlayStatus(image, animation));
-        FighterPanelCoroutines.Add(coroutine);
+        BuffAnimation buff = new BuffAnimation(fighterPanelData.GetFighter(), move, image);
+        ActiveBuffs.Add(buff);
+        buff.Coroutine = StartCoroutine(PlayStatus(image, animation));
     }
 
     public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab, bool startFromHit = false)
@@ -2306,6 +2311,22 @@ public class DynamicWindow : MonoBehaviour
         RemoveAttack(attack);
     }
 
+    private void StopBuff(BuffAnimation buff)
+    {
+        if (buff.Coroutine != null)
+        {
+            StopCoroutine(buff.Coroutine);
+        }
+
+        if (buff.Image != null)
+        {
+            buff.Image.gameObject.SetActive(false);
+            Destroy(buff.Image.gameObject);
+        }
+
+        ActiveBuffs.Remove(buff);
+    }
+
     public void StopDefenses()
     {
         foreach (Coroutine coroutine in DefenseCoroutines)
@@ -2321,6 +2342,18 @@ public class DynamicWindow : MonoBehaviour
                 Destroy(image.gameObject);
         }
         SpawnedDefenseImages.Clear();
+    }
+
+    public void StopFighterPanelBuff(Fighter fighter, Move move)
+    {
+        for (int i = ActiveBuffs.Count - 1; i >= 0; i--)
+        {
+            BuffAnimation buff = ActiveBuffs[i];
+            if (buff.Fighter == fighter && buff.Move == move)
+            {
+                StopBuff(buff);
+            }
+        }
     }
 
     private void StopHit()
@@ -2361,23 +2394,10 @@ public class DynamicWindow : MonoBehaviour
 
     public void StopFighterPanelStatuses()
     {
-        foreach (Coroutine coroutine in FighterPanelCoroutines)
+        for (int i = ActiveBuffs.Count - 1; i >= 0; i--)
         {
-            StopCoroutine(coroutine);
+            StopBuff(ActiveBuffs[i]);
         }
-
-        FighterPanelCoroutines.Clear();
-
-        foreach (Image image in SpawnedBuffImages)
-        {
-            if (image != null)
-            {
-                image.gameObject.SetActive(false);
-                Destroy(image.gameObject);
-            }
-        }
-
-        SpawnedBuffImages.Clear();
     }
 
     private void StopTalking(Sprite[] frames)

@@ -1301,6 +1301,7 @@ public class Fight : MonoBehaviour
                     target.RemoveStatus(Enums.StatusType.Trapped);
 
                     bool alreadyPrintedTrappedResultString = false;
+                    bool alreadyCheckedForTrappedStatus = false;
 
                     int offensiveMovesCount = offensiveMoves.Count;
                     for (int index = 0; index < offensiveMovesCount; ++index)
@@ -1312,43 +1313,78 @@ public class Fight : MonoBehaviour
 
                         foreach (Enums.StatusType statusType in statusesToApply)
                         {
+                            if (statusType == Enums.StatusType.Trapped && alreadyCheckedForTrappedStatus == true)
+                            {
+                                continue;   // Only check for Trapped status once per target per attack.
+                            }
+                            
                             bool shouldApply = true;
 
                             if (statusType == Enums.StatusType.Trapped)
                             {
                                 float targetStrength = target.GetStrength() * target.GetHealthCo();
+                                float trappingPower = moveEvent.GetTrappingPower();
 
-                                if (targetStrength - TAIJUTSU_MOVE_POWER_PENALTY >= individualOffensiveMovePower)    // Target is too strong to be trapped.
+                                if (targetStrength - TAIJUTSU_MOVE_POWER_PENALTY >= trappingPower)    // Target is too strong to be trapped.
                                 {
                                     shouldApply = false;
 
                                     if (alreadyPrintedTrappedResultString == false)
                                     {
-                                        mWriter.WriteLine(target.GetName() + " is too strong and cannot be trapped!");
+                                        resultString = target.GetName() + " is too strong and cannot be trapped!";
+                                        mWriter.WriteLine(resultString);
                                         alreadyPrintedTrappedResultString = true;
-                                        //DynamicWindow.Display
                                     }
                                 }
                                 else
                                 {
                                     if (alreadyPrintedTrappedResultString == false)
                                     {
-                                        mWriter.WriteLine(target.GetName() + " is trapped and unable to move!");
+                                        resultString = target.GetName() + " is trapped and unable to move!";
+                                        mWriter.WriteLine(resultString);
                                         alreadyPrintedTrappedResultString = true;
                                     }
                                 }
+
+                                alreadyCheckedForTrappedStatus = true;
                             }
 
                             if (shouldApply == true)
                             {
-                                Status status = new Status();
-                                status.SetFighter(target);
-                                status.SetStatusType(statusType);
-                                status.SetMove(offensiveMove);
-                                status.SetPower(individualOffensiveMovePower);
-                                status.SetEndingRoundNumber(RoundNumber + duration);
+                                if (statusType == Enums.StatusType.Trapped)
+                                {
+                                    foreach(Move trappingMove in moveEvent.GetTrappingMoves())
+                                    {
+                                        Status status = new Status();
+                                        status.SetFighter(target);
+                                        status.SetStatusType(statusType);
+                                        status.SetMove(trappingMove);
+                                        status.SetPower(moveEvent.GetTrappingPower());
+                                        status.SetEndingRoundNumber(RoundNumber + trappingMove.GetDuration());
 
-                                target.AddStatus(status);
+                                        target.AddStatus(status);
+                                    }
+
+                                    yield return DynamicWindow.DisplayStatusChange(moveEvent, target, resultString, false, moveEvent.GetTrappingMoves());
+                                }
+                                else
+                                {
+                                    Status status = new Status();
+                                    status.SetFighter(target);
+                                    status.SetStatusType(statusType);
+                                    status.SetMove(offensiveMove);
+                                    status.SetPower(individualOffensiveMovePower);
+                                    status.SetEndingRoundNumber(RoundNumber + duration);
+
+                                    target.AddStatus(status);
+                                }
+                            }
+                            else
+                            {
+                                if (statusType == Enums.StatusType.Trapped)
+                                {
+                                    yield return DynamicWindow.DisplayStatusChange(moveEvent, target, resultString, true, moveEvent.GetTrappingMoves());
+                                }
                             }
                         }
                     }
@@ -1451,9 +1487,8 @@ public class Fight : MonoBehaviour
             string resultString = "";
 
             bool removePsychic = false;
-            Move psychicMove = null;
             bool removeTrapped = false;
-            Move trappingMove = null;
+            List<Move> movesToRemove = new List<Move>();
 
             // Checking to see if they're attempting to break free from psychic control with a PowerUp move.
             if (target.CheckStatus(Enums.StatusType.PsychicControl) == true || target.CheckStatus(Enums.StatusType.PsychicParalysis) == true)
@@ -1466,7 +1501,7 @@ public class Fight : MonoBehaviour
                     if (status.GetStatusType() == Enums.StatusType.PsychicControl || status.GetStatusType() == Enums.StatusType.PsychicParalysis)
                     {
                         psychicMovePower = status.GetPower(); //status.GetMove().GetLevel();
-                        psychicMove = status.GetMove();
+                        movesToRemove.Add(status.GetMove());
                         break;
                     }
                 }
@@ -1491,8 +1526,7 @@ public class Fight : MonoBehaviour
                     if (status.GetStatusType() == Enums.StatusType.Trapped)
                     {
                         trappingMovePower = status.GetPower(); //status.GetMove().GetLevel();
-                        trappingMove = status.GetMove();
-                        break;
+                        movesToRemove.Add(status.GetMove());
                     }
                 }
 
@@ -1525,7 +1559,7 @@ public class Fight : MonoBehaviour
             mWriter.WriteLine(resultString);
             if (removePsychic || removeTrapped)
             {
-                yield return DynamicWindow.DisplayStatusChange(moveEvent, target, resultString, false, removePsychic, psychicMove, removeTrapped, trappingMove);
+                yield return DynamicWindow.DisplayStatusChange(moveEvent, target, resultString, true, movesToRemove);
             }
         }
 

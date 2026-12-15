@@ -399,7 +399,7 @@ MonoBehaviour:
   FightersAnimations:
   - Fighters_Left
   - Fighters_Right
-  - Fighters_DownRight
+  - Fighters_LeftDown
   - Fighters_DownRight
   HitAnimationData: {fileID: 11400000, guid: 8c798147628b84dc5acc7becde251e25, type: 2}
 --- !u!1001 &40965476
@@ -4134,17 +4134,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 676613769}
   m_CullTransparentMesh: 1
---- !u!114 &706071924 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
-  m_PrefabInstance: {fileID: 5374974486738129342}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &715409441
 GameObject:
   m_ObjectHideFlags: 0
@@ -5133,6 +5122,17 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &898992118 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
+  m_PrefabInstance: {fileID: 6504874435088330228}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &908108378
 GameObject:
   m_ObjectHideFlags: 0
@@ -6715,17 +6715,6 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
---- !u!114 &1220586814 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
-  m_PrefabInstance: {fileID: 1089934232}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1236572241
 GameObject:
   m_ObjectHideFlags: 0
@@ -8600,6 +8589,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1542622629}
   m_CullTransparentMesh: 1
+--- !u!114 &1546368968 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
+  m_PrefabInstance: {fileID: 1791903755187291977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1550053192
 GameObject:
   m_ObjectHideFlags: 0
@@ -11420,11 +11420,10 @@ MonoBehaviour:
   NarutoMode: 0
   Teams: 2
   Team1:
-  - {fileID: 1395846310}
-  - {fileID: 175420731}
+  - {fileID: 1546368968}
   Team2:
-  - {fileID: 706071924}
-  - {fileID: 1220586814}
+  - {fileID: 1395846310}
+  - {fileID: 898992118}
   Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}
@@ -11820,6 +11819,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
+      propertyPath: Strength
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
+      propertyPath: ControlType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2229793835027650889, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
       propertyPath: m_Name
       value: Orc
@@ -12084,6 +12091,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
+      propertyPath: ControlType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6096195619903858234, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
       propertyPath: m_Name
       value: Necromancer
