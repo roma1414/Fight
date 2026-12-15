@@ -1436,7 +1436,11 @@ public class Fight : MonoBehaviour
         movePower /= fighters.Count;
 
         // Check if it's a PowerUp on self
-        if (moveEvent.CheckBuffOrMedicalOnSelf() == false)
+        if (moveEvent.CheckBuffOrMedicalOnSelf() == true)
+        {
+            yield return DynamicWindow.DisplayBuffOnSelf(moveEvent, moveEvent.GetFighters()[0]);
+        }
+        else
         {
             yield return DynamicWindow.DisplayBuffOnTargets(moveEvent, "");
         }
@@ -1447,7 +1451,9 @@ public class Fight : MonoBehaviour
             string resultString = "";
 
             bool removePsychic = false;
+            Move psychicMove = null;
             bool removeTrapped = false;
+            Move trappingMove = null;
 
             // Checking to see if they're attempting to break free from psychic control with a PowerUp move.
             if (target.CheckStatus(Enums.StatusType.PsychicControl) == true || target.CheckStatus(Enums.StatusType.PsychicParalysis) == true)
@@ -1460,6 +1466,7 @@ public class Fight : MonoBehaviour
                     if (status.GetStatusType() == Enums.StatusType.PsychicControl || status.GetStatusType() == Enums.StatusType.PsychicParalysis)
                     {
                         psychicMovePower = status.GetPower(); //status.GetMove().GetLevel();
+                        psychicMove = status.GetMove();
                         break;
                     }
                 }
@@ -1484,6 +1491,7 @@ public class Fight : MonoBehaviour
                     if (status.GetStatusType() == Enums.StatusType.Trapped)
                     {
                         trappingMovePower = status.GetPower(); //status.GetMove().GetLevel();
+                        trappingMove = status.GetMove();
                         break;
                     }
                 }
@@ -1496,16 +1504,6 @@ public class Fight : MonoBehaviour
                     removeTrapped = true;
                     resultString += target.GetName() + " is too strong and breaks free!";
                 }
-            }
-
-            mWriter.WriteLine(resultString);
-            if (moveEvent.CheckBuffOrMedicalOnSelf() == true)
-            {
-                yield return DynamicWindow.DisplayBuffOnSelf(moveEvent, target, resultString, removePsychic, removeTrapped);
-            }
-            else
-            {
-                //yield return DynamicWindow.DisplayBuffOnTargets(moveEvent, "");
             }
 
             PowerUp powerUp = new PowerUp();
@@ -1522,6 +1520,12 @@ public class Fight : MonoBehaviour
             if (removeTrapped == true)
             {
                 target.RemoveStatus(Enums.StatusType.Trapped);
+            }
+
+            mWriter.WriteLine(resultString);
+            if (removePsychic || removeTrapped)
+            {
+                yield return DynamicWindow.DisplayStatusChange(moveEvent, target, resultString, false, removePsychic, psychicMove, removeTrapped, trappingMove);
             }
         }
 

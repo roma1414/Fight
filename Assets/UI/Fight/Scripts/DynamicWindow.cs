@@ -1340,7 +1340,7 @@ public class DynamicWindow : MonoBehaviour
         }
     }
 
-    public IEnumerator DisplayBuffOnSelf(MoveEvent moveEvent, Fighter fighter, string resultString, bool removePsychic, bool removeTrapped)
+    public IEnumerator DisplayBuffOnSelf(MoveEvent moveEvent, Fighter fighter)
     {
         HidePanels(true);
         AnimationTimes animationTimes = moveEvent.GetAnimationTimes(null);
@@ -1528,6 +1528,58 @@ public class DynamicWindow : MonoBehaviour
         for (int i = 0; i < statements.Count; i++)
         {
             yield return DisplayStatement(statements[i], fighters[i], statementType);
+        }
+
+        yield break;
+    }
+
+    public IEnumerator DisplayStatusChange(MoveEvent moveEvent, Fighter fighter, string resultString, bool removeStatus,bool removePsychic, Move psychicMove, bool removeTrapped, Move trappingMove)
+    {
+        HidePanels();
+        ConfigureFightWindowForAttackAgainstTarget(moveEvent, null, fighter);
+        TargetPanel.SetActive(true);
+        DynamicTextPanel.SetActive(true);
+        StartFighterPanelStatuses();
+        DynamicText.text = resultString;
+        if (removeStatus == true)
+        {
+            if (removePsychic == true)
+            {
+                StartFighterPanelBuff(fighter, psychicMove);
+            }
+            if (removeTrapped == true)
+            {
+                StartFighterPanelBuff(fighter, trappingMove);
+            }
+        }
+
+        yield return new WaitForSeconds(.5f);
+
+        if (removeStatus == true)
+        {
+            List<Move> moves = new List<Move>();
+            List<float> delays = new List<float>();
+            
+            if (removePsychic == true)
+            {
+                StopFighterPanelBuff(fighter, psychicMove);
+                moves.Add(psychicMove);
+                delays.Add(0f);
+            }
+            if (removeTrapped == true)
+            {
+                StopFighterPanelBuff(fighter, trappingMove);
+                moves.Add(trappingMove);
+                delays.Add(0f);
+            }
+
+            StartAttacks(moves, delays, TargetAttacksContainer, TargetAttacksPrefab);
+
+            yield return new WaitUntil(() => (ActiveAttacks.Count == 0));
+        }
+        else
+        {
+            yield return new WaitForSeconds(2f);
         }
 
         yield break;
@@ -1926,6 +1978,15 @@ public class DynamicWindow : MonoBehaviour
         image.enabled = false;
     }
 
+    private void RemoveAttack(AttackAnimation attack)
+    {
+        ActiveAttacks.Remove(attack);
+        if (attack.Image != null)
+        {
+            Destroy(attack.Image.gameObject);
+        }
+    }
+
     public void ResumeAttacks()
     {
         AttacksPaused = false;
@@ -1966,7 +2027,7 @@ public class DynamicWindow : MonoBehaviour
         FighterPanelCoroutines.Add(coroutine);
     }
 
-    public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab)
+    public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab, bool startFromHit = false)
     {
         StopAttacks();
 
@@ -2242,15 +2303,6 @@ public class DynamicWindow : MonoBehaviour
         }
 
         RemoveAttack(attack);
-    }
-
-    private void RemoveAttack(AttackAnimation attack)
-    {
-        ActiveAttacks.Remove(attack);
-        if (attack.Image != null)
-        {
-            Destroy(attack.Image.gameObject);
-        }
     }
 
     public void StopDefenses()

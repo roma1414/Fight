@@ -1,48 +1,47 @@
 Round 1
 
-Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
+Water Witch  +  Fire Mage  vs  Lightning Blade  +  Paladin
 
 Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
-Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
+Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
 Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Katerina and Paladin use Slash and Slash against Water Witch!
-It hits Water Witch and does 86 damage!
-Water Witch and Fire Mage use Water Dragon and Fireball against Katerina!
-Katerina blocks it with Hurricane Wall!
+Lightning Blade uses Lightning Cloak against Lightning Blade!
+
+Water Witch uses Water Bubble against all members of team 1!
+
+
 
 
 Round 2
 
-Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
+Water Witch  +  Fire Mage  vs  Lightning Blade  +  Paladin
 
-Water Witch   Overall: 8.097  Health: 14  Mana: 190  Health Co = 0.7125
-Fire Mage   Overall: 8.165  Health: 100  Mana: 195  Health Co = 1
+Water Witch   Overall: 8.21  Health: 100  Mana: 200  Health Co = 1  PowerUps: Water Bubble
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1  PowerUps: Water Bubble
 
-Katerina   Overall: 8.635  Health: 100  Mana: 197  Health Co = 1
-Paladin   Overall: 7.576  Health: 100  Mana: 179  Health Co = 1
+Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak
+Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Katerina and Paladin use Slash and Slash against Fire Mage!
-Fire Mage blocks it with Fire Tempest Wall!
-Water Witch and Fire Mage use Water Dragon and Fireball against Paladin!
-Paladin partially blocks it with Holy Shield and it does 45 damage!
+Water Witch and Fire Mage use Magic Missile and Magic Missile against Paladin!
+Paladin blocks it with Holy Shield!
 
 
 Round 3
 
-Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
+Water Witch  +  Fire Mage  vs  Lightning Blade  +  Paladin
 
-Water Witch   Overall: 7.827  Health: 14  Mana: 160  Health Co = 0.7125
-Fire Mage   Overall: 7.715  Health: 100  Mana: 145  Health Co = 1
+Water Witch   Overall: 8.174  Health: 100  Mana: 196  Health Co = 1  PowerUps: Water Bubble
+Fire Mage   Overall: 8.354  Health: 100  Mana: 216  Health Co = 1  PowerUps: Water Bubble
 
-Katerina   Overall: 8.63  Health: 100  Mana: 196  Health Co = 1
-Paladin   Overall: 7.2325  Health: 55  Mana: 145  Health Co = 0.96875
+Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak
+Paladin   Overall: 7.448  Health: 100  Mana: 147  Health Co = 1
 

@@ -845,17 +845,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 105827492}
   m_CullTransparentMesh: 1
---- !u!114 &107599165 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2429084419416812759, guid: e33f09b20c857454aa6295a971491eb0, type: 3}
-  m_PrefabInstance: {fileID: 8598419501218714352}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1001 &113004595
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4145,6 +4134,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 676613769}
   m_CullTransparentMesh: 1
+--- !u!114 &706071924 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
+  m_PrefabInstance: {fileID: 5374974486738129342}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &715409441
 GameObject:
   m_ObjectHideFlags: 0
@@ -11423,7 +11423,7 @@ MonoBehaviour:
   - {fileID: 1395846310}
   - {fileID: 175420731}
   Team2:
-  - {fileID: 107599165}
+  - {fileID: 706071924}
   - {fileID: 1220586814}
   Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
@@ -12061,6 +12061,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5342768832172045993, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
+      propertyPath: ControlType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7351039366559630243, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
