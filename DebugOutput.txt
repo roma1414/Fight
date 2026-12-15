@@ -1,80 +1,48 @@
 Round 1
 
-Water Witch  +  Necromancer  vs  Lightning Blade
+Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
 
 Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
-Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
-Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
+Katerina   Overall: 8.75  Health: 100  Mana: 220  Health Co = 1
+Paladin   Overall: 7.58  Health: 100  Mana: 180  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Lightning Blade uses Lightning Cloak against Lightning Blade!
-
-Water Witch uses Water Bubble against all members of team 1!
-
-
+Katerina and Paladin use Slash and Slash against Water Witch!
+It hits Water Witch and does 86 damage!
+Water Witch and Fire Mage use Water Dragon and Fireball against Katerina!
+Katerina blocks it with Hurricane Wall!
 
 
 Round 2
 
-Water Witch  +  Necromancer  vs  Lightning Blade
+Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
 
-Water Witch   Overall: 8.21  Health: 100  Mana: 200  Health Co = 1  PowerUps: Water Bubble
-Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1  PowerUps: Water Bubble
+Water Witch   Overall: 8.097  Health: 14  Mana: 190  Health Co = 0.7125
+Fire Mage   Overall: 8.165  Health: 100  Mana: 195  Health Co = 1
 
-Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak
+Katerina   Overall: 8.635  Health: 100  Mana: 197  Health Co = 1
+Paladin   Overall: 7.576  Health: 100  Mana: 179  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Lightning Blade uses Slash against Necromancer!
-It hits Necromancer and does 20 damage!
-Water Witch and Necromancer use Shark Missile and Arcane Prison against Lightning Blade!
-It misses Lightning Blade!
+Katerina and Paladin use Slash and Slash against Fire Mage!
+Fire Mage blocks it with Fire Tempest Wall!
+Water Witch and Fire Mage use Water Dragon and Fireball against Paladin!
+Paladin partially blocks it with Holy Shield and it does 45 damage!
 
 
 Round 3
 
-Water Witch  +  Necromancer  vs  Lightning Blade
+Water Witch  +  Fire Mage  vs  Katerina  +  Paladin
 
-Water Witch   Overall: 8.066  Health: 100  Mana: 184  Health Co = 1  PowerUps: Water Bubble
-Necromancer   Overall: 8.326  Health: 80  Mana: 204  Health Co = 1  PowerUps: Water Bubble
+Water Witch   Overall: 7.827  Health: 14  Mana: 160  Health Co = 0.7125
+Fire Mage   Overall: 7.715  Health: 100  Mana: 145  Health Co = 1
 
-Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
-
-###################################################################
-###################################################################
-
-Water Witch uses Shark Missile against Lightning Blade!
-It misses Lightning Blade!
-Necromancer uses Drain Health against Lightning Blade!
-It misses Lightning Blade!
-
-
-Round 4
-
-Water Witch  +  Necromancer  vs  Lightning Blade
-
-Water Witch   Overall: 7.922  Health: 100  Mana: 168  Health Co = 1  PowerUps: Water Bubble
-Necromancer   Overall: 8.182  Health: 80  Mana: 188  Health Co = 1  PowerUps: Water Bubble
-
-Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
-
-###################################################################
-###################################################################
-
-Water Witch and Necromancer use Magic Missile and Throwing Knife against Lightning Blade!
-It misses Lightning Blade!
-
-
-Round 5
-
-Water Witch  +  Necromancer  vs  Lightning Blade
-
-Water Witch   Overall: 7.886  Health: 100  Mana: 164  Health Co = 1  PowerUps: Water Bubble
-Necromancer   Overall: 8.182  Health: 80  Mana: 188  Health Co = 1  PowerUps: Water Bubble
-
-Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
+Katerina   Overall: 8.63  Health: 100  Mana: 196  Health Co = 1
+Paladin   Overall: 7.2325  Health: 55  Mana: 145  Health Co = 0.96875
 

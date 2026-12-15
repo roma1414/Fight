@@ -14,7 +14,7 @@ public class DynamicWindow : MonoBehaviour
     [SerializeField] private GameObject     FighterPanel, FightersPanel, DynamicTextPanel, StatementPanel, StatementTextPanel,
                                             StatementBackgroundPanel, TargetPanel, AttackersPrefab, TargetFighterPanel,
                                             TargetDefenderPrefab, MedicalsPrefab, FightersPrefab, TargetDefeatedPanel, StatementFighterPanel,
-                                            FighterFighterPanel;
+                                            FighterFighterPanel, FightersBackgroundPanel;
     [SerializeField] private Image          FighterBackground, FightersBackground, StatementBackground, 
                                             StatementFighter, AttacksPrefab, TargetBackground, FightersDodge,
                                             DefensesPrefab, FightersDeflect, StatementMotionBackground, TargetDodge, TargetDeflect,
@@ -252,6 +252,8 @@ public class DynamicWindow : MonoBehaviour
         List<Fighter> targets = moveEvent.GetTargets();
         int targetTeam = targets[0].GetTeam();
         FightersBackground.sprite = Fight.GetMapArt().GetBackground(targetTeam);
+        RectTransform fightersBackgroundRectTransform = FightersBackgroundPanel.GetComponent<RectTransform>();
+        fightersBackgroundRectTransform.anchoredPosition = new Vector2(0f, 0f);
         
         FightersContainer.gameObject.SetActive(true);
         FightersContainer.anchoredPosition = new Vector2(0f, FIGHTERS_CONTAINER_DEFAULT_Y);//new Vector2(0f, FightersContainer.anchoredPosition.y);
@@ -661,6 +663,8 @@ public class DynamicWindow : MonoBehaviour
         List<Fighter> fighters = moveEvent.GetFighters();
         int team = fighters[0].GetTeam();
         FightersBackground.sprite = Fight.GetMapArt().GetBackground(team);
+        RectTransform fightersBackgroundRectTransform = FightersBackgroundPanel.GetComponent<RectTransform>();
+        fightersBackgroundRectTransform.anchoredPosition = new Vector2(0f, 0f);
 
         FightersDefeatedContainer.gameObject.SetActive(false);
         FightersDodge.gameObject.SetActive(false);
@@ -844,6 +848,8 @@ public class DynamicWindow : MonoBehaviour
         bool isResurrection = move.GetTargetType() == Enums.TargetType.DeadFighter;
 
         FightersBackground.sprite = Fight.GetMapArt().GetBackground(team);
+        RectTransform fightersBackgroundRectTransform = FightersBackgroundPanel.GetComponent<RectTransform>();
+        fightersBackgroundRectTransform.anchoredPosition = new Vector2(0f, 0f);
 
         FightersDefeatedContainer.gameObject.SetActive(false);
         FightersDodge.gameObject.SetActive(false);
@@ -1612,7 +1618,7 @@ public class DynamicWindow : MonoBehaviour
         }
 
         List<string> possibleAnimations = new List<string>();
-        for (int i = 0; i < FighterAnimations.Count; i++)
+        for (int i = 0; i < FightersAnimations.Count; i++)
         {
             if (i != PreviousFightersAnimation)
             {
