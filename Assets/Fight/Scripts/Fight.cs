@@ -958,7 +958,7 @@ public class Fight : MonoBehaviour
         }
 
         GetStatements(statementTexts, statementFighters, statementType, moveEvent.GetFighters());
-        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Attacking, GetMapArt());
+        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Attacking);
         
         PrintAttackString(moveEvent);
         yield return DynamicWindow.DisplayMovePreview(moveEvent);
@@ -1326,6 +1326,7 @@ public class Fight : MonoBehaviour
                                     {
                                         mWriter.WriteLine(target.GetName() + " is too strong and cannot be trapped!");
                                         alreadyPrintedTrappedResultString = true;
+                                        //DynamicWindow.Display
                                     }
                                 }
                                 else
@@ -1365,15 +1366,22 @@ public class Fight : MonoBehaviour
                 case Enums.HitResult.Miss:
                 case Enums.HitResult.Avoided:
                     {
-                        GetStatement(statementTexts, statementFighters, Enums.StatementType.TooFast, target);
-                        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.TooFast, GetMapArt());
+                        if (hit.CheckWasProtected() == true)
+                        {
+                            GetStatements(statementTexts, statementFighters, Enums.StatementType.TooFast, hit.GetDefenders());
+                        }
+                        else
+                        {
+                            GetStatement(statementTexts, statementFighters, Enums.StatementType.TooFast, target);
+                        }
+                        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.TooFast);
                         break;
                     }
                 case Enums.HitResult.Deflected:
                 case Enums.HitResult.Blocked:
                     {
                         GetStatements(statementTexts, statementFighters, Enums.StatementType.Blocked, hit.GetDefenders());
-                        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Blocked, GetMapArt());
+                        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Blocked);
                         break;
                     }
             }
@@ -1619,7 +1627,7 @@ public class Fight : MonoBehaviour
         List<string> statementTexts = new List<string>();
         List<Fighter> statementFighters = new List<Fighter>();
         GetStatements(statementTexts, statementFighters, Enums.StatementType.Summoned, summons);
-        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Summoned, GetMapArt());
+        yield return DynamicWindow.DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Summoned);
 
         yield break;
     }

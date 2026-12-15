@@ -4124,6 +4124,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 676613769}
   m_CullTransparentMesh: 1
+--- !u!114 &706071924 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
+  m_PrefabInstance: {fileID: 5374974486738129342}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &715409441
 GameObject:
   m_ObjectHideFlags: 0
@@ -6701,17 +6712,6 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
---- !u!114 &1222661063 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8987420360953825968, guid: cd73d84f571a443aaad31702303b2512, type: 3}
-  m_PrefabInstance: {fileID: 933464908}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1236572241
 GameObject:
   m_ObjectHideFlags: 0
@@ -7467,6 +7467,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1372907745}
   m_CullTransparentMesh: 1
+--- !u!114 &1395846310 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
+  m_PrefabInstance: {fileID: 1465857193}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1417998519
 GameObject:
   m_ObjectHideFlags: 0
@@ -7747,6 +7758,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
+      propertyPath: ControlType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1456250450688340999, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
       propertyPath: m_Name
       value: WaterWitch
@@ -11315,9 +11330,10 @@ MonoBehaviour:
   NarutoMode: 0
   Teams: 2
   Team1:
+  - {fileID: 1395846310}
   - {fileID: 898992118}
   Team2:
-  - {fileID: 1222661063}
+  - {fileID: 706071924}
   Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}
@@ -11954,6 +11970,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5342768832172045993, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
+      propertyPath: ControlType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7351039366559630243, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}

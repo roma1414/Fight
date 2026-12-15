@@ -40,7 +40,7 @@ MonoBehaviour:
   HealthAmount: 0
   ManaRestoreAmount: 0
   HealType: 0
-  Damage: 95
+  Damage: 80
   Duration: 0
   Accuracy: 0
   Absorbed: 0

@@ -16,13 +16,13 @@ MonoBehaviour:
   Level: 6
   Mana: 20
   RoundsToCast: 0
-  UsesPerFight: 0
+  UsesPerFight: 1
   CastingSpeed: 5
   ID: 0
   Occular: 0
   UseMeleSkill: 0
   RequiredTargetStatuses: 
-  TargetType: 4
+  TargetType: 5
   MoveType: 6
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: 8094d748d69f047d8967ffd3b5292140, type: 2}

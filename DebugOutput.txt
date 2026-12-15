@@ -1,24 +1,80 @@
 Round 1
 
-Necromancer  vs  Skeleton
+Water Witch  +  Necromancer  vs  Lightning Blade
 
+Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
 
-Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1
+Lightning Blade   Overall: 7.35  Health: 100  Mana: 220  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Necromancer uses Arcane Prison against Skeleton!
-It hits Skeleton and does 0 damage!
-Skeleton is trapped and unable to move!
+Lightning Blade uses Lightning Cloak against Lightning Blade!
+
+Water Witch uses Water Bubble against all members of team 1!
+
+
 
 
 Round 2
 
-Necromancer  vs  Skeleton
+Water Witch  +  Necromancer  vs  Lightning Blade
 
-Necromancer   Overall: 8.326  Health: 100  Mana: 204  Health Co = 1
+Water Witch   Overall: 8.21  Health: 100  Mana: 200  Health Co = 1  PowerUps: Water Bubble
+Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1  PowerUps: Water Bubble
 
-Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1  Statuses: Trapped
+Lightning Blade   Overall: 7.7  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak
+
+###################################################################
+###################################################################
+
+Lightning Blade uses Slash against Necromancer!
+It hits Necromancer and does 20 damage!
+Water Witch and Necromancer use Shark Missile and Arcane Prison against Lightning Blade!
+It misses Lightning Blade!
+
+
+Round 3
+
+Water Witch  +  Necromancer  vs  Lightning Blade
+
+Water Witch   Overall: 8.066  Health: 100  Mana: 184  Health Co = 1  PowerUps: Water Bubble
+Necromancer   Overall: 8.326  Health: 80  Mana: 204  Health Co = 1  PowerUps: Water Bubble
+
+Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
+
+###################################################################
+###################################################################
+
+Water Witch uses Shark Missile against Lightning Blade!
+It misses Lightning Blade!
+Necromancer uses Drain Health against Lightning Blade!
+It misses Lightning Blade!
+
+
+Round 4
+
+Water Witch  +  Necromancer  vs  Lightning Blade
+
+Water Witch   Overall: 7.922  Health: 100  Mana: 168  Health Co = 1  PowerUps: Water Bubble
+Necromancer   Overall: 8.182  Health: 80  Mana: 188  Health Co = 1  PowerUps: Water Bubble
+
+Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
+
+###################################################################
+###################################################################
+
+Water Witch and Necromancer use Magic Missile and Throwing Knife against Lightning Blade!
+It misses Lightning Blade!
+
+
+Round 5
+
+Water Witch  +  Necromancer  vs  Lightning Blade
+
+Water Witch   Overall: 7.886  Health: 100  Mana: 164  Health Co = 1  PowerUps: Water Bubble
+Necromancer   Overall: 8.182  Health: 80  Mana: 188  Health Co = 1  PowerUps: Water Bubble
+
+Lightning Blade   Overall: 7.695  Health: 100  Mana: 189  Health Co = 1  PowerUps: Lightning Cloak
 
