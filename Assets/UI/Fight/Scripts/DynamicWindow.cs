@@ -1573,7 +1573,7 @@ public class DynamicWindow : MonoBehaviour
                 delays.Add(0f);
             }
 
-            StartAttacks(moves, delays, TargetAttacksContainer, TargetAttacksPrefab);
+            StartAttacks(moves, delays, TargetAttacksContainer, TargetAttacksPrefab, true);
 
             yield return new WaitUntil(() => (ActiveAttacks.Count == 0));
         }
@@ -1855,7 +1855,7 @@ public class DynamicWindow : MonoBehaviour
         AttacksPaused = true;
     }
 
-    private IEnumerator PlayAttack(AttackAnimation attack, AnimationData animation, float delay)
+    private IEnumerator PlayAttack(AttackAnimation attack, AnimationData animation, float delay, bool startFromHit = false)
     {
         Image image = attack.Image;
         // Hide the image during its delay, but keep its place in the layout.
@@ -1865,7 +1865,8 @@ public class DynamicWindow : MonoBehaviour
         Sprite[] frames = animation.GetFrames();
         float frameDuration = 1f / animation.GetFramesPerSecond();
 
-        for (int i = 0; i < frames.Length; i++)
+        int startIndex = startFromHit ? animation.GetImpactFrame() : 0;
+        for (int i = startIndex; i < frames.Length; i++)
         {
             image.sprite = frames[i];
             image.enabled = true;
@@ -2049,7 +2050,7 @@ public class DynamicWindow : MonoBehaviour
             float delay = delays != null && i < delays.Count ? Mathf.Max(0f, delays[i]) : 0f;
             AttackAnimation attack = new AttackAnimation(i, image);
             ActiveAttacks.Add(attack);
-            attack.Coroutine = StartCoroutine(PlayAttack(attack, animation, delay));
+            attack.Coroutine = StartCoroutine(PlayAttack(attack, animation, delay, startFromHit));
         }
 
         HorizontalLayoutGroup attacksLayoutGroup = container.GetComponent<HorizontalLayoutGroup>();
