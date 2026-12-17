@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: CavernCollapse_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 8894718215126075185, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -2575285482571427152, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 6195459072325918320, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -1324469446029169438, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -498930571253866423, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -1481551737338090609, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 2579960157698185198, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -6993199476774968710, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -1453868492735556427, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 1615880869012280142, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 1466689981088911445, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -7813201982914917411, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -2908531615581700860, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 2488355738524972531, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 9196636194113988215, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -4801818544463398299, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -6703985496311794825, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 4625871272191610603, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: 6497657091506322302, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  - {fileID: -2331292153811617964, guid: a97ab8a28f56e49c1a271a8f799d33c6, type: 3}
+  FramesPerSecond: 11
+  ImpactFrame: 11

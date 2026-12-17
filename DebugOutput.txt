@@ -1,28 +1,104 @@
 Round 1
 
-Orc  vs  Water Witch  +  Necromancer
+Dwarf Wizard  vs  Orc  +  Skeleton
+
+Dwarf Wizard   Overall: 7.6  Health: 100  Mana: 220  Health Co = 1
 
 Orc   Overall: 7.65  Health: 100  Mana: 100  Health Co = 1
-
-Water Witch   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
-Necromancer   Overall: 8.47  Health: 100  Mana: 220  Health Co = 1
+Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Water Witch and Necromancer use Water Prison and Arcane Prison against Orc!
-It hits Orc and does 0 damage!
-Orc is trapped and unable to move!
+Skeleton uses Straight Punch against Dwarf Wizard!
+It misses Dwarf Wizard!
 Orc uses Berserker Rage!
-Orc is too strong and breaks free!
+
 
 
 Round 2
 
-Orc  vs  Water Witch  +  Necromancer
+Dwarf Wizard  vs  Orc  +  Skeleton
+
+Dwarf Wizard   Overall: 7.6  Health: 100  Mana: 220  Health Co = 1
 
 Orc   Overall: 8.33  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
+Skeleton   Overall: 4.156  Health: 100  Mana: 79  Health Co = 1
 
-Water Witch   Overall: 8.246  Health: 100  Mana: 204  Health Co = 1
-Necromancer   Overall: 8.308  Health: 100  Mana: 202  Health Co = 1
+###################################################################
+###################################################################
+
+Skeleton uses Straight Punch against Dwarf Wizard!
+It misses Dwarf Wizard!
+Dwarf Wizard uses Millstone against Orc!
+It hits Orc and does 47 damage!
+
+
+Round 3
+
+Dwarf Wizard  vs  Orc  +  Skeleton
+
+Dwarf Wizard   Overall: 7.48  Health: 100  Mana: 196  Health Co = 1
+
+Orc   Overall: 7.980875  Health: 53  Mana: 60  Health Co = 0.95625  PowerUps: Berserker Rage
+Skeleton   Overall: 4.152  Health: 100  Mana: 78  Health Co = 1
+
+###################################################################
+###################################################################
+
+Orc uses Slash against Dwarf Wizard!
+It hits Dwarf Wizard and does 39 damage!
+Skeleton uses Straight Punch against Dwarf Wizard!
+Dwarf Wizard deflects it!
+Dwarf Wizard uses Cavern Collapse against Skeleton!
+It hits Skeleton and does 74 damage!
+
+
+Round 4
+
+Dwarf Wizard  vs  Orc  +  Skeleton
+
+Dwarf Wizard   Overall: 7.405  Health: 61  Mana: 181  Health Co = 1
+
+Orc   Overall: 7.976875  Health: 53  Mana: 59  Health Co = 0.95625  PowerUps: Berserker Rage
+Skeleton   Overall: 3.3745  Health: 26  Mana: 77  Health Co = 0.7875
+
+###################################################################
+###################################################################
+
+Skeleton uses Straight Punch against Dwarf Wizard!
+Dwarf Wizard deflects it!
+Dwarf Wizard uses Millstone against Orc!
+It hits Orc and does 44 damage!
+
+
+Round 5
+
+Dwarf Wizard  vs  Orc  +  Skeleton
+
+Dwarf Wizard   Overall: 7.285  Health: 61  Mana: 157  Health Co = 1
+
+Orc   Overall: 5.782375  Health: 9  Mana: 59  Health Co = 0.68125  PowerUps: Berserker Rage
+Skeleton   Overall: 3.3705  Health: 26  Mana: 76  Health Co = 0.7875
+
+###################################################################
+###################################################################
+
+Skeleton uses Straight Punch against Dwarf Wizard!
+It misses Dwarf Wizard!
+Dwarf Wizard uses Crystal Volley against Team 2!
+It hits Orc and does 22 damage!
+Orc is defeated!
+It hits Skeleton and does 49 damage!
+Skeleton is defeated!
+
+###################################################################
+###################################################################
+
+The fight is over!
+Team 1 wins!
+Number of rounds: 5
+Surviving fighters:
+
+Dwarf Wizard  Health: 61  Mana: 139
 

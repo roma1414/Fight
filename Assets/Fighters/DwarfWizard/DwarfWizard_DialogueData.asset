@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2062f618c0946478a98164a1059809fc, type: 3}
+  m_Name: DwarfWizard_DialogueData
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  AttackingStatements:
+  - "Let\u2019s hammer some wisdom into ye!"
+  - "I\u2019ve got a spell with your name on it!"
+  - By rune and stone, down ye go!
+  - The staff or the hammer? Ah, have both!
+  - "Stand still. This spell\u2019s older than your kingdom!"
+  - "I didn\u2019t bring this hammer for decoration!"
+  - "Let\u2019s see if ye\u2019re sturdier than granite!"
+  - One rune, one swing, one less problem!
+  - I know a spell for that attitude!
+  - "Best brace yourself. I\u2019ve finished chanting!"
+  AngryStatements: []
+  BlockedStatements:
+  - "Ye\u2019ll need more than that to crack this stone!"
+  - These wards have weathered worse!
+  - "Careful! Ye\u2019ll scratch the runes!"
+  - That all? I braced for a proper blow!
+  - Dwarven steel. Ancient magic. Bad luck for ye.
+  - "Ha! Didn\u2019t even rattle me teeth!"
+  - That ward took a century to perfect!
+  - "Ye\u2019ll break your weapon before ye break me!"
+  - "I\u2019ve felt harder knocks from a tavern door!"
+  - Still standing. Still annoyed.
+  DeflectedStatements: []
+  HurtStatements: []
+  TooFastStatements:
+  - Too slow, longshanks!
+  - Missed me by a beard!
+  - These old boots still have some life!
+  - Ye aimed where I was. Common mistake.
+  - "Nearly took me hat! Now I\u2019m angry!"
+  - Been dodging cave-ins since before ye were born!
+  - Careful there! Ye nearly hit something!
+  VictoryStatements:
+  - Another victory for the old ways!
+  - "Should\u2019ve chosen the tavern over the battlefield."
+  - "That settles it. Ale\u2019s on you!"
+  - A little wisdom. A little magic. A very large hammer.
+  - Now, where was I before that interruption?
+  - Right. Back to me studies.
+  - Me ancestors will enjoy that story!
+  - Barely broke a sweat under all this beard!
+  - "Next challenger can wait. It\u2019s supper time!"
+  SummonedStatements:
+  - Resurrected? This is dark magic!
+  - How dare ye resurrect me?!
+  LoopDialogue: 1

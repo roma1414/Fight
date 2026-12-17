@@ -1,0 +1,986 @@
+fileFormatVersion: 2
+guid: a97ab8a28f56e49c1a271a8f799d33c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8894718215126075185
+    second: CavernCollapse_0
+  - first:
+      213: -2575285482571427152
+    second: CavernCollapse_1
+  - first:
+      213: 6195459072325918320
+    second: CavernCollapse_2
+  - first:
+      213: -1324469446029169438
+    second: CavernCollapse_3
+  - first:
+      213: -498930571253866423
+    second: CavernCollapse_4
+  - first:
+      213: -1481551737338090609
+    second: CavernCollapse_5
+  - first:
+      213: 2579960157698185198
+    second: CavernCollapse_6
+  - first:
+      213: -6993199476774968710
+    second: CavernCollapse_7
+  - first:
+      213: -1453868492735556427
+    second: CavernCollapse_8
+  - first:
+      213: 1615880869012280142
+    second: CavernCollapse_9
+  - first:
+      213: 1466689981088911445
+    second: CavernCollapse_10
+  - first:
+      213: -7813201982914917411
+    second: CavernCollapse_11
+  - first:
+      213: -2908531615581700860
+    second: CavernCollapse_12
+  - first:
+      213: 2488355738524972531
+    second: CavernCollapse_13
+  - first:
+      213: 9196636194113988215
+    second: CavernCollapse_14
+  - first:
+      213: -4801818544463398299
+    second: CavernCollapse_15
+  - first:
+      213: -6703985496311794825
+    second: CavernCollapse_16
+  - first:
+      213: 4625871272191610603
+    second: CavernCollapse_17
+  - first:
+      213: 6497657091506322302
+    second: CavernCollapse_18
+  - first:
+      213: -2331292153811617964
+    second: CavernCollapse_19
+  - first:
+      213: -2919035380619053057
+    second: CavernCollapse_20
+  - first:
+      213: 8622903061787402648
+    second: CavernCollapse_21
+  - first:
+      213: -6892350516003344851
+    second: CavernCollapse_22
+  - first:
+      213: -6883608145786639800
+    second: CavernCollapse_23
+  - first:
+      213: -6245000583337821005
+    second: CavernCollapse_24
+  - first:
+      213: 480558484028566826
+    second: CavernCollapse_25
+  - first:
+      213: 1892627893878429603
+    second: CavernCollapse_26
+  - first:
+      213: 3247126463762480613
+    second: CavernCollapse_27
+  - first:
+      213: -759281912651620723
+    second: CavernCollapse_28
+  - first:
+      213: -5784370646936113760
+    second: CavernCollapse_29
+  - first:
+      213: -8779629083902353737
+    second: CavernCollapse_30
+  - first:
+      213: 2363195625593016904
+    second: CavernCollapse_31
+  - first:
+      213: -7775215895676778686
+    second: CavernCollapse_32
+  - first:
+      213: -2478062667427198646
+    second: CavernCollapse_33
+  - first:
+      213: -8407867430259956837
+    second: CavernCollapse_34
+  - first:
+      213: -7605223510749405827
+    second: CavernCollapse_35
+  - first:
+      213: 9022882229766882656
+    second: CavernCollapse_36
+  - first:
+      213: 9161141592682799867
+    second: CavernCollapse_37
+  - first:
+      213: 6182428361852422495
+    second: CavernCollapse_38
+  - first:
+      213: -2762708160815794356
+    second: CavernCollapse_39
+  - first:
+      213: 1061679856749533840
+    second: CavernCollapse_40
+  - first:
+      213: -7299448470137206108
+    second: CavernCollapse_41
+  - first:
+      213: 5233497571361697239
+    second: CavernCollapse_42
+  - first:
+      213: 6609815252452859345
+    second: CavernCollapse_43
+  - first:
+      213: 1953100312119169539
+    second: CavernCollapse_44
+  - first:
+      213: 3319493041636258802
+    second: CavernCollapse_45
+  - first:
+      213: -6423580693009642847
+    second: CavernCollapse_46
+  - first:
+      213: -6293898675145022072
+    second: CavernCollapse_47
+  - first:
+      213: 3069404157989034994
+    second: CavernCollapse_48
+  - first:
+      213: 4798116716670169745
+    second: CavernCollapse_49
+  - first:
+      213: -8436862645229195532
+    second: CavernCollapse_50
+  - first:
+      213: -3119567736705802089
+    second: CavernCollapse_51
+  - first:
+      213: -777783562591874279
+    second: CavernCollapse_52
+  - first:
+      213: 7006245051778236227
+    second: CavernCollapse_53
+  - first:
+      213: 4432010417037944881
+    second: CavernCollapse_54
+  - first:
+      213: -6348208137706196447
+    second: CavernCollapse_55
+  - first:
+      213: 4816846717227938369
+    second: CavernCollapse_56
+  - first:
+      213: 833640919837558372
+    second: CavernCollapse_57
+  - first:
+      213: -174306820862270229
+    second: CavernCollapse_58
+  - first:
+      213: -3536904815676061277
+    second: CavernCollapse_59
+  - first:
+      213: -6957417258424413734
+    second: CavernCollapse_60
+  - first:
+      213: 192154538657607261
+    second: CavernCollapse_61
+  - first:
+      213: -4263636611480995749
+    second: CavernCollapse_62
+  - first:
+      213: 2554616199091496166
+    second: CavernCollapse_63
+  - first:
+      213: -8324996257722457950
+    second: CavernCollapse_64
+  - first:
+      213: 6356271066665459543
+    second: CavernCollapse_65
+  - first:
+      213: 1949510088766342003
+    second: CavernCollapse_66
+  - first:
+      213: -8957408187120844697
+    second: CavernCollapse_67
+  - first:
+      213: 2045702909362620506
+    second: CavernCollapse_68
+  - first:
+      213: -8458724575856492245
+    second: CavernCollapse_69
+  - first:
+      213: 3059765845209861722
+    second: CavernCollapse_70
+  - first:
+      213: -6317343353609659046
+    second: CavernCollapse_71
+  - first:
+      213: 6449126933095343389
+    second: CavernCollapse_72
+  - first:
+      213: 3497963248407760839
+    second: CavernCollapse_73
+  - first:
+      213: 1790265307542769966
+    second: CavernCollapse_74
+  - first:
+      213: -4385613454805527474
+    second: CavernCollapse_75
+  - first:
+      213: 8118096086740440193
+    second: CavernCollapse_76
+  - first:
+      213: -7784291444477629955
+    second: CavernCollapse_77
+  - first:
+      213: 4348772620538041361
+    second: CavernCollapse_78
+  - first:
+      213: 4350123393544191781
+    second: CavernCollapse_79
+  - first:
+      213: 1457290928590164900
+    second: CavernCollapse_80
+  - first:
+      213: -767648238107661404
+    second: CavernCollapse_81
+  - first:
+      213: -9221226847323350686
+    second: CavernCollapse_82
+  - first:
+      213: -8255258115752344968
+    second: CavernCollapse_83
+  - first:
+      213: -8624247066469091070
+    second: CavernCollapse_84
+  - first:
+      213: 6951420448586092088
+    second: CavernCollapse_85
+  - first:
+      213: 5583625594113434183
+    second: CavernCollapse_86
+  - first:
+      213: -6819084205512752383
+    second: CavernCollapse_87
+  - first:
+      213: 2814831090906492141
+    second: CavernCollapse_88
+  - first:
+      213: 7977999801781373210
+    second: CavernCollapse_89
+  - first:
+      213: -2756567761105432844
+    second: CavernCollapse_90
+  - first:
+      213: 759165784570433454
+    second: CavernCollapse_91
+  - first:
+      213: 592323451437625282
+    second: CavernCollapse_92
+  - first:
+      213: -1064626097299852156
+    second: CavernCollapse_93
+  - first:
+      213: -8717631356698499558
+    second: CavernCollapse_94
+  - first:
+      213: -5020983336116484407
+    second: CavernCollapse_95
+  - first:
+      213: 2109144662901403926
+    second: CavernCollapse_96
+  - first:
+      213: 3535488437334725836
+    second: CavernCollapse_97
+  - first:
+      213: 8444873135767419729
+    second: CavernCollapse_98
+  - first:
+      213: 3134949772181774336
+    second: CavernCollapse_99
+  - first:
+      213: -2440271366072031071
+    second: CavernCollapse_100
+  - first:
+      213: 3681677579056321742
+    second: CavernCollapse_101
+  - first:
+      213: 8614755255663522749
+    second: CavernCollapse_102
+  - first:
+      213: -4841062760006132616
+    second: CavernCollapse_103
+  - first:
+      213: -990583084962539008
+    second: CavernCollapse_104
+  - first:
+      213: 6631907948840838160
+    second: CavernCollapse_105
+  - first:
+      213: -7245707957375150918
+    second: CavernCollapse_106
+  - first:
+      213: 4342410766224403413
+    second: CavernCollapse_107
+  - first:
+      213: 8620652090938202725
+    second: CavernCollapse_108
+  - first:
+      213: 508793828559482154
+    second: CavernCollapse_109
+  - first:
+      213: -5423774349928615197
+    second: CavernCollapse_110
+  - first:
+      213: -126105080418754537
+    second: CavernCollapse_111
+  - first:
+      213: -6069514759770733270
+    second: CavernCollapse_112
+  - first:
+      213: -7814652623563593551
+    second: CavernCollapse_113
+  - first:
+      213: -7432909946086396564
+    second: CavernCollapse_114
+  - first:
+      213: 4958315631444843115
+    second: CavernCollapse_115
+  - first:
+      213: 5131701373780955821
+    second: CavernCollapse_116
+  - first:
+      213: 2472288769534592849
+    second: CavernCollapse_117
+  - first:
+      213: 2913563166803368964
+    second: CavernCollapse_118
+  - first:
+      213: 5541872297332777129
+    second: CavernCollapse_119
+  - first:
+      213: 1183934534512702826
+    second: CavernCollapse_120
+  - first:
+      213: -94977833212189971
+    second: CavernCollapse_121
+  - first:
+      213: 3585640676691755012
+    second: CavernCollapse_122
+  - first:
+      213: 3516389464860037958
+    second: CavernCollapse_123
+  - first:
+      213: -906378544852770319
+    second: CavernCollapse_124
+  - first:
+      213: -8346778164885289740
+    second: CavernCollapse_125
+  - first:
+      213: 1498227525735947637
+    second: CavernCollapse_126
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CavernCollapse_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13749c52713607b70800000000000000
+      internalID: 8894718215126075185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b21c108f7fb24cd0800000000000000
+      internalID: -2575285482571427152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e157a8331baf550800000000000000
+      internalID: 6195459072325918320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eca2916e0a8e9de0800000000000000
+      internalID: -1324469446029169438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940a4d4f9417319f0800000000000000
+      internalID: -498930571253866423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ba9936b88707be0800000000000000
+      internalID: -1481551737338090609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7d24e181cddc320800000000000000
+      internalID: 2579960157698185198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_7
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72616f902a23fe90800000000000000
+      internalID: -6993199476774968710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b45d5c0f42d2dbe0800000000000000
+      internalID: -1453868492735556427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_9
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4393dcc613cc6610800000000000000
+      internalID: 1615880869012280142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550dd6654caba5410800000000000000
+      internalID: 1466689981088911445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb8af1513ee19390800000000000000
+      internalID: -7813201982914917411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d724bd7e1d2a7d0800000000000000
+      internalID: -2908531615581700860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_13
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5f59d3c5a688220800000000000000
+      internalID: 2488355738524972531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_14
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7762aa684e301af70800000000000000
+      internalID: 9196636194113988215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a306599738c5db0800000000000000
+      internalID: -4801818544463398299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773f6f8d5b8a6f2a0800000000000000
+      internalID: -6703985496311794825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_17
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee4aa3c965623040800000000000000
+      internalID: 4625871272191610603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_18
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b388bd2b05c2a50800000000000000
+      internalID: 6497657091506322302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CavernCollapse_19
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4573768432695afd0800000000000000
+      internalID: -2331292153811617964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55a762f40e6724e27a1fed1d177325a2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":4.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CavernCollapse_0: 8894718215126075185
+      CavernCollapse_1: -2575285482571427152
+      CavernCollapse_10: 1466689981088911445
+      CavernCollapse_11: -7813201982914917411
+      CavernCollapse_12: -2908531615581700860
+      CavernCollapse_13: 2488355738524972531
+      CavernCollapse_14: 9196636194113988215
+      CavernCollapse_15: -4801818544463398299
+      CavernCollapse_16: -6703985496311794825
+      CavernCollapse_17: 4625871272191610603
+      CavernCollapse_18: 6497657091506322302
+      CavernCollapse_19: -2331292153811617964
+      CavernCollapse_2: 6195459072325918320
+      CavernCollapse_3: -1324469446029169438
+      CavernCollapse_4: -498930571253866423
+      CavernCollapse_5: -1481551737338090609
+      CavernCollapse_6: 2579960157698185198
+      CavernCollapse_7: -6993199476774968710
+      CavernCollapse_8: -1453868492735556427
+      CavernCollapse_9: 1615880869012280142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

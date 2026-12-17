@@ -71,6 +71,8 @@ public class Util
                 return "Teleportation Marked";
             case Enums.StatusType.HidanMarked:
                 return "Hidan Marked";
+            case Enums.StatusType.Dazed:
+                return "Dazed";
         }
 
         Debug.LogError("Error! Unexpected status [" + statusType + "] in Util.EnumToText(Enums.StatusType)!");

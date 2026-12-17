@@ -8,5 +8,6 @@
         PsychicControl,     // User is being controlled by an enemy
         TeleportationMarked,    // Fighter has been marked by another fighter's hiraishin seal. They can now be attacked through teleportation.
         Trapped,            // Fighter is unable to move or trapped in some physical way.
+        Dazed,              // Fighter is dazed and cannot choose a move this round.
     }
 }

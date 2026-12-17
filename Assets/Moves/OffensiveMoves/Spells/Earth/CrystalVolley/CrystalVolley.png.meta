@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: ab5fd8bf297284d769ab1e6b3534730c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 347628454642256117
+    second: CrystalVolley_0
+  - first:
+      213: 981944270139634583
+    second: CrystalVolley_1
+  - first:
+      213: 5817462375044239479
+    second: CrystalVolley_2
+  - first:
+      213: 7900519578214403258
+    second: CrystalVolley_3
+  - first:
+      213: -6980304245947173263
+    second: CrystalVolley_4
+  - first:
+      213: 8411578957930141759
+    second: CrystalVolley_5
+  - first:
+      213: -4613980683394463809
+    second: CrystalVolley_6
+  - first:
+      213: -7191013551217051558
+    second: CrystalVolley_7
+  - first:
+      213: -7041095725980237641
+    second: CrystalVolley_8
+  - first:
+      213: -3664987252401776075
+    second: CrystalVolley_9
+  - first:
+      213: 1263172187156433666
+    second: CrystalVolley_10
+  - first:
+      213: -4579797540667114712
+    second: CrystalVolley_11
+  - first:
+      213: 1766151718030794621
+    second: CrystalVolley_12
+  - first:
+      213: -4426966444007593742
+    second: CrystalVolley_13
+  - first:
+      213: -8309231953566378152
+    second: CrystalVolley_14
+  - first:
+      213: 4498489243441606435
+    second: CrystalVolley_15
+  - first:
+      213: 6357255110135912900
+    second: CrystalVolley_16
+  - first:
+      213: -8087032103214663460
+    second: CrystalVolley_17
+  - first:
+      213: 8644239701067865417
+    second: CrystalVolley_18
+  - first:
+      213: -1491278265920528820
+    second: CrystalVolley_19
+  - first:
+      213: -3747087057342547989
+    second: CrystalVolley_20
+  - first:
+      213: -139394179354165647
+    second: CrystalVolley_21
+  - first:
+      213: -4021185034088553447
+    second: CrystalVolley_22
+  - first:
+      213: -1156818802431660390
+    second: CrystalVolley_23
+  - first:
+      213: 1921426656251848873
+    second: CrystalVolley_24
+  - first:
+      213: -1698141644912177119
+    second: CrystalVolley_25
+  - first:
+      213: 5812712122996587030
+    second: CrystalVolley_26
+  - first:
+      213: 2674723067239672443
+    second: CrystalVolley_27
+  - first:
+      213: -2279242038991627227
+    second: CrystalVolley_28
+  - first:
+      213: 6123988630917637943
+    second: CrystalVolley_29
+  - first:
+      213: -1204547966480109947
+    second: CrystalVolley_30
+  - first:
+      213: 8093915073302535110
+    second: CrystalVolley_31
+  - first:
+      213: 5614767515120030529
+    second: CrystalVolley_32
+  - first:
+      213: 617243115973857837
+    second: CrystalVolley_33
+  - first:
+      213: 5813198408402782151
+    second: CrystalVolley_34
+  - first:
+      213: 1337903217092788729
+    second: CrystalVolley_35
+  - first:
+      213: 6858209179351252580
+    second: CrystalVolley_36
+  - first:
+      213: 6795252092056978760
+    second: CrystalVolley_37
+  - first:
+      213: -7028087082120863853
+    second: CrystalVolley_38
+  - first:
+      213: -6274798981530661971
+    second: CrystalVolley_39
+  - first:
+      213: -7938259202789304383
+    second: CrystalVolley_40
+  - first:
+      213: -7314063358518568095
+    second: CrystalVolley_41
+  - first:
+      213: 4362402376744180744
+    second: CrystalVolley_42
+  - first:
+      213: -7813771085824655702
+    second: CrystalVolley_43
+  - first:
+      213: -7534592116583260236
+    second: CrystalVolley_44
+  - first:
+      213: -7998732455257687939
+    second: CrystalVolley_45
+  - first:
+      213: -6644066357559012803
+    second: CrystalVolley_46
+  - first:
+      213: 8664399812453277666
+    second: CrystalVolley_47
+  - first:
+      213: -1299455026592938020
+    second: CrystalVolley_48
+  - first:
+      213: 3301319987614599028
+    second: CrystalVolley_49
+  - first:
+      213: 1735002194642882534
+    second: CrystalVolley_50
+  - first:
+      213: 3177270158091295060
+    second: CrystalVolley_51
+  - first:
+      213: -7255951831098888883
+    second: CrystalVolley_52
+  - first:
+      213: -6947514871683280173
+    second: CrystalVolley_53
+  - first:
+      213: 3899442965295613154
+    second: CrystalVolley_54
+  - first:
+      213: -7039985403038360628
+    second: CrystalVolley_55
+  - first:
+      213: -6433449389635497356
+    second: CrystalVolley_56
+  - first:
+      213: 3286906481824803343
+    second: CrystalVolley_57
+  - first:
+      213: 3599541607595847187
+    second: CrystalVolley_58
+  - first:
+      213: 7913823803195792702
+    second: CrystalVolley_59
+  - first:
+      213: -7766919047971924760
+    second: CrystalVolley_60
+  - first:
+      213: 8488441592868008901
+    second: CrystalVolley_61
+  - first:
+      213: -4691349360687850190
+    second: CrystalVolley_62
+  - first:
+      213: -6377034298294784641
+    second: CrystalVolley_63
+  - first:
+      213: 899326750580419116
+    second: CrystalVolley_64
+  - first:
+      213: -3494957692765515676
+    second: CrystalVolley_65
+  - first:
+      213: 2921583879027370074
+    second: CrystalVolley_66
+  - first:
+      213: 482989181478919209
+    second: CrystalVolley_67
+  - first:
+      213: -87437489044098740
+    second: CrystalVolley_68
+  - first:
+      213: -1195777846746410675
+    second: CrystalVolley_69
+  - first:
+      213: -3747356091211678104
+    second: CrystalVolley_70
+  - first:
+      213: -4206497381485266469
+    second: CrystalVolley_71
+  - first:
+      213: 4840214846534466416
+    second: CrystalVolley_72
+  - first:
+      213: -198387496928860350
+    second: CrystalVolley_73
+  - first:
+      213: 38003157728998168
+    second: CrystalVolley_74
+  - first:
+      213: -6551069505444034873
+    second: CrystalVolley_75
+  - first:
+      213: 531676995744560697
+    second: CrystalVolley_76
+  - first:
+      213: -8790954687385559015
+    second: CrystalVolley_77
+  - first:
+      213: -9046330896022919854
+    second: CrystalVolley_78
+  - first:
+      213: 3532115546791937044
+    second: CrystalVolley_79
+  - first:
+      213: 3303239333247259373
+    second: CrystalVolley_80
+  - first:
+      213: -3155561902460054350
+    second: CrystalVolley_81
+  - first:
+      213: -3421671935683992132
+    second: CrystalVolley_82
+  - first:
+      213: 5662633164909765876
+    second: CrystalVolley_83
+  - first:
+      213: 3843218646295948256
+    second: CrystalVolley_84
+  - first:
+      213: -4544628967059215183
+    second: CrystalVolley_85
+  - first:
+      213: 5717803754233722632
+    second: CrystalVolley_86
+  - first:
+      213: -887183602597764918
+    second: CrystalVolley_87
+  - first:
+      213: -1749021623333655771
+    second: CrystalVolley_88
+  - first:
+      213: -2365980482612518939
+    second: CrystalVolley_89
+  - first:
+      213: -2819683526967399974
+    second: CrystalVolley_90
+  - first:
+      213: -3113790989792181424
+    second: CrystalVolley_91
+  - first:
+      213: 3949958314655654138
+    second: CrystalVolley_92
+  - first:
+      213: -4217225158572446811
+    second: CrystalVolley_93
+  - first:
+      213: 8299227610905414044
+    second: CrystalVolley_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CrystalVolley_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f805c8dc3603d400800000000000000
+      internalID: 347628454642256117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79337e27c1190ad00800000000000000
+      internalID: 981944270139634583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77056b63537cbb050800000000000000
+      internalID: 5817462375044239479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc0d7892b844ad60800000000000000
+      internalID: 7900519578214403258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176fa24854af02f90800000000000000
+      internalID: -6980304245947173263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38939bee7eebb470800000000000000
+      internalID: 8411578957930141759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb742cda309d7ffb0800000000000000
+      internalID: -4613980683394463809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58ffa85643643c90800000000000000
+      internalID: -7191013551217051558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b04d671eb0094e90800000000000000
+      internalID: -7041095725980237641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_9
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ad14a0389532dc0800000000000000
+      internalID: -3664987252401776075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_10
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bcc916960b78110800000000000000
+      internalID: 1263172187156433666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_11
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b345dc66a4170c0800000000000000
+      internalID: -4579797540667114712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fdbac41a1a28810800000000000000
+      internalID: 1766151718030794621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f86a5869714092c0800000000000000
+      internalID: -4426966444007593742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857d95bff8dafac80800000000000000
+      internalID: -8309231953566378152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fa0450228dd6e30800000000000000
+      internalID: 4498489243441606435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9103a27d1893850800000000000000
+      internalID: 6357255110135912900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_17
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8b5b8262715cf80800000000000000
+      internalID: -8087032103214663460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d9a7f753286f770800000000000000
+      internalID: 8644239701067865417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4edb8a715aed4be0800000000000000
+      internalID: -1491278265920528820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be732ac9c2caffbc0800000000000000
+      internalID: -3747087057342547989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_21
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e76df7bb5c01ef0800000000000000
+      internalID: -139394179354165647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_22
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914e8034481e138c0800000000000000
+      internalID: -4021185034088553447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalVolley_23
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e6193ad6722ffe0800000000000000
+      internalID: -1156818802431660390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27c10d1997486497f8c76dbf2c33f7fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":4.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CrystalVolley_0: 347628454642256117
+      CrystalVolley_1: 981944270139634583
+      CrystalVolley_10: 1263172187156433666
+      CrystalVolley_11: -4579797540667114712
+      CrystalVolley_12: 1766151718030794621
+      CrystalVolley_13: -4426966444007593742
+      CrystalVolley_14: -8309231953566378152
+      CrystalVolley_15: 4498489243441606435
+      CrystalVolley_16: 6357255110135912900
+      CrystalVolley_17: -8087032103214663460
+      CrystalVolley_18: 8644239701067865417
+      CrystalVolley_19: -1491278265920528820
+      CrystalVolley_2: 5817462375044239479
+      CrystalVolley_20: -3747087057342547989
+      CrystalVolley_21: -139394179354165647
+      CrystalVolley_22: -4021185034088553447
+      CrystalVolley_23: -1156818802431660390
+      CrystalVolley_3: 7900519578214403258
+      CrystalVolley_4: -6980304245947173263
+      CrystalVolley_5: 8411578957930141759
+      CrystalVolley_6: -4613980683394463809
+      CrystalVolley_7: -7191013551217051558
+      CrystalVolley_8: -7041095725980237641
+      CrystalVolley_9: -3664987252401776075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

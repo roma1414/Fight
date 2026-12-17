@@ -42,6 +42,8 @@ public class Fighter : MonoBehaviour
     public const float  QUICK_DRAW_TRAIT_CASTING_SPEED_INCREASE = 1.5f;
     public const float  WEAKENED_HEALTH_CO = 0.94f;
     public const float  MAX_DAMAGE_RESISTANCE = 0.85f;
+    public const float  MAX_DAMAGE_RESISTANCE_RATING = 14f;
+    public const float  MIN_DAMAGE_RESISTANCE_RATING = 3f;
 
     //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -446,6 +448,12 @@ public class Fighter : MonoBehaviour
     public Enums.ControlType GetControlType() { return ControlType; }
     public float GetDamageCo() { return Mathf.Max(1 - GetDamageResistance(), MIN_DAMAGE_RESISTANCE_CO); }
     public float GetDamageResistance() { return Mathf.Min(MAX_DAMAGE_RESISTANCE, DamageResistance + GetTotalAttributeBonus(Enums.Attribute.DamageResistance)); }
+    
+    public float GetDamageResistanceRating()
+    {
+        float slope = (MAX_DAMAGE_RESISTANCE_RATING - MIN_DAMAGE_RESISTANCE_RATING)/ MAX_DAMAGE_RESISTANCE;
+        return slope * GetDamageResistance() + MIN_DAMAGE_RESISTANCE_RATING;
+    }
 
     // This is currently not used. Avoid moves need to be added to the getdefensivemove logic.
     public List<Move> GetDefensiveMoves() 
@@ -523,6 +531,7 @@ public class Fighter : MonoBehaviour
         float healthCo = defaultRating ? 1.0f : GetHealthCo(); // Health coefficient
         float manaRating = defaultRating ? GetManaRating(MaxMana) : GetManaRating(Mana);
         float overall = 0;
+        float test = GetDamageResistanceRating();
 
         switch (GetFightingStyle())
         {

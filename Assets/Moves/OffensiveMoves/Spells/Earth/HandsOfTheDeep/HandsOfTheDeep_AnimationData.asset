@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: HandsOfTheDeep_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 7307791798631285926, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -5711807697706354224, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -941138022532890604, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -6010500582180334457, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -3668488402499685944, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -6479874214434080349, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: 2991228711758559045, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: 4362863970098833042, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -7447207491429674753, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -303308081673079760, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -4649614975046161268, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -1130409128279975546, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: 872267772714370263, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: -7690104000585094438, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: 769359651736604167, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  - {fileID: 2516661312276476376, guid: eaf0c12d97ca04a1c9a8e6e5614adba6, type: 3}
+  FramesPerSecond: 11
+  ImpactFrame: 9

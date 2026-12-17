@@ -1,0 +1,1143 @@
+fileFormatVersion: 2
+guid: eaf0c12d97ca04a1c9a8e6e5614adba6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7307791798631285926
+    second: HandsOfTheDeep_0
+  - first:
+      213: -5711807697706354224
+    second: HandsOfTheDeep_1
+  - first:
+      213: -941138022532890604
+    second: HandsOfTheDeep_2
+  - first:
+      213: -6010500582180334457
+    second: HandsOfTheDeep_3
+  - first:
+      213: -3668488402499685944
+    second: HandsOfTheDeep_4
+  - first:
+      213: -6479874214434080349
+    second: HandsOfTheDeep_5
+  - first:
+      213: 2991228711758559045
+    second: HandsOfTheDeep_6
+  - first:
+      213: 4362863970098833042
+    second: HandsOfTheDeep_7
+  - first:
+      213: -7447207491429674753
+    second: HandsOfTheDeep_8
+  - first:
+      213: -303308081673079760
+    second: HandsOfTheDeep_9
+  - first:
+      213: -4649614975046161268
+    second: HandsOfTheDeep_10
+  - first:
+      213: -1130409128279975546
+    second: HandsOfTheDeep_11
+  - first:
+      213: 872267772714370263
+    second: HandsOfTheDeep_12
+  - first:
+      213: -7690104000585094438
+    second: HandsOfTheDeep_13
+  - first:
+      213: 769359651736604167
+    second: HandsOfTheDeep_14
+  - first:
+      213: 2516661312276476376
+    second: HandsOfTheDeep_15
+  - first:
+      213: 3819262411482177050
+    second: HandsOfTheDeep_16
+  - first:
+      213: -9171538735748668494
+    second: HandsOfTheDeep_17
+  - first:
+      213: 3887507139765579870
+    second: HandsOfTheDeep_18
+  - first:
+      213: -850081214703612311
+    second: HandsOfTheDeep_19
+  - first:
+      213: -2913900850798672853
+    second: HandsOfTheDeep_20
+  - first:
+      213: -8822593408257903227
+    second: HandsOfTheDeep_21
+  - first:
+      213: 8413444373765335391
+    second: HandsOfTheDeep_22
+  - first:
+      213: 5023466523243245916
+    second: HandsOfTheDeep_23
+  - first:
+      213: 2951654137490297818
+    second: HandsOfTheDeep_24
+  - first:
+      213: -8244519643956010550
+    second: HandsOfTheDeep_25
+  - first:
+      213: 904963609394535296
+    second: HandsOfTheDeep_26
+  - first:
+      213: -6566617022825001842
+    second: HandsOfTheDeep_27
+  - first:
+      213: -4160529314261124261
+    second: HandsOfTheDeep_28
+  - first:
+      213: 7772512491669465408
+    second: HandsOfTheDeep_29
+  - first:
+      213: -3228658159478403237
+    second: HandsOfTheDeep_30
+  - first:
+      213: -4122910049106414836
+    second: HandsOfTheDeep_31
+  - first:
+      213: 1454599857618568228
+    second: HandsOfTheDeep_32
+  - first:
+      213: -3631871410005865120
+    second: HandsOfTheDeep_33
+  - first:
+      213: -4093726257526512096
+    second: HandsOfTheDeep_34
+  - first:
+      213: 797728795777225921
+    second: HandsOfTheDeep_35
+  - first:
+      213: -4315125588031392397
+    second: HandsOfTheDeep_36
+  - first:
+      213: 7411849375928215392
+    second: HandsOfTheDeep_37
+  - first:
+      213: -6078768783798732808
+    second: HandsOfTheDeep_38
+  - first:
+      213: -8105468526666618471
+    second: HandsOfTheDeep_39
+  - first:
+      213: 511376671101656057
+    second: HandsOfTheDeep_40
+  - first:
+      213: -3204181696431350959
+    second: HandsOfTheDeep_41
+  - first:
+      213: 1079381217625778128
+    second: HandsOfTheDeep_42
+  - first:
+      213: 1744095842168691142
+    second: HandsOfTheDeep_43
+  - first:
+      213: -4718977699170214612
+    second: HandsOfTheDeep_44
+  - first:
+      213: 4404251371703073249
+    second: HandsOfTheDeep_45
+  - first:
+      213: 2412804908414319066
+    second: HandsOfTheDeep_46
+  - first:
+      213: -2794505317970822169
+    second: HandsOfTheDeep_47
+  - first:
+      213: 9129014279605197897
+    second: HandsOfTheDeep_48
+  - first:
+      213: 4810758804085460691
+    second: HandsOfTheDeep_49
+  - first:
+      213: -53080291882624428
+    second: HandsOfTheDeep_50
+  - first:
+      213: 1589057076005528332
+    second: HandsOfTheDeep_51
+  - first:
+      213: -1532375859166735390
+    second: HandsOfTheDeep_52
+  - first:
+      213: -2060658168010784609
+    second: HandsOfTheDeep_53
+  - first:
+      213: -4300523906756458630
+    second: HandsOfTheDeep_54
+  - first:
+      213: 1100277123297553922
+    second: HandsOfTheDeep_55
+  - first:
+      213: 8933877897866721012
+    second: HandsOfTheDeep_56
+  - first:
+      213: -4739745753762430187
+    second: HandsOfTheDeep_57
+  - first:
+      213: -3480082851022812979
+    second: HandsOfTheDeep_58
+  - first:
+      213: 5539554759349287388
+    second: HandsOfTheDeep_59
+  - first:
+      213: -4918224747122755829
+    second: HandsOfTheDeep_60
+  - first:
+      213: -4999381935644474078
+    second: HandsOfTheDeep_61
+  - first:
+      213: 8768916845532424644
+    second: HandsOfTheDeep_62
+  - first:
+      213: 2119676395268228524
+    second: HandsOfTheDeep_63
+  - first:
+      213: -3430120330482787906
+    second: HandsOfTheDeep_64
+  - first:
+      213: -7557544611329697051
+    second: HandsOfTheDeep_65
+  - first:
+      213: -128072049314175451
+    second: HandsOfTheDeep_66
+  - first:
+      213: 769891265995789779
+    second: HandsOfTheDeep_67
+  - first:
+      213: -6827648898754853049
+    second: HandsOfTheDeep_68
+  - first:
+      213: 1814585161091681713
+    second: HandsOfTheDeep_69
+  - first:
+      213: 5028337737515947228
+    second: HandsOfTheDeep_70
+  - first:
+      213: -2840259278494728355
+    second: HandsOfTheDeep_71
+  - first:
+      213: 2280852874054954433
+    second: HandsOfTheDeep_72
+  - first:
+      213: -5241819783242996311
+    second: HandsOfTheDeep_73
+  - first:
+      213: 4717570525309993472
+    second: HandsOfTheDeep_74
+  - first:
+      213: -6336020804924115097
+    second: HandsOfTheDeep_75
+  - first:
+      213: -202183315079811971
+    second: HandsOfTheDeep_76
+  - first:
+      213: 6264211379031579922
+    second: HandsOfTheDeep_77
+  - first:
+      213: -7657269958518694280
+    second: HandsOfTheDeep_78
+  - first:
+      213: -3712312381207659287
+    second: HandsOfTheDeep_79
+  - first:
+      213: -5195810676422200234
+    second: HandsOfTheDeep_80
+  - first:
+      213: -6928114215001015058
+    second: HandsOfTheDeep_81
+  - first:
+      213: 1600421411993886610
+    second: HandsOfTheDeep_82
+  - first:
+      213: -664952449059437254
+    second: HandsOfTheDeep_83
+  - first:
+      213: 2925622517156865050
+    second: HandsOfTheDeep_84
+  - first:
+      213: 3203685924958971357
+    second: HandsOfTheDeep_85
+  - first:
+      213: 5533275556406040833
+    second: HandsOfTheDeep_86
+  - first:
+      213: -8318361941897937367
+    second: HandsOfTheDeep_87
+  - first:
+      213: -3029425530870813611
+    second: HandsOfTheDeep_88
+  - first:
+      213: 10530822987770080
+    second: HandsOfTheDeep_89
+  - first:
+      213: -9002104178955467519
+    second: HandsOfTheDeep_90
+  - first:
+      213: 4944501186713195824
+    second: HandsOfTheDeep_91
+  - first:
+      213: -7744781421425411676
+    second: HandsOfTheDeep_92
+  - first:
+      213: -4267900949635517295
+    second: HandsOfTheDeep_93
+  - first:
+      213: -7184338530738853605
+    second: HandsOfTheDeep_94
+  - first:
+      213: -6055584540092032872
+    second: HandsOfTheDeep_95
+  - first:
+      213: 1934961266747951088
+    second: HandsOfTheDeep_96
+  - first:
+      213: -1817131945082138350
+    second: HandsOfTheDeep_97
+  - first:
+      213: -7236212603178000324
+    second: HandsOfTheDeep_98
+  - first:
+      213: -6155789733523185938
+    second: HandsOfTheDeep_99
+  - first:
+      213: -3020235743199787094
+    second: HandsOfTheDeep_100
+  - first:
+      213: 3799419635724118886
+    second: HandsOfTheDeep_101
+  - first:
+      213: -1385658917741717638
+    second: HandsOfTheDeep_102
+  - first:
+      213: 8715485741789453701
+    second: HandsOfTheDeep_103
+  - first:
+      213: -1068460492200050099
+    second: HandsOfTheDeep_104
+  - first:
+      213: 7873791278455134614
+    second: HandsOfTheDeep_105
+  - first:
+      213: 389577366016835694
+    second: HandsOfTheDeep_106
+  - first:
+      213: 7545669153789227879
+    second: HandsOfTheDeep_107
+  - first:
+      213: 942041636749654991
+    second: HandsOfTheDeep_108
+  - first:
+      213: 3304946703551052777
+    second: HandsOfTheDeep_109
+  - first:
+      213: 1762171979311643856
+    second: HandsOfTheDeep_110
+  - first:
+      213: -4758144591389478775
+    second: HandsOfTheDeep_111
+  - first:
+      213: 440777497058169347
+    second: HandsOfTheDeep_112
+  - first:
+      213: 8277761041031874526
+    second: HandsOfTheDeep_113
+  - first:
+      213: -5197204500835394418
+    second: HandsOfTheDeep_114
+  - first:
+      213: 8227612957636722265
+    second: HandsOfTheDeep_115
+  - first:
+      213: 4342223544721839802
+    second: HandsOfTheDeep_116
+  - first:
+      213: 7017419411553089275
+    second: HandsOfTheDeep_117
+  - first:
+      213: 2830654914742614965
+    second: HandsOfTheDeep_118
+  - first:
+      213: 8091686864869952800
+    second: HandsOfTheDeep_119
+  - first:
+      213: -8754982465413265458
+    second: HandsOfTheDeep_120
+  - first:
+      213: 6525942581790499087
+    second: HandsOfTheDeep_121
+  - first:
+      213: -3945103526242579600
+    second: HandsOfTheDeep_122
+  - first:
+      213: -5084082742825312809
+    second: HandsOfTheDeep_123
+  - first:
+      213: 5461080574548052131
+    second: HandsOfTheDeep_124
+  - first:
+      213: -5302368302112476540
+    second: HandsOfTheDeep_125
+  - first:
+      213: -7839113563788909749
+    second: HandsOfTheDeep_126
+  - first:
+      213: 8149291737280709437
+    second: HandsOfTheDeep_127
+  - first:
+      213: 4615799547508173922
+    second: HandsOfTheDeep_128
+  - first:
+      213: -4828923038152316312
+    second: HandsOfTheDeep_129
+  - first:
+      213: -4880134031441166826
+    second: HandsOfTheDeep_130
+  - first:
+      213: -7060654824040371256
+    second: HandsOfTheDeep_131
+  - first:
+      213: -4984514760401051517
+    second: HandsOfTheDeep_132
+  - first:
+      213: 7435564135718205526
+    second: HandsOfTheDeep_133
+  - first:
+      213: 6002860477256601364
+    second: HandsOfTheDeep_134
+  - first:
+      213: -8760328021962197203
+    second: HandsOfTheDeep_135
+  - first:
+      213: -8319946692182368359
+    second: HandsOfTheDeep_136
+  - first:
+      213: 1944653686474214666
+    second: HandsOfTheDeep_137
+  - first:
+      213: -3811949004261225746
+    second: HandsOfTheDeep_138
+  - first:
+      213: 8984037461011815997
+    second: HandsOfTheDeep_139
+  - first:
+      213: -2698621229745431420
+    second: HandsOfTheDeep_140
+  - first:
+      213: -6020318600720070920
+    second: HandsOfTheDeep_141
+  - first:
+      213: 2746669988520837732
+    second: HandsOfTheDeep_142
+  - first:
+      213: -7596753999697622719
+    second: HandsOfTheDeep_143
+  - first:
+      213: 8004682474455473897
+    second: HandsOfTheDeep_144
+  - first:
+      213: 1334423377475614227
+    second: HandsOfTheDeep_145
+  - first:
+      213: 8380011538321635291
+    second: HandsOfTheDeep_146
+  - first:
+      213: 4238896512815980190
+    second: HandsOfTheDeep_147
+  - first:
+      213: 1641017165371423107
+    second: HandsOfTheDeep_148
+  - first:
+      213: -3766590900138145775
+    second: HandsOfTheDeep_149
+  - first:
+      213: 3286971623529436903
+    second: HandsOfTheDeep_150
+  - first:
+      213: -327582749148871936
+    second: HandsOfTheDeep_151
+  - first:
+      213: 6214229645402023560
+    second: HandsOfTheDeep_152
+  - first:
+      213: -8962190847628491107
+    second: HandsOfTheDeep_153
+  - first:
+      213: 4766659512162451411
+    second: HandsOfTheDeep_154
+  - first:
+      213: 6793458419274782656
+    second: HandsOfTheDeep_155
+  - first:
+      213: 683759796236472107
+    second: HandsOfTheDeep_156
+  - first:
+      213: -407068222241125932
+    second: HandsOfTheDeep_157
+  - first:
+      213: -2436187266784871555
+    second: HandsOfTheDeep_158
+  - first:
+      213: 1087496451172016690
+    second: HandsOfTheDeep_159
+  - first:
+      213: 4651207203590427515
+    second: HandsOfTheDeep_160
+  - first:
+      213: 7556034988975289609
+    second: HandsOfTheDeep_161
+  - first:
+      213: -5980614027081822477
+    second: HandsOfTheDeep_162
+  - first:
+      213: -5013278800810849605
+    second: HandsOfTheDeep_163
+  - first:
+      213: -220958597454459385
+    second: HandsOfTheDeep_164
+  - first:
+      213: -877229869564680995
+    second: HandsOfTheDeep_165
+  - first:
+      213: 3391332363849161314
+    second: HandsOfTheDeep_166
+  - first:
+      213: -5268028343432171480
+    second: HandsOfTheDeep_167
+  - first:
+      213: -2024501226284931622
+    second: HandsOfTheDeep_168
+  - first:
+      213: 4504308147312676536
+    second: HandsOfTheDeep_169
+  - first:
+      213: -3200249768992741458
+    second: HandsOfTheDeep_170
+  - first:
+      213: 8510840925521488422
+    second: HandsOfTheDeep_171
+  - first:
+      213: -6519710972394086476
+    second: HandsOfTheDeep_172
+  - first:
+      213: 9137742243584347765
+    second: HandsOfTheDeep_173
+  - first:
+      213: -1661627543923838910
+    second: HandsOfTheDeep_174
+  - first:
+      213: 4155248391034913824
+    second: HandsOfTheDeep_175
+  - first:
+      213: 1414766770545933059
+    second: HandsOfTheDeep_176
+  - first:
+      213: -1491035159716152953
+    second: HandsOfTheDeep_177
+  - first:
+      213: 236163518931434189
+    second: HandsOfTheDeep_178
+  - first:
+      213: -2079384738093781732
+    second: HandsOfTheDeep_179
+  - first:
+      213: 5915011301696512640
+    second: HandsOfTheDeep_180
+  - first:
+      213: 5268400004129913528
+    second: HandsOfTheDeep_181
+  - first:
+      213: -1447936265552873914
+    second: HandsOfTheDeep_182
+  - first:
+      213: 8588476973598916397
+    second: HandsOfTheDeep_183
+  - first:
+      213: -6675961431568612341
+    second: HandsOfTheDeep_184
+  - first:
+      213: -9172970561608917428
+    second: HandsOfTheDeep_185
+  - first:
+      213: 6620899172019513246
+    second: HandsOfTheDeep_186
+  - first:
+      213: 2990660982144246424
+    second: HandsOfTheDeep_187
+  - first:
+      213: -4641102199960207933
+    second: HandsOfTheDeep_188
+  - first:
+      213: -1353622721370379910
+    second: HandsOfTheDeep_189
+  - first:
+      213: 5619934581716388112
+    second: HandsOfTheDeep_190
+  - first:
+      213: -7281890446160935188
+    second: HandsOfTheDeep_191
+  - first:
+      213: -224761126366070915
+    second: HandsOfTheDeep_192
+  - first:
+      213: 3666032292874777233
+    second: HandsOfTheDeep_193
+  - first:
+      213: -9109348687849250155
+    second: HandsOfTheDeep_194
+  - first:
+      213: -3434178580702552455
+    second: HandsOfTheDeep_195
+  - first:
+      213: -5093849767426028310
+    second: HandsOfTheDeep_196
+  - first:
+      213: 2483666245445361037
+    second: HandsOfTheDeep_197
+  - first:
+      213: -2172228046885926939
+    second: HandsOfTheDeep_198
+  - first:
+      213: 1983909305246964354
+    second: HandsOfTheDeep_199
+  - first:
+      213: 4550529533460827044
+    second: HandsOfTheDeep_200
+  - first:
+      213: 2275723013893928381
+    second: HandsOfTheDeep_201
+  - first:
+      213: -5653036088902910132
+    second: HandsOfTheDeep_202
+  - first:
+      213: -2106875269765744701
+    second: HandsOfTheDeep_203
+  - first:
+      213: 3636027303703313570
+    second: HandsOfTheDeep_204
+  - first:
+      213: -7338635568546536973
+    second: HandsOfTheDeep_205
+  - first:
+      213: -3699346778603165535
+    second: HandsOfTheDeep_206
+  - first:
+      213: -3435844242448524462
+    second: HandsOfTheDeep_207
+  - first:
+      213: -1662820427235606165
+    second: HandsOfTheDeep_208
+  - first:
+      213: -2792047630458512081
+    second: HandsOfTheDeep_209
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HandsOfTheDeep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a44ee92ced7a6560800000000000000
+      internalID: 7307791798631285926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9fed059259bb0b0800000000000000
+      internalID: -5711807697706354224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410405274f760f2f0800000000000000
+      internalID: -941138022532890604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784dcd4c099669ca0800000000000000
+      internalID: -6010500582180334457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1bd520c39e61dc0800000000000000
+      internalID: -3668488402499685944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9717bdbbcd216a0800000000000000
+      internalID: -6479874214434080349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54771564aaaf28920800000000000000
+      internalID: 2991228711758559045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29667155aa10c8c30800000000000000
+      internalID: 4362863970098833042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0d4b85e3436a890800000000000000
+      internalID: -7447207491429674753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034fe5e18ee6acbf0800000000000000
+      internalID: -303308081673079760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c690e90df397fb0800000000000000
+      internalID: -4649614975046161268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689530213eaff40f0800000000000000
+      internalID: -1130409128279975546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d449a5faeaea1c00800000000000000
+      internalID: 872267772714370263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaa057c723474590800000000000000
+      internalID: -7690104000585094438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e474ae6805daa00800000000000000
+      internalID: 769359651736604167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandsOfTheDeep_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d13532312afce220800000000000000
+      internalID: 2516661312276476376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4366a7246688142e3a8e1b8bcd58ffcc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HandsOfTheDeep_0: 7307791798631285926
+      HandsOfTheDeep_1: -5711807697706354224
+      HandsOfTheDeep_10: -4649614975046161268
+      HandsOfTheDeep_11: -1130409128279975546
+      HandsOfTheDeep_12: 872267772714370263
+      HandsOfTheDeep_13: -7690104000585094438
+      HandsOfTheDeep_14: 769359651736604167
+      HandsOfTheDeep_15: 2516661312276476376
+      HandsOfTheDeep_2: -941138022532890604
+      HandsOfTheDeep_3: -6010500582180334457
+      HandsOfTheDeep_4: -3668488402499685944
+      HandsOfTheDeep_5: -6479874214434080349
+      HandsOfTheDeep_6: 2991228711758559045
+      HandsOfTheDeep_7: 4362863970098833042
+      HandsOfTheDeep_8: -7447207491429674753
+      HandsOfTheDeep_9: -303308081673079760
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

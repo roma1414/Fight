@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: 69b206ea4145a4e69928e5ad3cc98f17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2318793824323082926
+    second: Millstone_0
+  - first:
+      213: -6847761096472677969
+    second: Millstone_1
+  - first:
+      213: 4869593202131755266
+    second: Millstone_2
+  - first:
+      213: 5658754130152020440
+    second: Millstone_3
+  - first:
+      213: 2760007955336395104
+    second: Millstone_4
+  - first:
+      213: 4328586189839375147
+    second: Millstone_5
+  - first:
+      213: -8488337057866199210
+    second: Millstone_6
+  - first:
+      213: -6335506492043082082
+    second: Millstone_7
+  - first:
+      213: -4168795773952893938
+    second: Millstone_8
+  - first:
+      213: -6480710040791669406
+    second: Millstone_9
+  - first:
+      213: -1247086172077825335
+    second: Millstone_10
+  - first:
+      213: -9075455370577610737
+    second: Millstone_11
+  - first:
+      213: -8922485617190234044
+    second: Millstone_12
+  - first:
+      213: -7198308738145368787
+    second: Millstone_13
+  - first:
+      213: -4037303826271600182
+    second: Millstone_14
+  - first:
+      213: 9120190462828585932
+    second: Millstone_15
+  - first:
+      213: -8182725134316376066
+    second: Millstone_16
+  - first:
+      213: 4172946230076186740
+    second: Millstone_17
+  - first:
+      213: 179163331354646633
+    second: Millstone_18
+  - first:
+      213: -4908969904629579345
+    second: Millstone_19
+  - first:
+      213: 5401781521977152909
+    second: Millstone_20
+  - first:
+      213: 5704090837584752590
+    second: Millstone_21
+  - first:
+      213: -6102833641099481175
+    second: Millstone_22
+  - first:
+      213: 2016897485118065545
+    second: Millstone_23
+  - first:
+      213: 8931630845369340572
+    second: Millstone_24
+  - first:
+      213: 7226149928010752163
+    second: Millstone_25
+  - first:
+      213: 5737848290059725579
+    second: Millstone_26
+  - first:
+      213: -8026175840097722204
+    second: Millstone_27
+  - first:
+      213: 3092521262267332379
+    second: Millstone_28
+  - first:
+      213: -2418793578251885620
+    second: Millstone_29
+  - first:
+      213: 5125714335341718868
+    second: Millstone_30
+  - first:
+      213: -5848677183541367748
+    second: Millstone_31
+  - first:
+      213: 8822179192797727927
+    second: Millstone_32
+  - first:
+      213: 5456318097535838864
+    second: Millstone_33
+  - first:
+      213: -2370345993777616997
+    second: Millstone_34
+  - first:
+      213: -8371196777919926090
+    second: Millstone_35
+  - first:
+      213: 1181973039150336537
+    second: Millstone_36
+  - first:
+      213: -170563318200909769
+    second: Millstone_37
+  - first:
+      213: 5908184956455108676
+    second: Millstone_38
+  - first:
+      213: 6794724597767959183
+    second: Millstone_39
+  - first:
+      213: 1024894871712181305
+    second: Millstone_40
+  - first:
+      213: -3907716493305741122
+    second: Millstone_41
+  - first:
+      213: -1467100288460137061
+    second: Millstone_42
+  - first:
+      213: -1803617007971663178
+    second: Millstone_43
+  - first:
+      213: -2474605992805924187
+    second: Millstone_44
+  - first:
+      213: -7317359856517504554
+    second: Millstone_45
+  - first:
+      213: -5376354809145367877
+    second: Millstone_46
+  - first:
+      213: 8946704267547383443
+    second: Millstone_47
+  - first:
+      213: 820813298621276477
+    second: Millstone_48
+  - first:
+      213: 5336774507652802509
+    second: Millstone_49
+  - first:
+      213: 4013160640303781480
+    second: Millstone_50
+  - first:
+      213: 8905018470300721862
+    second: Millstone_51
+  - first:
+      213: 4802426776901435917
+    second: Millstone_52
+  - first:
+      213: -6291976507660785710
+    second: Millstone_53
+  - first:
+      213: 698961652414704952
+    second: Millstone_54
+  - first:
+      213: -407372542218431889
+    second: Millstone_55
+  - first:
+      213: -5393781128950273811
+    second: Millstone_56
+  - first:
+      213: -8505353373219912317
+    second: Millstone_57
+  - first:
+      213: 5698915068320047724
+    second: Millstone_58
+  - first:
+      213: -6717097860411401630
+    second: Millstone_59
+  - first:
+      213: -5181347970722067524
+    second: Millstone_60
+  - first:
+      213: 3110914846952787359
+    second: Millstone_61
+  - first:
+      213: 7148398922837078364
+    second: Millstone_62
+  - first:
+      213: 485577352905563837
+    second: Millstone_63
+  - first:
+      213: 4777049973223904552
+    second: Millstone_64
+  - first:
+      213: -668451531302942463
+    second: Millstone_65
+  - first:
+      213: -788584445203170487
+    second: Millstone_66
+  - first:
+      213: -1610244453188472555
+    second: Millstone_67
+  - first:
+      213: 806106496043591033
+    second: Millstone_68
+  - first:
+      213: 3949948712939960177
+    second: Millstone_69
+  - first:
+      213: -6362475789378394361
+    second: Millstone_70
+  - first:
+      213: -5377523996269078302
+    second: Millstone_71
+  - first:
+      213: -262114049044653767
+    second: Millstone_72
+  - first:
+      213: -5845678575332844726
+    second: Millstone_73
+  - first:
+      213: -3600472141568716984
+    second: Millstone_74
+  - first:
+      213: 5563515273531222866
+    second: Millstone_75
+  - first:
+      213: 7399776950527354737
+    second: Millstone_76
+  - first:
+      213: -4799881183586537355
+    second: Millstone_77
+  - first:
+      213: 4753721582639715339
+    second: Millstone_78
+  - first:
+      213: -2160182756969632617
+    second: Millstone_79
+  - first:
+      213: -6298214633680623459
+    second: Millstone_80
+  - first:
+      213: -968531339395003382
+    second: Millstone_81
+  - first:
+      213: 8667991409639596414
+    second: Millstone_82
+  - first:
+      213: -7321695639486242667
+    second: Millstone_83
+  - first:
+      213: 4449847223758180106
+    second: Millstone_84
+  - first:
+      213: -1311189362502340209
+    second: Millstone_85
+  - first:
+      213: -5678048458461883548
+    second: Millstone_86
+  - first:
+      213: -3776444539976612168
+    second: Millstone_87
+  - first:
+      213: -2213647488517877476
+    second: Millstone_88
+  - first:
+      213: 1398946758254841973
+    second: Millstone_89
+  - first:
+      213: -7350148910129280909
+    second: Millstone_90
+  - first:
+      213: -4042298349796683118
+    second: Millstone_91
+  - first:
+      213: 4760109220687867074
+    second: Millstone_92
+  - first:
+      213: -873519213625025242
+    second: Millstone_93
+  - first:
+      213: -823999905849600523
+    second: Millstone_94
+  - first:
+      213: 4901934706184013107
+    second: Millstone_95
+  - first:
+      213: -8866823448112189410
+    second: Millstone_96
+  - first:
+      213: -9200111198997748841
+    second: Millstone_97
+  - first:
+      213: -4929823165288049206
+    second: Millstone_98
+  - first:
+      213: 6061558970470350209
+    second: Millstone_99
+  - first:
+      213: 1860211803114845748
+    second: Millstone_100
+  - first:
+      213: 6873875242969474656
+    second: Millstone_101
+  - first:
+      213: -6005647406194549156
+    second: Millstone_102
+  - first:
+      213: -1899435469470652890
+    second: Millstone_103
+  - first:
+      213: 3694889520662779807
+    second: Millstone_104
+  - first:
+      213: -7513168036492337646
+    second: Millstone_105
+  - first:
+      213: -8012261300286040946
+    second: Millstone_106
+  - first:
+      213: 779663868025328656
+    second: Millstone_107
+  - first:
+      213: 4410273445651744919
+    second: Millstone_108
+  - first:
+      213: 7652244268556261726
+    second: Millstone_109
+  - first:
+      213: 4549718201331449703
+    second: Millstone_110
+  - first:
+      213: -1495291936571641346
+    second: Millstone_111
+  - first:
+      213: -4028427365328145917
+    second: Millstone_112
+  - first:
+      213: -3230861742611622388
+    second: Millstone_113
+  - first:
+      213: -1907016069483999697
+    second: Millstone_114
+  - first:
+      213: 7258390508164698311
+    second: Millstone_115
+  - first:
+      213: 1242963656267679265
+    second: Millstone_116
+  - first:
+      213: -4837236142197681624
+    second: Millstone_117
+  - first:
+      213: -782898568038815658
+    second: Millstone_118
+  - first:
+      213: 9048152042867249944
+    second: Millstone_119
+  - first:
+      213: -3096723032570122328
+    second: Millstone_120
+  - first:
+      213: -1662752881271684606
+    second: Millstone_121
+  - first:
+      213: -8896969603197099408
+    second: Millstone_122
+  - first:
+      213: 7182652870212842338
+    second: Millstone_123
+  - first:
+      213: -5228616858517687144
+    second: Millstone_124
+  - first:
+      213: 2254909183870048248
+    second: Millstone_125
+  - first:
+      213: 3263714510576272318
+    second: Millstone_126
+  - first:
+      213: -4408512550699938264
+    second: Millstone_127
+  - first:
+      213: 7521959162807219349
+    second: Millstone_128
+  - first:
+      213: -713405820901705516
+    second: Millstone_129
+  - first:
+      213: -7988405357327638727
+    second: Millstone_130
+  - first:
+      213: 5041363164933991038
+    second: Millstone_131
+  - first:
+      213: -6621749288457464573
+    second: Millstone_132
+  - first:
+      213: -8999378183503413384
+    second: Millstone_133
+  - first:
+      213: 7410319387116318858
+    second: Millstone_134
+  - first:
+      213: -9042280707909848422
+    second: Millstone_135
+  - first:
+      213: 8126487507625502964
+    second: Millstone_136
+  - first:
+      213: -3585575554495447228
+    second: Millstone_137
+  - first:
+      213: -5061156468642183750
+    second: Millstone_138
+  - first:
+      213: -1166360984708499975
+    second: Millstone_139
+  - first:
+      213: 122167432915315270
+    second: Millstone_140
+  - first:
+      213: -1337395659377715026
+    second: Millstone_141
+  - first:
+      213: -7765019363604399139
+    second: Millstone_142
+  - first:
+      213: 6974830615005211131
+    second: Millstone_143
+  - first:
+      213: 360907436761055065
+    second: Millstone_144
+  - first:
+      213: 790884067711664376
+    second: Millstone_145
+  - first:
+      213: -8346921802132916741
+    second: Millstone_146
+  - first:
+      213: 5956109009881396227
+    second: Millstone_147
+  - first:
+      213: 417554719092174931
+    second: Millstone_148
+  - first:
+      213: -7712228901821567566
+    second: Millstone_149
+  - first:
+      213: 5271289489302697382
+    second: Millstone_150
+  - first:
+      213: 1656155772919048514
+    second: Millstone_151
+  - first:
+      213: -4145930224014746885
+    second: Millstone_152
+  - first:
+      213: -6216837298113833276
+    second: Millstone_153
+  - first:
+      213: -6299441744360669269
+    second: Millstone_154
+  - first:
+      213: -3374854169388267327
+    second: Millstone_155
+  - first:
+      213: -3575271446094063071
+    second: Millstone_156
+  - first:
+      213: 1444988045883800042
+    second: Millstone_157
+  - first:
+      213: -6612342326086561064
+    second: Millstone_158
+  - first:
+      213: -5373255964641323104
+    second: Millstone_159
+  - first:
+      213: 4629881086656204005
+    second: Millstone_160
+  - first:
+      213: -1403904825266143072
+    second: Millstone_161
+  - first:
+      213: -8323571191325396850
+    second: Millstone_162
+  - first:
+      213: 3443656622089416316
+    second: Millstone_163
+  - first:
+      213: -8720951677322041383
+    second: Millstone_164
+  - first:
+      213: -5627592528665826774
+    second: Millstone_165
+  - first:
+      213: -7339995977751847664
+    second: Millstone_166
+  - first:
+      213: -8547355030499177881
+    second: Millstone_167
+  - first:
+      213: -888513298298072331
+    second: Millstone_168
+  - first:
+      213: -1357866760856691659
+    second: Millstone_169
+  - first:
+      213: -104695272079002823
+    second: Millstone_170
+  - first:
+      213: -9200060197841279263
+    second: Millstone_171
+  - first:
+      213: -1686128605415493748
+    second: Millstone_172
+  - first:
+      213: 3011387902922087434
+    second: Millstone_173
+  - first:
+      213: 2423461031491930408
+    second: Millstone_174
+  - first:
+      213: 2584163819465677733
+    second: Millstone_175
+  - first:
+      213: 7947346001788587195
+    second: Millstone_176
+  - first:
+      213: -589851694093248808
+    second: Millstone_177
+  - first:
+      213: -2178916933301148784
+    second: Millstone_178
+  - first:
+      213: 1466671847655498689
+    second: Millstone_179
+  - first:
+      213: 5856428900228699933
+    second: Millstone_180
+  - first:
+      213: 886797382209066122
+    second: Millstone_181
+  - first:
+      213: 8058628088043590685
+    second: Millstone_182
+  - first:
+      213: -5525327811270628509
+    second: Millstone_183
+  - first:
+      213: 6313076787866936939
+    second: Millstone_184
+  - first:
+      213: 8105684957710642807
+    second: Millstone_185
+  - first:
+      213: 1253597755340857205
+    second: Millstone_186
+  - first:
+      213: 7057007862333681056
+    second: Millstone_187
+  - first:
+      213: -1799828947004653013
+    second: Millstone_188
+  - first:
+      213: 4694044135383820463
+    second: Millstone_189
+  - first:
+      213: 3463571407467669953
+    second: Millstone_190
+  - first:
+      213: -7328542529167069352
+    second: Millstone_191
+  - first:
+      213: 91432986496489916
+    second: Millstone_192
+  - first:
+      213: -4828272190042311327
+    second: Millstone_193
+  - first:
+      213: -1238407671987257698
+    second: Millstone_194
+  - first:
+      213: -8114608479573472345
+    second: Millstone_195
+  - first:
+      213: -772189902890856834
+    second: Millstone_196
+  - first:
+      213: -2956184770337958357
+    second: Millstone_197
+  - first:
+      213: 1563125818278778486
+    second: Millstone_198
+  - first:
+      213: -940852133414496410
+    second: Millstone_199
+  - first:
+      213: 7032689287637625422
+    second: Millstone_200
+  - first:
+      213: 1635956924100121751
+    second: Millstone_201
+  - first:
+      213: 5356817861874946326
+    second: Millstone_202
+  - first:
+      213: -5323497769576131065
+    second: Millstone_203
+  - first:
+      213: 152286156915270051
+    second: Millstone_204
+  - first:
+      213: -3037756791838881897
+    second: Millstone_205
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Millstone_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2556ad16d4df1dfd0800000000000000
+      internalID: -2318793824323082926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1b102509dd7f0a0800000000000000
+      internalID: -6847761096472677969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20168b59735449340800000000000000
+      internalID: 4869593202131755266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d95cf666eee78e40800000000000000
+      internalID: 5658754130152020440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069f31bbc948d4620800000000000000
+      internalID: 2760007955336395104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b9901b43a321c30800000000000000
+      internalID: 4328586189839375147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fc9144b6e533a80800000000000000
+      internalID: -8488337057866199210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9647959962c318a0800000000000000
+      internalID: -6335506492043082082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c5360b4567526c0800000000000000
+      internalID: -4168795773952893938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_9
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2652e4edd84ef06a0800000000000000
+      internalID: -6480710040791669406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_10
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2effcdbb571bee0800000000000000
+      internalID: -1247086172077825335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_11
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f087fcd9c618d0280800000000000000
+      internalID: -9075455370577610737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44818d1ca96fc2480800000000000000
+      internalID: -8922485617190234044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25414747587a1c90800000000000000
+      internalID: -7198308738145368787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac181c08f8d98f7c0800000000000000
+      internalID: -4037303826271600182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3adc4b7ec619e70800000000000000
+      internalID: 9120190462828585932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff696228de117e80800000000000000
+      internalID: -8182725134316376066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_17
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4702f7eac7849e930800000000000000
+      internalID: 4172946230076186740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9685b22c9148c7200800000000000000
+      internalID: 179163331354646633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1887d61e5dfdbb0800000000000000
+      internalID: -4908969904629579345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8597b3acabf6fa40800000000000000
+      internalID: 5401781521977152909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_21
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfaccc2560092f40800000000000000
+      internalID: 5704090837584752590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_22
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af26fa33216e4ba0800000000000000
+      internalID: -6102833641099481175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Millstone_23
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b47d4a3957dfb10800000000000000
+      internalID: 2016897485118065545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2caa26226d6744e36a11d2e063976027
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":4.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Millstone_0: -2318793824323082926
+      Millstone_1: -6847761096472677969
+      Millstone_10: -1247086172077825335
+      Millstone_11: -9075455370577610737
+      Millstone_12: -8922485617190234044
+      Millstone_13: -7198308738145368787
+      Millstone_14: -4037303826271600182
+      Millstone_15: 9120190462828585932
+      Millstone_16: -8182725134316376066
+      Millstone_17: 4172946230076186740
+      Millstone_18: 179163331354646633
+      Millstone_19: -4908969904629579345
+      Millstone_2: 4869593202131755266
+      Millstone_20: 5401781521977152909
+      Millstone_21: 5704090837584752590
+      Millstone_22: -6102833641099481175
+      Millstone_23: 2016897485118065545
+      Millstone_3: 5658754130152020440
+      Millstone_4: 2760007955336395104
+      Millstone_5: 4328586189839375147
+      Millstone_6: -8488337057866199210
+      Millstone_7: -6335506492043082082
+      Millstone_8: -4168795773952893938
+      Millstone_9: -6480710040791669406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

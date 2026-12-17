@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: CrystalVolley_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 347628454642256117, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 981944270139634583, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 5817462375044239479, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 7900519578214403258, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -6980304245947173263, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 8411578957930141759, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -4613980683394463809, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -7191013551217051558, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -7041095725980237641, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -3664987252401776075, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 1263172187156433666, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -4579797540667114712, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 1766151718030794621, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -4426966444007593742, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -8309231953566378152, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 4498489243441606435, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 6357255110135912900, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -8087032103214663460, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: 8644239701067865417, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -1491278265920528820, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -3747087057342547989, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -139394179354165647, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -4021185034088553447, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  - {fileID: -1156818802431660390, guid: ab5fd8bf297284d769ab1e6b3534730c, type: 3}
+  FramesPerSecond: 11
+  ImpactFrame: 18

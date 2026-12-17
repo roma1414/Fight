@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4599082167756611091
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3538036698931901870}
+  - component: {fileID: 4941131483449042336}
+  m_Layer: 0
+  m_Name: DwarfWizard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3538036698931901870
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4599082167756611091}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1167.9963, y: 341.4342, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4941131483449042336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4599082167756611091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
+  Name: Dwarf Wizard
+  Spellcraft: 9
+  Melee: 7
+  Psychic: 5
+  Speed: 3
+  Strength: 7
+  Intelligence: 7
+  Projectile: 1
+  DamageResistance: 0.35
+  Mana: 220
+  MaxMana: 220
+  Health: 100
+  Level: 10
+  Team: 0
+  ControlType: 1
+  FightingStyle: 0
+  AI: {fileID: 11400000, guid: 4090278cfe6f54ba1922e9d93ea4aaf8, type: 2}
+  ID: 0
+  Art: {fileID: 11400000, guid: 1ae9e5de8abc24afeb0e9d42dc5ec853, type: 2}
+  Weapon: {fileID: 0}
+  Natures: 0100
+  Traits: 
+  Moves:
+  - {fileID: 11400000, guid: 3b2e4194d981746b7811ed2235b6baf9, type: 2}
+  - {fileID: 11400000, guid: d4524c7d97981474f90d29d5ec441f1e, type: 2}
+  - {fileID: 11400000, guid: 98c2aecf2c9ee47f5a766c40d4ca6fd7, type: 2}
+  - {fileID: 11400000, guid: 5289b429baa464bbb95dede77938636f, type: 2}
+  - {fileID: 11400000, guid: 724ac07a19cf8461caed69cd594b2ceb, type: 2}
+  - {fileID: 11400000, guid: 81d83b0ac27a74f84adfc8484fdc0778, type: 2}
+  DodgeColor: {r: 0.3333333, g: 0.4196079, b: 0.1843137, a: 1}

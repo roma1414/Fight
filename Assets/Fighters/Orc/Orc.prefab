@@ -52,7 +52,7 @@ MonoBehaviour:
   Strength: 10
   Intelligence: 3
   Projectile: 2
-  DamageResistance: 0.5
+  DamageResistance: 0.35
   Mana: 100
   MaxMana: 100
   Health: 100
