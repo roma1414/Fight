@@ -14,6 +14,7 @@ public class MoveDescriptionTooltip : MonoBehaviour
     private RectTransform TooltipRect;
     private TextMeshProUGUI DescriptionText;
     private string Description;
+    private string MoveName;
     private Vector2 AvailableSize;
 
     public static MoveDescriptionTooltip Create(Canvas canvas, TMP_FontAsset font)
@@ -38,7 +39,7 @@ public class MoveDescriptionTooltip : MonoBehaviour
         tooltip.TooltipRect.pivot = new Vector2(0f, 1f);
 
         Image background = tooltipObject.GetComponent<Image>();
-        background.color = new Color(0.06f, 0.06f, 0.08f, 0.97f);
+        background.color = Color.black;
         background.raycastTarget = false;
 
         GameObject textObject = new GameObject("Description", typeof(RectTransform), typeof(TextMeshProUGUI));
@@ -68,7 +69,7 @@ public class MoveDescriptionTooltip : MonoBehaviour
         gameObject.SetActive(false);
     }
 
-    public void Show(string description, Vector2 screenPosition, Camera eventCamera)
+    public void Show(string moveName, string description, Vector2 screenPosition, Camera eventCamera)
     {
         if (string.IsNullOrWhiteSpace(description))
         {
@@ -81,13 +82,15 @@ public class MoveDescriptionTooltip : MonoBehaviour
             Mathf.Max(1f, Mathf.Min(MaximumWidth, bounds.width - CanvasMargin * 2f)),
             Mathf.Max(1f, bounds.height - CanvasMargin * 2f));
 
-        if (Description != description || AvailableSize != availableSize)
+        if (MoveName != moveName || Description != description || AvailableSize != availableSize)
         {
+            MoveName = moveName;
             Description = description;
             AvailableSize = availableSize;
-            DescriptionText.text = description;
+            string text = $"<b>{moveName}</b>\n\n{description}";
+            DescriptionText.text = text;
             float textWidth = Mathf.Max(1f, availableSize.x - Padding * 2f);
-            Vector2 preferredSize = DescriptionText.GetPreferredValues(description, textWidth, Mathf.Infinity);
+            Vector2 preferredSize = DescriptionText.GetPreferredValues(text, textWidth, Mathf.Infinity);
             TooltipRect.sizeDelta = new Vector2(
                 Mathf.Min(availableSize.x, preferredSize.x + Padding * 2f),
                 Mathf.Min(availableSize.y, preferredSize.y + Padding * 2f));

@@ -879,7 +879,7 @@ public class SelectMoveWindow : MonoBehaviour
         }
 
         HoveredMoveRow = row;
-        MoveTooltip.Show(row.Move.GetDescription(), eventData.position, eventData.enterEventCamera);
+        MoveTooltip.Show(row.Move.GetName(), row.Move.GetDescription(), eventData.position, eventData.enterEventCamera);
     }
 
     public void SortMoves()
