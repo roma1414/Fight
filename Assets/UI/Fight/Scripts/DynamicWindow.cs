@@ -1146,7 +1146,6 @@ public class DynamicWindow : MonoBehaviour
             {
                 int index = trappingMoveIndices[i];
                 Move move = moves[index];
-                //SpawnFighterPanelBuff(targetFighterPanelData, move);
                 StartFighterPanelBuff(target, move);
             }
         }
@@ -1255,6 +1254,31 @@ public class DynamicWindow : MonoBehaviour
             if (hitResult == Enums.HitResult.Deflected)
             {
                 StopAttacks();
+            }
+        }
+        // Stop attacks that trap the target and begin their loop animations.
+        if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartiallyDeflected ||
+            hitResult == Enums.HitResult.PartiallyBlocked)
+        {
+            List<int> trappingMoveIndices = new List<int>();
+            List<Move> moves = moveEvent.GetMoves();
+            for (int i = 0; i < moves.Count; i++)
+            {
+                Move move = moves[i];
+                if (move.CheckTrapsTarget() == true)
+                {
+                    trappingMoveIndices.Add(i);
+                }
+            }
+
+            StopAttacks(trappingMoveIndices);
+            FighterPanelData targetFighterPanelData = GetFighterPanelData(target);
+
+            for (int i = 0; i < trappingMoveIndices.Count; i++)
+            {
+                int index = trappingMoveIndices[i];
+                Move move = moves[index];
+                StartFighterPanelBuff(target, move);
             }
         }
 

@@ -1,104 +1,91 @@
 Round 1
 
-Dwarf Wizard  vs  Orc  +  Skeleton
+Dwarf Wizard  vs  Fire Mage
 
 Dwarf Wizard   Overall: 7.6  Health: 100  Mana: 220  Health Co = 1
 
-Orc   Overall: 7.65  Health: 100  Mana: 100  Health Co = 1
-Skeleton   Overall: 4.16  Health: 100  Mana: 80  Health Co = 1
+Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Skeleton uses Straight Punch against Dwarf Wizard!
-It misses Dwarf Wizard!
-Orc uses Berserker Rage!
-
+Fire Mage uses Fireball against Dwarf Wizard!
+Dwarf Wizard blocks it with Wall of Mud!
 
 
 Round 2
 
-Dwarf Wizard  vs  Orc  +  Skeleton
+Dwarf Wizard  vs  Fire Mage
 
-Dwarf Wizard   Overall: 7.6  Health: 100  Mana: 220  Health Co = 1
+Dwarf Wizard   Overall: 7.53  Health: 100  Mana: 206  Health Co = 1
 
-Orc   Overall: 8.33  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
-Skeleton   Overall: 4.156  Health: 100  Mana: 79  Health Co = 1
+Fire Mage   Overall: 8.165  Health: 100  Mana: 195  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Skeleton uses Straight Punch against Dwarf Wizard!
-It misses Dwarf Wizard!
-Dwarf Wizard uses Millstone against Orc!
-It hits Orc and does 47 damage!
+Fire Mage uses Fire Flares against Team 1!
+Dwarf Wizard blocks it with Wall of Mud!
+Dwarf Wizard uses Hands of the Deep against Fire Mage!
+Fire Mage blocks it with Fire Tempest Wall!
 
 
 Round 3
 
-Dwarf Wizard  vs  Orc  +  Skeleton
+Dwarf Wizard  vs  Fire Mage
 
-Dwarf Wizard   Overall: 7.48  Health: 100  Mana: 196  Health Co = 1
+Dwarf Wizard   Overall: 7.36  Health: 100  Mana: 172  Health Co = 1
 
-Orc   Overall: 7.980875  Health: 53  Mana: 60  Health Co = 0.95625  PowerUps: Berserker Rage
-Skeleton   Overall: 4.152  Health: 100  Mana: 78  Health Co = 1
+Fire Mage   Overall: 7.796  Health: 100  Mana: 154  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Orc uses Slash against Dwarf Wizard!
-It hits Dwarf Wizard and does 39 damage!
-Skeleton uses Straight Punch against Dwarf Wizard!
-Dwarf Wizard deflects it!
-Dwarf Wizard uses Cavern Collapse against Skeleton!
-It hits Skeleton and does 74 damage!
+Fire Mage uses Fireball against Dwarf Wizard!
+Dwarf Wizard blocks it with Wall of Mud!
+Dwarf Wizard uses Cavern Collapse against Fire Mage!
+Fire Mage blocks it with Fire Tempest Wall!
 
 
 Round 4
 
-Dwarf Wizard  vs  Orc  +  Skeleton
+Dwarf Wizard  vs  Fire Mage
 
-Dwarf Wizard   Overall: 7.405  Health: 61  Mana: 181  Health Co = 1
+Dwarf Wizard   Overall: 7.215  Health: 100  Mana: 143  Health Co = 1
 
-Orc   Overall: 7.976875  Health: 53  Mana: 59  Health Co = 0.95625  PowerUps: Berserker Rage
-Skeleton   Overall: 3.3745  Health: 26  Mana: 77  Health Co = 0.7875
+Fire Mage   Overall: 7.346  Health: 100  Mana: 104  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Skeleton uses Straight Punch against Dwarf Wizard!
-Dwarf Wizard deflects it!
-Dwarf Wizard uses Millstone against Orc!
-It hits Orc and does 44 damage!
+Fire Mage uses Fire Storm against Team 1!
+Dwarf Wizard blocks it with Runestone Bulwark!
+Dwarf Wizard uses Millstone against Fire Mage!
+Fire Mage partially blocks it with Fire Tempest Wall and it does 69 damage!
 
 
 Round 5
 
-Dwarf Wizard  vs  Orc  +  Skeleton
+Dwarf Wizard  vs  Fire Mage
 
-Dwarf Wizard   Overall: 7.285  Health: 61  Mana: 157  Health Co = 1
+Dwarf Wizard   Overall: 6.975  Health: 100  Mana: 95  Health Co = 1
 
-Orc   Overall: 5.782375  Health: 9  Mana: 59  Health Co = 0.68125  PowerUps: Berserker Rage
-Skeleton   Overall: 3.3705  Health: 26  Mana: 76  Health Co = 0.7875
+Fire Mage   Overall: 6.74575  Health: 31  Mana: 39  Health Co = 0.809375
 
 ###################################################################
 ###################################################################
 
-Skeleton uses Straight Punch against Dwarf Wizard!
-It misses Dwarf Wizard!
 Dwarf Wizard uses Crystal Volley against Team 2!
-It hits Orc and does 22 damage!
-Orc is defeated!
-It hits Skeleton and does 49 damage!
-Skeleton is defeated!
+Fire Mage blocks it with Fire Tempest Wall!
+Fire Mage uses Magic Missile against Dwarf Wizard!
+Dwarf Wizard blocks it with Wall of Mud!
 
-###################################################################
-###################################################################
 
-The fight is over!
-Team 1 wins!
-Number of rounds: 5
-Surviving fighters:
+Round 6
 
-Dwarf Wizard  Health: 61  Mana: 139
+Dwarf Wizard  vs  Fire Mage
+
+Dwarf Wizard   Overall: 6.815  Health: 100  Mana: 63  Health Co = 1
+
+Fire Mage   Overall: 6.463  Health: 31  Mana: 10  Health Co = 0.5375
 

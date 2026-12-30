@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: WallOfMud_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 7334212701565746312, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -1023348123877356139, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 8070157016465342249, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 2076124718184976173, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 4879934565171730910, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 7612078257804005678, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 1329298926275035912, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -7138330341380811348, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -3321378086069404295, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 8331396850981886370, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 8515387019572680532, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 5986683096183812051, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 7865828470717241049, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 8610404617867673049, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -6819538222623052663, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -8806591156416634549, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -1373672914585556204, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -2368752145790704022, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 7623816023556568707, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: 1061292350961277849, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -1498386115104450175, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -255298547528399041, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -7967685665640683279, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  - {fileID: -5514765394679896270, guid: 723ecd558a851478d8031b11e9d4c5af, type: 3}
+  FramesPerSecond: 11
+  ImpactFrame: 8

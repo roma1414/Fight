@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: RunestoneBulwark_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: -3641517908442314048, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 1429158817686521145, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -233257575525457528, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -8111249319800237516, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 700384972273471338, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -3077884086010030133, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -7404223774401289178, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -5621897715277663641, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 8366650197672242104, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 2690777055142533946, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -6215579819564730438, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -3728320395961112113, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 6136877674425631494, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -1446119580066082469, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -6248704606228206457, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -2494216000297687553, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -2054653311222934468, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 9095933327322390755, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -4813744117872278123, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: 2493748053023336572, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -6240294922403917116, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -3657960732828806862, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -7617490751269483788, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  - {fileID: -2842536291398213250, guid: efa3fceb433bd46c9887e589e8f68e2d, type: 3}
+  FramesPerSecond: 11
+  ImpactFrame: 9
