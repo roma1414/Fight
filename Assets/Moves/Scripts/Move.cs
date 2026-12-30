@@ -20,6 +20,7 @@ public class Move : ScriptableObject
     [SerializeField] protected Enums.MoveType       MoveType;
     [SerializeField] protected Enums.Nature[]       Natures;
     [SerializeField] protected AnimationData        AnimationData, PreviewAnimationData, LoopAnimationData;
+    [SerializeField] protected string               Description;
 
     [Header("CloneMove Fields")]
     [SerializeField] protected int                  Number;
