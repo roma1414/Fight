@@ -28,6 +28,8 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: ebc94b7b3d2044429be33a360caf4e7a, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Necromancy attack spell that drains health from a target and heals
+    the attacker.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

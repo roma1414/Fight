@@ -27,6 +27,9 @@ MonoBehaviour:
   Natures: 
   AnimationData: {fileID: 11400000, guid: 175c7e30d8e3d49cbad6bf6d103150ca, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful fire-style defensive spell that creates a wall of inferno
+    flames.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

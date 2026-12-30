@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0200
   AnimationData: {fileID: 11400000, guid: d476eae92fca24fe9a9d5c3212c61420, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Fireball attack spell.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

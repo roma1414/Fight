@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 599101ba76db7472595e14604f8092cb, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Earth-style spell that launches sharp crystals at an enemy team.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

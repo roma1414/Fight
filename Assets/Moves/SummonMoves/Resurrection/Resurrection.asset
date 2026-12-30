@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 11001200
   AnimationData: {fileID: 11400000, guid: 98f5253d1f41649e2a33bbdb859945aa, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Resurrect a defeated fighter that will then join your team.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

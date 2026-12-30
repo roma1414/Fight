@@ -28,6 +28,8 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 8071f27edbe2d458bbf90bf338477316, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 11400000, guid: 4ce1f97b12e284a0196d1bbda32a1e8e, type: 2}
+  Description: Orc power-up that boosts melee, speed, and strength while reducing
+    incoming damage.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

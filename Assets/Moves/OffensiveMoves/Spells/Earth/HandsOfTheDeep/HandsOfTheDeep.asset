@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: ccbe5e372a07d48d881319b3e51f97c0, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 11400000, guid: f0e36a36c15b54e65b28f0dc9daee22e, type: 2}
+  Description: Powerful earth-style attack that grabs a target and traps them.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

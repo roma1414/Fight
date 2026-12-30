@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: 413f8d1c1da324543b3bf87aa3f6e2b9, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful water-style spell that attacks an enemy team.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

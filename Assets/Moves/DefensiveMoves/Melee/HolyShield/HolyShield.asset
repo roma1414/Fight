@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0f00
   AnimationData: {fileID: 11400000, guid: a545d48e15567418eb63e76a9185c70e, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Strong defensive shield powered by holy magic.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 
   AnimationData: {fileID: 11400000, guid: 55476677a24bc4801885c4e204f2926a, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Summon a fire spirit to fight on your team.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

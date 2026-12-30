@@ -6,6 +6,7 @@ using System.Collections.Generic;
 //using UnityEngine.UIElements;
 using TMPro;
 using System.Linq;
+using UnityEngine.EventSystems;
 
 public class SelectMoveWindow : MonoBehaviour
 {
@@ -29,6 +30,8 @@ public class SelectMoveWindow : MonoBehaviour
     public Move                                 SelectedMove { get; private set; }
     public event Action<Move>                   MoveSelectionChanged;
     private readonly List<MoveRowUI>            MoveRows = new List<MoveRowUI>();
+    private MoveDescriptionTooltip              MoveTooltip;
+    private MoveRowUI                           HoveredMoveRow;
     private TargetRowUI                         SelectedTargetRow;
     public Target                               SelectedTarget { get; private set; }
     private List<Target>                        Targets = new List<Target>();
@@ -461,6 +464,15 @@ public class SelectMoveWindow : MonoBehaviour
         onMoveEventSelected(moveEvent);
     }
 
+    private void HideMoveTooltip()
+    {
+        HoveredMoveRow = null;
+        if (MoveTooltip != null)
+        {
+            MoveTooltip.Hide();
+        }
+    }
+
     public void HidePanels()
     {
         StopFighterPanelStatuses();
@@ -501,8 +513,17 @@ public class SelectMoveWindow : MonoBehaviour
 
     private void OnDisable()
     {
+        HideMoveTooltip();
         MoveSelectionChanged -= OnMoveSelected;
         StopFighterDisplayAnimations();
+    }
+
+    private void OnDestroy()
+    {
+        if (MoveTooltip != null)
+        {
+            Destroy(MoveTooltip.gameObject);
+        }
     }
 
     private void OnEnable()
@@ -730,6 +751,7 @@ public class SelectMoveWindow : MonoBehaviour
 
     public void PopulateMoves(IEnumerable<Move> moves)
     {
+        HideMoveTooltip();
         SelectedMoveRow = null;
         SelectedMove = null;
 
@@ -749,6 +771,8 @@ public class SelectMoveWindow : MonoBehaviour
 
             MoveRowUI row = Instantiate(MoveRowPrefab, MovesContent);
             row.Bind(move, SelectedFighter, SelectMoveRow);
+            row.Hovered += ShowMoveTooltip;
+            row.HoverEnded += OnMoveHoverEnded;
             MoveRows.Add(row);
         }
 
@@ -757,6 +781,14 @@ public class SelectMoveWindow : MonoBehaviour
             SelectMoveRow(MoveRows[0]);
         else
             MoveSelectionChanged?.Invoke(null);
+    }
+
+    private void OnMoveHoverEnded(MoveRowUI row)
+    {
+        if (HoveredMoveRow == row)
+        {
+            HideMoveTooltip();
+        }
     }
 
     public void PopulateTargets(IEnumerable<Target> targets)
@@ -818,6 +850,29 @@ public class SelectMoveWindow : MonoBehaviour
         SelectedTargetRow.SetSelected(true);
 
         TargetSelectionChanged?.Invoke(SelectedTarget);
+    }
+
+    private void ShowMoveTooltip(MoveRowUI row, PointerEventData eventData)
+    {
+        if (!isActiveAndEnabled || row.Move == null || string.IsNullOrWhiteSpace(row.Move.GetDescription()))
+        {
+            HideMoveTooltip();
+            return;
+        }
+
+        if (MoveTooltip == null)
+        {
+            Canvas canvas = GetComponentInParent<Canvas>();
+            if (canvas == null)
+            {
+                return;
+            }
+
+            MoveTooltip = MoveDescriptionTooltip.Create(canvas, NameText.font);
+        }
+
+        HoveredMoveRow = row;
+        MoveTooltip.Show(row.Move.GetDescription(), eventData.position, eventData.enterEventCamera);
     }
 
     public void SortMoves()

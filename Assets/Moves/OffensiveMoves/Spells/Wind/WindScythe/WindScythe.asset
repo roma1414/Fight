@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 
   AnimationData: {fileID: 11400000, guid: 78872dc031414466dbae110f35394cf6, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Wind-style spell that cuts a target.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

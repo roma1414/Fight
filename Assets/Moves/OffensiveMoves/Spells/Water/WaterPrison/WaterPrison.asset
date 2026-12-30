@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 8094d748d69f047d8967ffd3b5292140, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 11400000, guid: d80e15cc46f6a40a8ac05cab0a9d36e7, type: 2}
+  Description: Water-style spell that traps a target in a spherical prison.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

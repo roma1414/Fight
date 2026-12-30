@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 013377ffeca824810bd94085f2a18b3b, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Lightning-style defensive spell that creates a wall of lightning.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

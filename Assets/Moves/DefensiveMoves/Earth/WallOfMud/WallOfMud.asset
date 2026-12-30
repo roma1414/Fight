@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: e18de034fccb34901b8f5bd25d03a028, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Earth-style defensive spell that creates a wall of mud.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

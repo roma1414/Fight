@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0000
   AnimationData: {fileID: 11400000, guid: dfe557cc9df5a44129aba519154a610e, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Magic missile attack spell.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

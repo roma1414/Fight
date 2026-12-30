@@ -27,6 +27,9 @@ MonoBehaviour:
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: 025b620104652442d925ee3b5a78fc0c, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful water-style defensive spell that creates a tsunami wall of
+    water.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

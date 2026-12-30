@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: a99be5dacf24d47da8499c16485d7e6f, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Powerful Earth-style defensive spell that summons a Runsetone wall.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

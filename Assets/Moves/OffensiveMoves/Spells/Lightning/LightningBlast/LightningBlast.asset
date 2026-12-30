@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: e46d6286458714bbabf6d744fe17dacf, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Lightning-style attack spell.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

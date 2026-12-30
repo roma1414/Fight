@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: c175fbac3dff64080bf536beac7d2412, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Fire-style defensive spell that creates a wall of fire.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

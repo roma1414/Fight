@@ -28,6 +28,8 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: e84729cad6106495b8cf74dcd98db3e8, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 11400000, guid: b6aa720dd5667468bb766c99d505d96f, type: 2}
+  Description: Lightning-style power-up that boosts speed and melee while reducing
+    incoming damage.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

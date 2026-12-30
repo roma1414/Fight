@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0200
   AnimationData: {fileID: 11400000, guid: ef5ac54b1c2d44e44b85ffa8fd6df713, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful fire-style spell that attacks an enemy team.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

@@ -1,10 +1,14 @@
 using System;
+using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class MoveRowUI : MonoBehaviour
+public class MoveRowUI : MonoBehaviour, IPointerEnterHandler, IPointerMoveHandler, IPointerExitHandler
 {
+    private const float TooltipHoverDelay = 1f;
+
     [SerializeField] private Button button;
     [SerializeField] private Image background;
     [SerializeField] private TMP_Text NameText;
@@ -20,8 +24,13 @@ public class MoveRowUI : MonoBehaviour
         new Color(0.2f, 0.45f, 0.8f, 1f);
 
     public Move Move { get; private set; }
+    public event Action<MoveRowUI, PointerEventData> Hovered;
+    public event Action<MoveRowUI> HoverEnded;
 
     private Action<MoveRowUI> onSelected;
+    private bool isHovered;
+    private Coroutine hoverDelay;
+    private PointerEventData hoverEventData;
 
     private void Awake()
     {
@@ -30,6 +39,7 @@ public class MoveRowUI : MonoBehaviour
 
     public void Bind(Move move, Fighter fighter, Action<MoveRowUI> selectionCallback)
     {
+        ClearHover();
         Move = move;
         onSelected = selectionCallback;
         Enums.MoveType moveType = move.GetMoveType();
@@ -51,9 +61,20 @@ public class MoveRowUI : MonoBehaviour
         SetSelected(false);
     }
 
-    public void SetSelected(bool selected)
+    private void ClearHover()
     {
-        background.color = selected ? selectedColor : normalColor;
+        if (hoverDelay != null)
+        {
+            StopCoroutine(hoverDelay);
+            hoverDelay = null;
+        }
+
+        hoverEventData = null;
+        if (isHovered)
+        {
+            isHovered = false;
+            HoverEnded?.Invoke(this);
+        }
     }
 
     private void HandleClick()
@@ -64,5 +85,51 @@ public class MoveRowUI : MonoBehaviour
     private void OnDestroy()
     {
         button.onClick.RemoveListener(HandleClick);
+    }
+
+    private void OnDisable()
+    {
+        ClearHover();
+    }
+
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        ClearHover();
+        isHovered = true;
+        hoverEventData = eventData;
+        hoverDelay = StartCoroutine(NotifyHoverAfterDelay());
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        ClearHover();
+    }
+
+    public void OnPointerMove(PointerEventData eventData)
+    {
+        if (isHovered)
+        {
+            hoverEventData = eventData;
+            if (hoverDelay == null)
+            {
+                Hovered?.Invoke(this, eventData);
+            }
+        }
+    }
+
+    private IEnumerator NotifyHoverAfterDelay()
+    {
+        yield return new WaitForSecondsRealtime(TooltipHoverDelay);
+
+        hoverDelay = null;
+        if (isHovered)
+        {
+            Hovered?.Invoke(this, hoverEventData);
+        }
+    }
+
+    public void SetSelected(bool selected)
+    {
+        background.color = selected ? selectedColor : normalColor;
     }
 }

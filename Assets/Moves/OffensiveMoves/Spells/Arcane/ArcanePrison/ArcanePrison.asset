@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: d749199526cb543519fd9b6291e96ab3, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 11400000, guid: 43042f6a5c339450eac7e95a2c9a8a09, type: 2}
+  Description: Trap one target in a prison of arcane energy.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

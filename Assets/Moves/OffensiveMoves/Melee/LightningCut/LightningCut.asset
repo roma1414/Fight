@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 4442be4336cc44e4eb59fdc9eb7943da, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Powerful cut with a lightning-infused blade.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

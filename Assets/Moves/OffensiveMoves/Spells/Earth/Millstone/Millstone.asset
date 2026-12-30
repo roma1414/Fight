@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: 34db20d3a70194aa7b91c9c9218b85b5, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: 'Powerful earth-style attack that grinds an opponent from both sides. '
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: bafaf16eafbf84c3e84a81f9822d2bfe, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful water-style spell that launches a dragon towards an enemy.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

@@ -91,6 +91,7 @@ public class Move : ScriptableObject
     public float GetCloneStrength() { return CloneStrength; }
     public int GetDamage() { return Damage; }
     public Enums.DamageType GetDamageType() { return DamageType; }
+    public string GetDescription() { return Description; }
     public int GetDuration() { return Duration; }
     public int GetHealthAmount() { return HealthAmount; }
     public Enums.HealType GetHealType() { return HealType; }

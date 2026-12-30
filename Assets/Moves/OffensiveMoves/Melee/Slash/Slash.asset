@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: bab8a425c14654169983847f0aa263b0, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Slash melee attack.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

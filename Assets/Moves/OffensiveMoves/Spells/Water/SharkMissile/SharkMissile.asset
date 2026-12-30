@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: 43db470ccfb5e4f59bf3b36f35aebfc5, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Water-style attack spell that launches a shark missile towards a target.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

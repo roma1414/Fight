@@ -27,6 +27,9 @@ MonoBehaviour:
   Natures: 0d00
   AnimationData: {fileID: 11400000, guid: a97afe7d076474c4c9598e68fc775c59, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful wind-style defensive spell that creates a hurricane wall
+    of wind.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

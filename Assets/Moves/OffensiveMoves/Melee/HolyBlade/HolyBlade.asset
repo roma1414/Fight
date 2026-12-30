@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0f00
   AnimationData: {fileID: 11400000, guid: 11b2f2895e06649999105f5e592bc021, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Powerful holy blade melee attack.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 
   AnimationData: {fileID: 11400000, guid: 71118ea7c4adc47b7abc99cb71236733, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Throwing knife projectile attack.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

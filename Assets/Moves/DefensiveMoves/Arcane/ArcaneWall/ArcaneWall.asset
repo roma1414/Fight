@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0000
   AnimationData: {fileID: 11400000, guid: b4bee33bbd03743f4aa6045afa002992, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Defensive spell that creates a wall of arcane energy.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

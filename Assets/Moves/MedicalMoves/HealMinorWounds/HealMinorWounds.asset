@@ -27,6 +27,8 @@ MonoBehaviour:
   Natures: 0700
   AnimationData: {fileID: 11400000, guid: ca8fa952299e349c2888a9711b7cae57, type: 2}
   PreviewAnimationData: {fileID: 0}
+  LoopAnimationData: {fileID: 0}
+  Description: Heal minor wounds in one target.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0

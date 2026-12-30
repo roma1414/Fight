@@ -28,6 +28,7 @@ MonoBehaviour:
   AnimationData: {fileID: 11400000, guid: c91c2e3316de54c22ba5feffe8ac5de6, type: 2}
   PreviewAnimationData: {fileID: 0}
   LoopAnimationData: {fileID: 0}
+  Description: Water-style defensive spell that creates a wall of water.
   Number: 0
   CloneStrength: 0
   UsesPerRound: 0
