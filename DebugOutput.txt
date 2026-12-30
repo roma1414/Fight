@@ -6,3 +6,18 @@ Dwarf Wizard   Overall: 7.6  Health: 100  Mana: 220  Health Co = 1
 
 Fire Mage   Overall: 8.389999  Health: 100  Mana: 220  Health Co = 1
 
+###################################################################
+###################################################################
+
+Fire Mage uses Fireball against Dwarf Wizard!
+Dwarf Wizard blocks it with Wall of Mud!
+
+
+Round 2
+
+Dwarf Wizard  vs  Fire Mage
+
+Dwarf Wizard   Overall: 7.53  Health: 100  Mana: 206  Health Co = 1
+
+Fire Mage   Overall: 8.165  Health: 100  Mana: 195  Health Co = 1
+

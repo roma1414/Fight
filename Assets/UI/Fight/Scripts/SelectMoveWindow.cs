@@ -23,6 +23,7 @@ public class SelectMoveWindow : MonoBehaviour
                                                 TeamFighterPrefab, TeamPanel;
     [SerializeField] private Animator           FighterCloseAnimator, FighterBodyAnimator, TeamAnimator;
     [SerializeField] private List<string>       FighterCloseAnimations, FighterBodyAnimations, TeamAnimations;
+    [SerializeField] private Move               ProtectMove;
     private bool                                SortDescending = true;
     private bool                                Advance = false;
     private List<Move>                          Moves = new List<Move>();
@@ -718,6 +719,12 @@ public class SelectMoveWindow : MonoBehaviour
         //MovesListView.itemsSource = Moves;
         SortMoves();
         //MoveSelectionChanged(MovesListView.selectedItems);
+    }
+
+    public void OnSkipClickEvent()
+    {
+        SelectedMove = ProtectMove;
+        Advance = true;
     }
 
     public IEnumerator PlayStatus(Image image, AnimationData animation)
