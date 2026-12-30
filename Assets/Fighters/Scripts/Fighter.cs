@@ -531,26 +531,25 @@ public class Fighter : MonoBehaviour
         float healthCo = defaultRating ? 1.0f : GetHealthCo(); // Health coefficient
         float manaRating = defaultRating ? GetManaRating(MaxMana) : GetManaRating(Mana);
         float overall = 0;
-        float test = GetDamageResistanceRating();
 
         switch (GetFightingStyle())
         {
             case Enums.FightingStyle.Balanced:
-                overall = GetSpellcraft() * .35f + GetMelee() * .25f * healthCo + GetPsychic() * .05f + GetSpeed() * .10f * healthCo + GetStrength() * .10f * healthCo + manaRating * .10f + GetIntelligence() * .05f;
+                overall = GetSpellcraft() * .30f + GetMelee() * .25f * healthCo + GetPsychic() * .05f + GetSpeed() * .09f * healthCo + GetStrength() * .09f * healthCo + manaRating * .09f + GetIntelligence() * .05f + GetDamageResistanceRating() * .08f;
                 break;
             case Enums.FightingStyle.Melee:
-                overall = GetSpellcraft() * .01f + GetMelee() * .40f * healthCo + GetPsychic() * .01f + GetSpeed() * .24f * healthCo + GetStrength() * .23f * healthCo + manaRating * .08f + GetIntelligence() * .03f;
+                overall = GetSpellcraft() * .01f + GetMelee() * .36f * healthCo + GetPsychic() * .01f + GetSpeed() * .19f * healthCo + GetStrength() * .19f * healthCo + manaRating * .05f + GetIntelligence() * .03f + GetDamageResistanceRating() * .16f;
                 break;
             case Enums.FightingStyle.Psychic:
-                overall = GetSpellcraft() * .15f + GetMelee() * .05f * healthCo + GetPsychic() * .65f + GetSpeed() * .05f * healthCo + manaRating * .05f + GetIntelligence() * .05f;
+                overall = GetSpellcraft() * .15f + GetMelee() * .05f * healthCo + GetPsychic() * .64f + GetSpeed() * .05f * healthCo + manaRating * .05f + GetIntelligence() * .05f + GetDamageResistanceRating() * .01f;
                 break;
             case Enums.FightingStyle.Medical:
             case Enums.FightingStyle.Spellslinger:
-                overall = GetSpellcraft() * .65f + GetPsychic() * .03f + GetSpeed() * .02f * healthCo + GetStrength() * .02f * healthCo + manaRating * .18f + GetIntelligence() * .05f;
+                overall = GetSpellcraft() * .65f + GetPsychic() * .03f + GetSpeed() * .02f * healthCo + GetStrength() * .01f * healthCo + manaRating * .18f + GetIntelligence() * .05f + GetDamageResistanceRating() * .01f;
                 break;
             default:
                 Debug.LogError("Error! Unrecognized FightingStyle in Fighter.GetOverallRating for Fighter: " + GetName() + " with ID: " + GetID());
-                overall = GetSpellcraft() * .35f + GetMelee() * .25f * healthCo + GetPsychic() * .05f + GetSpeed() * .10f * healthCo + GetStrength() * .10f * healthCo + manaRating * .10f + GetIntelligence() * .05f;
+                overall = GetSpellcraft() * .30f + GetMelee() * .25f * healthCo + GetPsychic() * .05f + GetSpeed() * .09f * healthCo + GetStrength() * .09f * healthCo + manaRating * .09f + GetIntelligence() * .05f +  GetDamageResistanceRating() * .08f;
                 break;
         }
 
