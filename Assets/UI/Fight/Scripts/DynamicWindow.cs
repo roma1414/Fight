@@ -21,7 +21,7 @@ public class DynamicWindow : MonoBehaviour
                                             TargetAttacksPrefab, TargetDefensesPrefab, TeamAttacksPrefab, FightersDefendersMovementPrefab,
                                             TargetDefendersMovementPrefab, TargetHit, FightersHit, FightersDefendersDeflectPrefab, BuffPrefab,
                                             TeamBackground;
-    [SerializeField] private TMP_Text       DynamicText, StatementText, StatementFighterName;
+    [SerializeField] private TMP_Text       DynamicText, StatementText, StatementTitle;
     [SerializeField] private RectTransform  FightersContainer, AttackersContainer, AttacksContainer, DefensesContainer,
                                             FightersDefendersContainer, TargetDefendersContainer, TargetAttacksContainer,
                                             TargetDefensesContainer, TeamAttacksContainer, SummonersContainer, SummonsContainer,
@@ -819,6 +819,7 @@ public class DynamicWindow : MonoBehaviour
     {
         int team = fighter.GetTeam();
         FighterBackground.sprite = Fight.GetMapArt().GetBackground(team);
+        StatementTitle.color = Fight.GetTeamColor(team);
 
         List<Fighter> teamList = Fight.GetTeamList(team);
         int teamSize = teamList.Count;
@@ -853,7 +854,7 @@ public class DynamicWindow : MonoBehaviour
     {
         int team = fighter.GetTeam();
         StatementBackground.sprite = Fight.GetMapArt().GetBackground(team);
-        StatementFighterName.color = Fight.GetTeamColor(team);
+        StatementTitle.color = Fight.GetTeamColor(team);
 
         FighterPanelData statementPanelData = new FighterPanelData(fighter, StatementFighterPanel, null);
         FighterPanels.Add(statementPanelData);
@@ -885,7 +886,7 @@ public class DynamicWindow : MonoBehaviour
             Debug.LogError($"Error! Fighter {fighter.GetName()} has no talking frames in ConfigureFightWindowForStatement!");
         }
 
-        StatementFighterName.text = $"{fighter.GetName()}:";
+        StatementTitle.text = $"{fighter.GetName()}:";
         StatementText.text = statement;
 
         return talkingFrames;
@@ -1057,6 +1058,7 @@ public class DynamicWindow : MonoBehaviour
     {
         TeamBackground.sprite = Fight.GetMapArt().GetBackground(team);
         List<Fighter> fighters = Fight.GetTeamToDisplay(team);
+        StatementTitle.color = Fight.GetTeamColor(team);
 
         TeamFightersContainer.anchoredPosition = new Vector2(0f, TEAM_FIGHTERS_CONTAINER_DEFAULT_Y);
 
@@ -1572,7 +1574,7 @@ public class DynamicWindow : MonoBehaviour
         HidePanels();
         ConfigureFightWindowForTeam(team);
         TeamPanel.SetActive(true);
-        DynamicTextPanel.SetActive(true);
+        StatementTextPanel.SetActive(true);
         StartFighterPanelStatuses();
 
         List<float> fighterOveralls = new List<float>();
@@ -1580,8 +1582,8 @@ public class DynamicWindow : MonoBehaviour
         {
             fighterOveralls.Add(fighter.GetOverallRating());
         }
-        string displayText = $"Team {team}\nOverall Rating: {Fight.SumList(fighterOveralls):F1}";
-        DynamicText.text = displayText;
+        StatementTitle.text = $"Team {team}";
+        StatementText.text = $"Overall Rating: {Fight.SumList(fighterOveralls):F1}";
 
         string animation = GetTeamAnimation();
         TeamAnimator.Play(animation, 0, 0f);
@@ -1600,10 +1602,10 @@ public class DynamicWindow : MonoBehaviour
         HidePanels();
         ConfigureFightWindowForFighter(fighter);
         FighterPanel.SetActive(true);
-        DynamicTextPanel.SetActive(true);
+        StatementTextPanel.SetActive(true);
         StartFighterPanelStatuses();
-        string displayText = $"{fighter.GetName()}\nOverall Rating: {fighter.GetOverallRating():F1}";
-        DynamicText.text = displayText;
+        StatementTitle.text = $"{fighter.GetName()}";
+        StatementText.text = $"Overall Rating: {fighter.GetOverallRating():F1}";
 
         string animation = GetFighterAnimation();
         FighterAnimator.Play(animation, 0, 0f);

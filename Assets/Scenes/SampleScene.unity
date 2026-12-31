@@ -361,7 +361,7 @@ MonoBehaviour:
   TeamBackground: {fileID: 1811550695}
   DynamicText: {fileID: 1481937695}
   StatementText: {fileID: 154405117}
-  StatementFighterName: {fileID: 1542622631}
+  StatementTitle: {fileID: 1542622631}
   FightersContainer: {fileID: 821776310}
   AttackersContainer: {fileID: 2107105626}
   AttacksContainer: {fileID: 2019851333}
@@ -8063,17 +8063,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1385777237}
   m_CullTransparentMesh: 1
---- !u!114 &1395846310 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1244770245388760594, guid: fe1bfce988ba04d04ad76f9b731d71e1, type: 3}
-  m_PrefabInstance: {fileID: 1465857193}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1417998519
 GameObject:
   m_ObjectHideFlags: 0
@@ -8981,7 +8970,7 @@ GameObject:
   - component: {fileID: 1542622632}
   - component: {fileID: 1542622631}
   m_Layer: 5
-  m_Name: StatementFighterName
+  m_Name: StatementTitle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9956,6 +9945,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1695295710}
   m_CullTransparentMesh: 1
+--- !u!114 &1696541577 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
+  m_PrefabInstance: {fileID: 1089934232}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1705808189
 GameObject:
   m_ObjectHideFlags: 0
@@ -12245,16 +12245,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Fight
   DebugLevel: 1
   NarutoMode: 0
-  Teams: 2
+  Teams: 3
   Team1:
-  - {fileID: 1559608241}
+  - {fileID: 1696541577}
   - {fileID: 939399490}
-  - {fileID: 1395846310}
   Team2:
   - {fileID: 175420731}
   - {fileID: 1546368968}
+  Team3:
+  - {fileID: 1559608241}
   - {fileID: 898992118}
-  Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}
   SelectMoveWindow: {fileID: 646679253}
