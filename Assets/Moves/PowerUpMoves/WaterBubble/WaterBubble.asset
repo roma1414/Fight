@@ -22,7 +22,7 @@ MonoBehaviour:
   Occular: 0
   UseMeleSkill: 0
   RequiredTargetStatuses: 
-  TargetType: 5
+  TargetType: 4
   MoveType: 6
   Natures: 0c00
   AnimationData: {fileID: 11400000, guid: 8094d748d69f047d8967ffd3b5292140, type: 2}
@@ -43,7 +43,7 @@ MonoBehaviour:
   ManaRestoreAmount: 0
   HealType: 0
   Damage: 0
-  Duration: 0
+  Duration: 6
   Accuracy: 0
   Absorbed: 0
   TouchSuccess: 0

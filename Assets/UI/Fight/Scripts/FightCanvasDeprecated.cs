@@ -410,7 +410,7 @@ public class FightCanvas : MonoBehaviour
                 continue;
 
             TargetRowUI row = Instantiate(TargetRowPrefab, TargetsContent);
-            row.Bind(target, SelectTargetRow, Fight.GetRoundNumber());
+            row.Bind(target, SelectTargetRow, Fight);
             TargetRows.Add(row);
         }
 

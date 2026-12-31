@@ -183,7 +183,7 @@ public class FightersInfoPanel : MonoBehaviour
         scrollbar.direction = Scrollbar.Direction.BottomToTop;
         Scroll.verticalScrollbar = scrollbar;
 
-        EffectDescription = CreateLabel(HoverHint, transform, 17f, new Color(.75f, .75f, .75f));
+        EffectDescription = CreateLabel(HoverHint, transform, 22f, new Color(.75f, .75f, .75f));
         EffectDescription.name = "EffectDescription";
         RectTransform footer = EffectDescription.rectTransform;
         Stretch(footer, new Vector2(8f, 4f), new Vector2(-8f, 38f));

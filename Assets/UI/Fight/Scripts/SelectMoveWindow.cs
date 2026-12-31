@@ -826,7 +826,7 @@ public class SelectMoveWindow : MonoBehaviour
                 continue;
 
             TargetRowUI row = Instantiate(TargetRowPrefab, TargetsContent);
-            row.Bind(target, SelectTargetRow, Fight.GetRoundNumber(), FightersInfoPanel.ShowEffectDescription);
+            row.Bind(target, SelectTargetRow, Fight, FightersInfoPanel.ShowEffectDescription);
             TargetRows.Add(row);
         }
 

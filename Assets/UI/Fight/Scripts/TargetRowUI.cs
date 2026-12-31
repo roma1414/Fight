@@ -8,6 +8,7 @@ public class TargetRowUI : MonoBehaviour
     [SerializeField] private Button button;
     [SerializeField] private Image background;
     [SerializeField] private TMP_Text NameText;
+    [SerializeField] private TMP_Text TeamText;
     [SerializeField] private TMP_Text OverallText;
     [SerializeField] private TMP_Text HealthText;
     [SerializeField] private TMP_Text ManaText;
@@ -17,7 +18,7 @@ public class TargetRowUI : MonoBehaviour
         new Color(0.15f, 0.15f, 0.15f, 1f);
 
     [SerializeField] private Color selectedColor =
-        new Color(0.2f, 0.45f, 0.8f, 1f);
+        new Color(0.2f, 0.28f, 0.38f, 1f);
 
     public Target Target { get; private set; }
 
@@ -28,7 +29,7 @@ public class TargetRowUI : MonoBehaviour
         button.onClick.AddListener(HandleClick);
     }
 
-    public void Bind(Target target, Action<TargetRowUI> selectionCallback, int round,
+    public void Bind(Target target, Action<TargetRowUI> selectionCallback, Fight fight,
         Action<string> onEffectHover = null)
     {
         Target = target;
@@ -67,8 +68,31 @@ public class TargetRowUI : MonoBehaviour
                 }
         }
 
-        PopulateEffects(target.GetFighterTarget(), round, onEffectHover);
+        ConfigureName(target, fight);
+        PopulateEffects(target.GetFighterTarget(), fight.GetRoundNumber(), onEffectHover);
         SetSelected(false);
+    }
+
+    private void ConfigureName(Target target, Fight fight)
+    {
+        Fighter fighter = target.GetFighterTarget();
+        Enums.TargetType targetType = target.GetTargetType();
+        bool isTeam = targetType == Enums.TargetType.Team || targetType == Enums.TargetType.EnemyTeam;
+        int team = isTeam ? target.GetTargetTeam() : fighter != null ? fighter.GetTeam() : 0;
+        NameText.color = team > 0 ? fight.GetTeamColor(team) : Color.white;
+
+        bool showTeam = !isTeam && fighter != null;
+        TeamText.gameObject.SetActive(showTeam);
+        TeamText.text = "";
+        if (showTeam)
+        {
+            bool alive = fighter.CheckIfAlive();
+            TeamText.text = $"Team {fighter.GetTeam()}" + (alive ? "" : " / Defeated");
+            TeamText.color = alive ? new Color(.7f, .7f, .7f) : new Color(1f, .6f, .6f);
+        }
+
+        NameText.rectTransform.offsetMin = new Vector2(6f, showTeam ? 22f : 4f);
+        NameText.rectTransform.offsetMax = new Vector2(-4f, -4f);
     }
 
     private void HandleClick()

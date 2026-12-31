@@ -53,7 +53,7 @@ public class Fight : MonoBehaviour
 
     ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-    public void ApplyBonusHealth()
+    public IEnumerator ApplyBonusHealth()
     {
         foreach (Fighter fighter in Fighters)
         {
@@ -78,7 +78,7 @@ public class Fight : MonoBehaviour
                 fighter.RemoveHealth(healthBonus);
                 mWriter.WriteLine(fighter.GetName() + " is damaged " + healthBonus + " health!");
                 //mWriter.WriteLine(fighter.GetName() + " is damaged " + Mathf.Abs(attributeBonus.GetAmount()) + " health by " + powerUp.GetPowerUpMove().GetName() + "!");
-                RemoveDefeatedFighters(true);
+                yield return RemoveDefeatedFighters(true);
             }
         }
     }
@@ -3667,8 +3667,8 @@ public class Fight : MonoBehaviour
         while (RoundNumber <= MAX_NUMBER_OF_ROUNDS)
         {
             UpdateSummons();
-            UpdateStatuses();
-            UpdatePowerUps();
+            yield return UpdateStatuses();
+            yield return UpdatePowerUps();
             yield return RemoveDefeatedFighters(true);
             Protections.Clear();
 
@@ -3678,7 +3678,6 @@ public class Fight : MonoBehaviour
             List<MoveEvent> moveEventList = null;
             yield return GetMoveEventList(result => moveEventList = result);
 
-            //yield return FightCanvas.TransitionToDynamicPanel();
             SelectMovePanel.SetActive(false);
             DynamicPanel.SetActive(true);
 
@@ -3700,7 +3699,7 @@ public class Fight : MonoBehaviour
                 break;
             }
 
-            ApplyBonusHealth();
+            yield return ApplyBonusHealth();
 
             if (CheckForEndOfFight() == true)
             {
@@ -3753,7 +3752,7 @@ public class Fight : MonoBehaviour
         return SumList(list);
     }
 
-    public void UpdatePowerUps()
+    public IEnumerator UpdatePowerUps()
     {
         foreach (Fighter fighter in Fighters)
         {
@@ -3769,6 +3768,13 @@ public class Fight : MonoBehaviour
                     Move powerUpMove = powerUp.GetPowerUpMove();
                     fighter.RemoveBonusData(powerUpMove.GetBonusData(), Enums.BonusSource.PowerUpMove, null, null, powerUpMove, null);
                     powerUps.RemoveAt(index);
+
+                    string resultString = fighter.GetName() + " is no longer affected by " + powerUpMove.GetName() + "!";
+                    mWriter.WriteLine(resultString);
+
+                    List<Move> movesToRemove = new List<Move>();
+                    movesToRemove.Add(powerUpMove);
+                    yield return DynamicWindow.DisplayStatusChange(null, fighter, resultString, true, movesToRemove);
                 }
                 else
                 {
@@ -3778,7 +3784,7 @@ public class Fight : MonoBehaviour
         }
     }
 
-    public void UpdateStatuses()
+    public IEnumerator UpdateStatuses()
     {
         foreach (Fighter fighter in Fighters)
         {
@@ -3793,17 +3799,24 @@ public class Fight : MonoBehaviour
                 {
                     Enums.StatusType statusType = status.GetStatusType();
                     bool fighterIsAlive = Fighters.Contains(fighter);
+                    string resultString = "";
 
                     if (fighterIsAlive && (statusType == Enums.StatusType.PsychicControl || statusType == Enums.StatusType.PsychicParalysis))
                     {
-                        mWriter.WriteLine(fighter.GetName() + " is no longer under psychic control!");
+                        resultString = fighter.GetName() + " is no longer under psychic control!";
+                        mWriter.WriteLine(resultString);
                     }
                     else if (fighterIsAlive && statusType == Enums.StatusType.Trapped)
                     {
-                        mWriter.WriteLine(fighter.GetName() + " is no longer trapped!");
+                        resultString = fighter.GetName() + " is no longer trapped!";
+                        mWriter.WriteLine(resultString);
                     }
 
                     statuses.RemoveAt(index);
+
+                    List<Move> movesToRemove = new List<Move>();
+                    movesToRemove.Add(status.GetMove());
+                    yield return DynamicWindow.DisplayStatusChange(null, fighter, resultString, true, movesToRemove);
                 }
                 else
                 {
