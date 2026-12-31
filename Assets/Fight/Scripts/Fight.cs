@@ -3657,6 +3657,7 @@ public class Fight : MonoBehaviour
     private IEnumerator Start()
     {
         InitFight();
+        // Intro can be skipped for testing based on the debug level.
         if (DebugLevel >= Enums.DebugLevel.All)
         {
             DynamicPanel.SetActive(true);
