@@ -3092,7 +3092,7 @@ public class Fight : MonoBehaviour
             fighter.InitFighter();
         }
 
-        DynamicPanel.SetActive(true);
+        DynamicPanel.SetActive(false);
         SelectMovePanel.SetActive(false);
     }
     public void InsertCombinedTargetMoveEvents(List<MoveEvent> listToInsert, List<MoveEvent> moveEventList)
@@ -3657,7 +3657,11 @@ public class Fight : MonoBehaviour
     private IEnumerator Start()
     {
         InitFight();
-        yield return DynamicWindow.DisplayFightIntro();
+        if (DebugLevel >= Enums.DebugLevel.All)
+        {
+            DynamicPanel.SetActive(true);
+            yield return DynamicWindow.DisplayFightIntro();
+        }
 
         while (RoundNumber <= MAX_NUMBER_OF_ROUNDS)
         {
