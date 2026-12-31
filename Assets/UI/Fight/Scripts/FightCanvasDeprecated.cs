@@ -279,6 +279,7 @@ public class FightCanvas : MonoBehaviour
                     {
                         Target target = new Target();
                         target.SetName("Self");
+                        target.SetFighterTarget(SelectedFighter);
                         target.SetOverall($"{SelectedFighter.GetOverallRating():F1}");
                         target.SetHealth(SelectedFighter.GetHealth().ToString());
                         target.SetMana(SelectedFighter.GetMana().ToString());
@@ -409,7 +410,7 @@ public class FightCanvas : MonoBehaviour
                 continue;
 
             TargetRowUI row = Instantiate(TargetRowPrefab, TargetsContent);
-            row.Bind(target, SelectTargetRow);
+            row.Bind(target, SelectTargetRow, Fight.GetRoundNumber());
             TargetRows.Add(row);
         }
 

@@ -637,6 +637,7 @@ public class SelectMoveWindow : MonoBehaviour
                     {
                         Target target = new Target();
                         target.SetName("Self");
+                        target.SetFighterTarget(SelectedFighter);
                         target.SetOverall($"{SelectedFighter.GetOverallRating():F1}");
                         target.SetHealth(SelectedFighter.GetHealth().ToString());
                         target.SetMana($"{100f * (float)SelectedFighter.GetMana() / (float)SelectedFighter.GetMaxMana():f0}");
@@ -825,7 +826,7 @@ public class SelectMoveWindow : MonoBehaviour
                 continue;
 
             TargetRowUI row = Instantiate(TargetRowPrefab, TargetsContent);
-            row.Bind(target, SelectTargetRow);
+            row.Bind(target, SelectTargetRow, Fight.GetRoundNumber(), FightersInfoPanel.ShowEffectDescription);
             TargetRows.Add(row);
         }
 

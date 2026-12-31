@@ -11,6 +11,7 @@ public class TargetRowUI : MonoBehaviour
     [SerializeField] private TMP_Text OverallText;
     [SerializeField] private TMP_Text HealthText;
     [SerializeField] private TMP_Text ManaText;
+    [SerializeField] private RectTransform EffectsContent;
 
     [SerializeField] private Color normalColor =
         new Color(0.15f, 0.15f, 0.15f, 1f);
@@ -27,7 +28,8 @@ public class TargetRowUI : MonoBehaviour
         button.onClick.AddListener(HandleClick);
     }
 
-    public void Bind(Target target, Action<TargetRowUI> selectionCallback)
+    public void Bind(Target target, Action<TargetRowUI> selectionCallback, int round,
+        Action<string> onEffectHover = null)
     {
         Target = target;
         onSelected = selectionCallback;
@@ -42,17 +44,17 @@ public class TargetRowUI : MonoBehaviour
             case Enums.TargetType.TeamMembersWithStatuses:
                 {
                     NameText.text = target.GetName();
-                    OverallText.text = $"Ovr: {target.GetOverall().ToString()}";
-                    HealthText.text = $"Health: {target.GetHealth().ToString()}";
-                    ManaText.text = $"Energy: {target.GetMana().ToString()}";
+                    OverallText.text = target.GetOverall();
+                    HealthText.text = target.GetHealth();
+                    ManaText.text = target.GetMana();
                     break;
                 }
             case Enums.TargetType.DeadFighter:
                 {
                     NameText.text = target.GetName();
-                    OverallText.text = $"Ovr: {target.GetOverall().ToString()}";
-                    HealthText.text = $"Health: --";
-                    ManaText.text = $"Energy: --";
+                    OverallText.text = target.GetOverall();
+                    HealthText.text = "--";
+                    ManaText.text = "--";
                     break;
                 }
             default:
@@ -65,12 +67,8 @@ public class TargetRowUI : MonoBehaviour
                 }
         }
 
+        PopulateEffects(target.GetFighterTarget(), round, onEffectHover);
         SetSelected(false);
-    }
-
-    public void SetSelected(bool selected)
-    {
-        background.color = selected ? selectedColor : normalColor;
     }
 
     private void HandleClick()
@@ -81,5 +79,28 @@ public class TargetRowUI : MonoBehaviour
     private void OnDestroy()
     {
         button.onClick.RemoveListener(HandleClick);
+    }
+
+    private void PopulateEffects(Fighter fighter, int round, Action<string> onEffectHover)
+    {
+        foreach (Transform child in EffectsContent)
+        {
+            child.gameObject.SetActive(false);
+            Destroy(child.gameObject);
+        }
+
+        int count = fighter != null
+            ? FighterEffectsUI.Populate(EffectsContent, fighter, round, NameText.font, onEffectHover)
+            : 0;
+        GridLayoutGroup grid = EffectsContent.GetComponent<GridLayoutGroup>();
+        int rows = Mathf.CeilToInt((float)count / grid.constraintCount);
+        float height = rows * grid.cellSize.y + Mathf.Max(0, rows - 1) * grid.spacing.y;
+        LayoutElement layout = GetComponent<LayoutElement>();
+        layout.preferredHeight = Mathf.Max(layout.minHeight, height + 12f);
+    }
+
+    public void SetSelected(bool selected)
+    {
+        background.color = selected ? selectedColor : normalColor;
     }
 }

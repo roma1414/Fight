@@ -12,3 +12,26 @@ Orc   Overall: 7.684706  Health: 100  Mana: 100  Health Co = 1
 Dwarf Wizard   Overall: 7.542353  Health: 100  Mana: 220  Health Co = 1
 Necromancer   Overall: 8.48  Health: 100  Mana: 220  Health Co = 1
 
+###################################################################
+###################################################################
+
+Lightning Blade uses Lightning Cloak against Lightning Blade!
+
+Orc uses Berserker Rage!
+
+
+
+Round 2
+
+Paladin  +  Lightning Blade  vs  Fire Mage  +  Orc  vs  Dwarf Wizard  +  Necromancer
+
+
+Paladin   Overall: 7.895294  Health: 100  Mana: 180  Health Co = 1
+Lightning Blade   Overall: 7.749118  Health: 100  Mana: 190  Health Co = 1  PowerUps: Lightning Cloak
+
+Fire Mage   Overall: 8.41  Health: 100  Mana: 220  Health Co = 1
+Orc   Overall: 8.708823  Health: 100  Mana: 60  Health Co = 1  PowerUps: Berserker Rage
+
+Dwarf Wizard   Overall: 7.542353  Health: 100  Mana: 220  Health Co = 1
+Necromancer   Overall: 8.48  Health: 100  Mana: 220  Health Co = 1
+
