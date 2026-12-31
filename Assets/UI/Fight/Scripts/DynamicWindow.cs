@@ -14,24 +14,25 @@ public class DynamicWindow : MonoBehaviour
     [SerializeField] private GameObject     FighterPanel, FightersPanel, DynamicTextPanel, StatementPanel, StatementTextPanel,
                                             StatementBackgroundPanel, TargetPanel, AttackersPrefab, TargetFighterPanel,
                                             TargetDefenderPrefab, MedicalsPrefab, FightersPrefab, TargetDefeatedPanel, StatementFighterPanel,
-                                            FighterFighterPanel, FightersBackgroundPanel;
+                                            FighterFighterPanel, FightersBackgroundPanel, TeamPanel, TeamFighterPrefab;
     [SerializeField] private Image          FighterBackground, FightersBackground, StatementBackground, 
                                             StatementFighter, AttacksPrefab, TargetBackground, FightersDodge,
                                             DefensesPrefab, FightersDeflect, StatementMotionBackground, TargetDodge, TargetDeflect,
                                             TargetAttacksPrefab, TargetDefensesPrefab, TeamAttacksPrefab, FightersDefendersMovementPrefab,
-                                            TargetDefendersMovementPrefab, TargetHit, FightersHit, FightersDefendersDeflectPrefab, BuffPrefab;
+                                            TargetDefendersMovementPrefab, TargetHit, FightersHit, FightersDefendersDeflectPrefab, BuffPrefab,
+                                            TeamBackground;
     [SerializeField] private TMP_Text       DynamicText, StatementText, StatementFighterName;
     [SerializeField] private RectTransform  FightersContainer, AttackersContainer, AttacksContainer, DefensesContainer,
                                             FightersDefendersContainer, TargetDefendersContainer, TargetAttacksContainer,
                                             TargetDefensesContainer, TeamAttacksContainer, SummonersContainer, SummonsContainer,
                                             SummonAnimationsContainer, FightersDefendersMovementContainer, TargetDefendersMovementContainer,
                                             FightersDefeatedContainer, SummonsDefeatedContainer, FightersDefendersDeflectContainer,
-                                            FightersMedicalsContainer;
-    [SerializeField] private Animator       StatementAnimator, FighterAnimator, FightersAnimator, TargetAnimator;
-    [SerializeField] private List<string>   StatementAnimations, FighterAnimations, TargetAnimations, FightersAnimations;
+                                            FightersMedicalsContainer, TeamFightersContainer;
+    [SerializeField] private Animator       StatementAnimator, FighterAnimator, FightersAnimator, TargetAnimator, TeamAnimator;
+    [SerializeField] private List<string>   StatementAnimations, FighterAnimations, TargetAnimations, FightersAnimations, TeamAnimations;
     [SerializeField] private AnimationData  HitAnimationData;
     private int                             PreviousStatementAnimation = -1, PreviousFighterAnimation = -1, PreviousTargetAnimation = -1,
-                                            PreviousFightersAnimation = -1;
+                                            PreviousFightersAnimation = -1, PreviousTeamAnimation = -1;
     private List<GameObject>                SpawnedAttackerPanels = new List<GameObject>(), SpawnedDefenderPanels = new List<GameObject>(),
                                             SpawnedFightersPanels = new List<GameObject>(), SpawnedSummonPanels = new List<GameObject>(),
                                             SpawnedFightersDefeatedPanels = new List<GameObject>(), SpawnedSummonDefeatedPanels = new List<GameObject>(),
@@ -46,6 +47,20 @@ public class DynamicWindow : MonoBehaviour
     private List<Coroutine>                 MedicalCoroutines = new List<Coroutine>(), DefenseCoroutines = new List<Coroutine>();
     private readonly List<AttackAnimation>  ActiveAttacks = new List<AttackAnimation>();
     private readonly List<BuffAnimation>    ActiveBuffs = new List<BuffAnimation>();
+    private bool                            AttacksPaused;
+    public const float FIGHTER_BACKGROUND_MAX_OFFSET = -3950;
+    public const float FIGHTER_X_ZERO_POINT = -128f;
+    public const float STATEMENT_BACKGROUND_MAX_OFFSET = -3350f;
+    public const float STATEMENT_FIGHTER_MAX_ANIMATION_OFFSET = 16f;
+    public const float STATEMENT_FIGHTER_X_ZERO_POINT = -128f;
+    public const float FIGHTERS_BACKGROUND_MAX_OFFSET = -2150;
+    public const float FIGHTERS_X_ZERO_POINT = -128f;
+    public const float TARGET_BACKGROUND_MAX_OFFSET = -2050;
+    public const float TARGET_X_ZERO_POINT = 0f;
+    public const float FIGHTERS_CONTAINER_DEFAULT_Y = -42f;
+    public const float FIGHTER_CONTAINER_DEFAULT_Y = -300f;
+    public const float ATTACKERS_CONTAINER_DEFAULT_Y = -100f;
+    public const float TEAM_FIGHTERS_CONTAINER_DEFAULT_Y = -64f;
 
     private sealed class AttackAnimation
     {
@@ -75,19 +90,6 @@ public class DynamicWindow : MonoBehaviour
         }
     }
 
-    private bool                            AttacksPaused;
-    public const float FIGHTER_BACKGROUND_MAX_OFFSET = -3950;
-    public const float FIGHTER_X_ZERO_POINT = -128f;
-    public const float STATEMENT_BACKGROUND_MAX_OFFSET = -3350f;
-    public const float STATEMENT_FIGHTER_MAX_ANIMATION_OFFSET = 16f;
-    public const float STATEMENT_FIGHTER_X_ZERO_POINT = -128f;
-    public const float FIGHTERS_BACKGROUND_MAX_OFFSET = -2150;
-    public const float FIGHTERS_X_ZERO_POINT = -128f;
-    public const float TARGET_BACKGROUND_MAX_OFFSET = -2050;
-    public const float TARGET_X_ZERO_POINT = 0f;
-    public const float FIGHTERS_CONTAINER_DEFAULT_Y = -42f;
-    public const float FIGHTER_CONTAINER_DEFAULT_Y = -300f;
-    public const float ATTACKERS_CONTAINER_DEFAULT_Y = -100f;
 
     private IEnumerator AnimateMotionStatement(Sprite[] frames)
     {
@@ -813,6 +815,40 @@ public class DynamicWindow : MonoBehaviour
         DynamicText.text = resultString;
     }
 
+    public void ConfigureFightWindowForFighter(Fighter fighter)
+    {
+        int team = fighter.GetTeam();
+        FighterBackground.sprite = Fight.GetMapArt().GetBackground(team);
+
+        List<Fighter> teamList = Fight.GetTeamList(team);
+        int teamSize = teamList.Count;
+        float offsetPerFighter = 0f;
+        if (teamSize > 1)
+        {
+            offsetPerFighter = (FIGHTER_BACKGROUND_MAX_OFFSET - FIGHTER_X_ZERO_POINT) / (teamSize - 1);
+        }
+        int fighterTeamIndex = teamList.IndexOf(fighter);
+        float offset = FIGHTER_X_ZERO_POINT + offsetPerFighter * fighterTeamIndex;
+
+        Vector2 position = FighterBackground.rectTransform.anchoredPosition;
+        position.x = offset;
+        FighterBackground.rectTransform.anchoredPosition = position;
+
+        Image fighterImage = FighterFighterPanel.transform.Find("Fighter").GetComponent<Image>();
+        fighterImage.sprite = null;
+        Sprite fighterSprite = fighter.GetArt().GetBody();
+        if (fighterSprite != null)
+        {
+            fighterImage.sprite = fighterSprite;
+        }
+        else
+        {
+            Debug.LogError($"Error! Fighter {fighter.GetName()} has no body sprite in ConfigureFightWindowForAttacker!");
+        }
+        FighterPanelData fighterPanelData = new FighterPanelData(fighter, FighterFighterPanel, null);
+        FighterPanels.Add(fighterPanelData);
+    }
+
     AnimationFrames ConfigureFightWindowForStatement(string statement, Fighter fighter, Enums.StatementType statementType)
     {
         int team = fighter.GetTeam();
@@ -1015,9 +1051,64 @@ public class DynamicWindow : MonoBehaviour
             : 0f;
 
         summonsDefeatedLayoutGroup.spacing = summonDefeatedLayoutGroupSpacing;
+    }
 
-        ///////////
-        //DynamicText.text = "";
+    public void ConfigureFightWindowForTeam(int team)
+    {
+        TeamBackground.sprite = Fight.GetMapArt().GetBackground(team);
+        List<Fighter> fighters = Fight.GetTeamToDisplay(team);
+
+        TeamFightersContainer.anchoredPosition = new Vector2(0f, TEAM_FIGHTERS_CONTAINER_DEFAULT_Y);
+
+        for (int i = 0; i < fighters.Count; i++)
+        {
+            Fighter fighter = fighters[i];
+
+            GameObject spawnedFighterPanel = Instantiate(
+                TeamFighterPrefab,
+                TeamFightersContainer,
+                false
+            );
+
+            SpawnedFightersPanels.Add(spawnedFighterPanel);
+            FighterPanelData spawnedFighterPanelData = new FighterPanelData(fighter, spawnedFighterPanel, SpawnedFightersPanels);
+            FighterPanels.Add(spawnedFighterPanelData);
+
+            Image spawnedFighterImage = spawnedFighterPanel.transform.Find("Fighter").GetComponent<Image>();
+            spawnedFighterImage.sprite = null;
+            Sprite attackerSprite;
+            if (fighter.CheckIfAlive() == true)
+            {
+                attackerSprite = fighter.GetArt().GetBody();
+            }
+            else
+            {
+                attackerSprite = fighter.GetArt().GetDefeated();
+            }
+
+            if (attackerSprite != null)
+            {
+                spawnedFighterImage.sprite = attackerSprite;
+            }
+            else
+            {
+                Debug.LogError($"Error! Fighter {fighter.GetName()} has no sprite in ConfigureTeam!");
+            }
+        }
+
+        HorizontalLayoutGroup teamLayoutGroup = TeamFightersContainer.GetComponent<HorizontalLayoutGroup>();
+        float availableWidthTeam = TeamFightersContainer.rect.width - teamLayoutGroup.padding.left - teamLayoutGroup.padding.right;
+        float totalTeamImageWidths = 0f;
+        foreach (GameObject panel in SpawnedFightersPanels)
+        {
+            RectTransform rectTransform = panel.GetComponent<RectTransform>();
+            totalTeamImageWidths += rectTransform.rect.width;
+        }
+        float teamLayoutGroupSpacing = SpawnedFightersPanels.Count > 1
+            ? Mathf.Min(0f, (availableWidthTeam - totalTeamImageWidths) / (SpawnedFightersPanels.Count - 1))
+            : 0f;
+
+        teamLayoutGroup.spacing = teamLayoutGroupSpacing;
     }
 
     public IEnumerator DisplayAttackAgainstFightersTarget(MoveEvent moveEvent, Fighter target, string resultString, Hit hit)
@@ -1466,6 +1557,66 @@ public class DynamicWindow : MonoBehaviour
         yield return new WaitForSeconds(1.75f);
     }
 
+    public IEnumerator DisplayFightIntro()
+    {
+        yield return DisplayTeamIntro(1);
+        yield return DisplayTeamIntro(2);
+        if (Fight.GetTeams() == 3)
+        {
+            yield return DisplayTeamIntro(3);
+        }
+    }
+
+    public IEnumerator DisplayTeamIntro(int team)
+    {
+        HidePanels();
+        ConfigureFightWindowForTeam(team);
+        TeamPanel.SetActive(true);
+        DynamicTextPanel.SetActive(true);
+        StartFighterPanelStatuses();
+
+        List<float> fighterOveralls = new List<float>();
+        foreach (Fighter fighter in Fight.GetTeamList(team))
+        {
+            fighterOveralls.Add(fighter.GetOverallRating());
+        }
+        string displayText = $"Team {team}\nOverall Rating: {Fight.SumList(fighterOveralls):F1}";
+        DynamicText.text = displayText;
+
+        string animation = GetTeamAnimation();
+        TeamAnimator.Play(animation, 0, 0f);
+        yield return new WaitForSeconds(4f);
+
+        foreach (Fighter fighter in Fight.GetTeamList(team))
+        {
+            yield return DisplayFighterIntro(fighter);
+        }
+        
+        yield break;
+    }
+
+    public IEnumerator DisplayFighterIntro(Fighter fighter)
+    {
+        HidePanels();
+        ConfigureFightWindowForFighter(fighter);
+        FighterPanel.SetActive(true);
+        DynamicTextPanel.SetActive(true);
+        StartFighterPanelStatuses();
+        string displayText = $"{fighter.GetName()}\nOverall Rating: {fighter.GetOverallRating():F1}";
+        DynamicText.text = displayText;
+
+        string animation = GetFighterAnimation();
+        FighterAnimator.Play(animation, 0, 0f);
+        yield return new WaitForSeconds(2f);
+
+        List<string> statementTexts = new List<string>();
+        List<Fighter> statementFighters = new List<Fighter>();
+        Fight.GetStatement(statementTexts, statementFighters, Enums.StatementType.Attacking, fighter, true);
+        yield return DisplayStatements(statementTexts, statementFighters, Enums.StatementType.Attacking);
+        
+        yield break;
+    }
+
     public IEnumerator DisplayMedicalMoveOnSelf(MoveEvent moveEvent, string resultString)
     {
         HidePanels();
@@ -1777,6 +1928,35 @@ public class DynamicWindow : MonoBehaviour
         return TargetAnimations[0];
     }
 
+    public string GetTeamAnimation()
+    {
+        string animation = "";
+        if (TeamAnimations.Count == 0)
+        {
+            return animation;
+        }
+
+        List<string> possibleAnimations = new List<string>();
+        for (int i = 0; i < TeamAnimations.Count; i++)
+        {
+            if (i != PreviousTeamAnimation)
+            {
+                possibleAnimations.Add(TeamAnimations[i]);
+            }
+        }
+
+        if (possibleAnimations.Count > 0)
+        {
+            int index = UnityEngine.Random.Range(0, possibleAnimations.Count);
+            animation = possibleAnimations[index];
+            PreviousTeamAnimation = TeamAnimations.IndexOf(animation);
+            
+            return animation;
+        }
+
+        return TeamAnimations[0];
+    }
+
     public void HidePanels(bool keepDynamicText = false)
     {
         StopFighterPanelStatuses();
@@ -1787,6 +1967,7 @@ public class DynamicWindow : MonoBehaviour
         FightersPanel.SetActive(false);
         StatementPanel.SetActive(false);
         TargetPanel.SetActive(false);
+        TeamPanel.SetActive(false);
         StatementTextPanel.SetActive(false);
         if (!keepDynamicText)
         {

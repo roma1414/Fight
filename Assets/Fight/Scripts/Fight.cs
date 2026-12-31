@@ -2967,9 +2967,9 @@ public class Fight : MonoBehaviour
 
     public int GetRoundNumber() { return RoundNumber;}
 
-    public void GetStatement(List<string> statementTexts, List<Fighter> statementFighters, Enums.StatementType statementType, Fighter fighter)
+    public void GetStatement(List<string> statementTexts, List<Fighter> statementFighters, Enums.StatementType statementType, Fighter fighter, bool forceGetStatement = false)
     {
-        string statementText = fighter.GetAI().GetStatement(statementType);
+        string statementText = fighter.GetAI().GetStatement(statementType, forceGetStatement);
         if (statementText != null && statementText.Length > 0)
         {
             statementTexts.Add(statementText);
@@ -2977,11 +2977,11 @@ public class Fight : MonoBehaviour
         }
     }
 
-    public void GetStatements(List<string> statementTexts, List<Fighter> statementFighters, Enums.StatementType statementType, List<Fighter> fighters)
+    public void GetStatements(List<string> statementTexts, List<Fighter> statementFighters, Enums.StatementType statementType, List<Fighter> fighters, bool forceGetStatement = false)
     {
         foreach (Fighter fighter in fighters)
         {
-            string statementText = fighter.GetAI().GetStatement(statementType);
+            string statementText = fighter.GetAI().GetStatement(statementType, forceGetStatement);
             if (statementText != null && statementText.Length > 0)
             {
                 statementTexts.Add(statementText);
@@ -3092,7 +3092,7 @@ public class Fight : MonoBehaviour
             fighter.InitFighter();
         }
 
-        DynamicPanel.SetActive(false);
+        DynamicPanel.SetActive(true);
         SelectMovePanel.SetActive(false);
     }
     public void InsertCombinedTargetMoveEvents(List<MoveEvent> listToInsert, List<MoveEvent> moveEventList)
@@ -3657,6 +3657,7 @@ public class Fight : MonoBehaviour
     private IEnumerator Start()
     {
         InitFight();
+        yield return DynamicWindow.DisplayFightIntro();
 
         while (RoundNumber <= MAX_NUMBER_OF_ROUNDS)
         {

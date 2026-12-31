@@ -1139,9 +1139,9 @@ public class AI : ScriptableObject
         return GetMoveEventOfType(fight, fighter, moveType);
     }
 
-    public string GetStatement(Enums.StatementType statementType)
+    public string GetStatement(Enums.StatementType statementType, bool forceGetStatement = false)
     {
-        if (CheckGetStatement() == true)
+        if (CheckGetStatement() == true || forceGetStatement == true)
         {
             return Dialogue.GetStatement(statementType);
         }
