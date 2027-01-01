@@ -82,12 +82,16 @@ public class MoveEvent
 
     public bool CheckResurrection()
     {
-        if (Moves.Count > 0)
+        bool isResurrection = true;
+        foreach (Move move in Moves)
         {
-            return Moves[0].GetTargetType() == Enums.TargetType.DeadFighter;
+            if (move.GetTargetType() != Enums.TargetType.DeadFighter)
+            {
+                isResurrection = false;
+                break;
+            }
         }
-
-        return false;
+        return isResurrection;
     }
 
     public AnimationTimes GetAnimationTimes(Hit hit)

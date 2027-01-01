@@ -892,12 +892,12 @@ public class DynamicWindow : MonoBehaviour
         return talkingFrames;
     }
 
-    public void ConfigureFightWindowForSummons(MoveEvent moveEvent, List<Fighter> summonedFighters)
+    public void ConfigureFightWindowForSummons(MoveEvent moveEvent, List<Fighter> summonedFighters, bool removingSummons)
     {
         List<Fighter> fighters = moveEvent.GetFighters();
         int team = fighters[0].GetTeam();
         Move move = moveEvent.GetMoves()[0];
-        bool isResurrection = move.GetTargetType() == Enums.TargetType.DeadFighter;
+        bool isResurrection = moveEvent.CheckResurrection();
 
         FightersBackground.sprite = Fight.GetMapArt().GetBackground(team);
         RectTransform fightersBackgroundRectTransform = FightersBackgroundPanel.GetComponent<RectTransform>();
@@ -910,9 +910,9 @@ public class DynamicWindow : MonoBehaviour
         FightersContainer.anchoredPosition = new Vector2(0f, FIGHTERS_CONTAINER_DEFAULT_Y);
 
         SummonersContainer.gameObject.SetActive(true);
-        SummonsContainer.gameObject.SetActive(false);
+        SummonsContainer.gameObject.SetActive(removingSummons ? true : false);
         SummonAnimationsContainer.gameObject.SetActive(true);
-        if (isResurrection)
+        if (isResurrection && !removingSummons)
         {
             SummonsDefeatedContainer.gameObject.SetActive(true);
         }
@@ -952,7 +952,7 @@ public class DynamicWindow : MonoBehaviour
 
             Image spawnedFighterImage = spawnedFighterPanel.transform.Find("Fighters").GetComponent<Image>();
             spawnedFighterImage.sprite = null;
-            Sprite summonerSprite = fighter.GetArt().GetBody();
+            Sprite summonerSprite = removingSummons ? fighter.GetArt().GetDefeated() : fighter.GetArt().GetBody();
             if (summonerSprite != null)
             {
                 spawnedFighterImage.sprite = summonerSprite;
@@ -1767,14 +1767,32 @@ public class DynamicWindow : MonoBehaviour
         yield break;
     }
 
-    public IEnumerator DisplaySummoning(MoveEvent moveEvent, List<Fighter> summonedFighters)
+    public IEnumerator DisplaySummoning(MoveEvent moveEvent, List<Fighter> summonedFighters, bool removingSummons = false)
     {
-        HidePanels(true);
+        HidePanels(removingSummons ? false : true);
         AnimationTimes animationTimes = moveEvent.GetAnimationTimes(null);
-        ConfigureFightWindowForSummons(moveEvent, summonedFighters);
+        ConfigureFightWindowForSummons(moveEvent, summonedFighters, removingSummons);
         FightersPanel.SetActive(true);
         DynamicTextPanel.SetActive(true);
         StartFighterPanelStatuses();
+        if (removingSummons == true)
+        {
+            List<string> removedSummonsNames = new List<string>();
+            foreach (Fighter summon in summonedFighters)
+            {
+                removedSummonsNames.Add(summon.GetName());
+            }
+            string displayString = Util.ListString(removedSummonsNames);
+            if (removedSummonsNames.Count > 1)
+            {
+                displayString += " disappear!";
+            }
+            else
+            {
+                displayString += " disappears!";
+            }
+            DynamicText.text = displayString;
+        }
 
         yield return new WaitForSeconds(.5f);
         
@@ -1791,9 +1809,16 @@ public class DynamicWindow : MonoBehaviour
         yield return new WaitForSeconds(animationTimes.GetImpactTime());
         if (moveEvent.CheckResurrection() == true)
         {
-            SummonsDefeatedContainer.gameObject.SetActive(false);
+            SummonsDefeatedContainer.gameObject.SetActive(removingSummons ? true : false);
         }
-        SummonsContainer.gameObject.SetActive(true);
+        if (removingSummons == true)
+        {
+            SummonsContainer.gameObject.SetActive(false);
+        }
+        else
+        {
+            SummonsContainer.gameObject.SetActive(true);
+        }
 
         yield return new WaitUntil(() => SpawnedDefenseImages.Count == 0);
         DefenseCoroutines.Clear();

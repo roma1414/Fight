@@ -3568,7 +3568,7 @@ public class Fight : MonoBehaviour
 
                 mWriter.WriteLine(resultString);
                 yield return DynamicWindow.DisplayDefeatedFighter(fighter, resultString, showFighterCollapse);
-                RemoveFighter(fighter);
+                yield return RemoveFighter(fighter);
             }
         }
 
@@ -3603,10 +3603,10 @@ public class Fight : MonoBehaviour
         }
     }
 
-    public void RemoveFighter(Fighter fighter)
+    public IEnumerator RemoveFighter(Fighter fighter)
     {
         RetainDefeatedFighter(fighter);
-        RemoveSummons(fighter);
+        yield return RemoveSummons(fighter);
 
         switch (fighter.GetTeam())
         {
@@ -3624,9 +3624,12 @@ public class Fight : MonoBehaviour
         Fighters.Remove(fighter);
     }
 
-    public void RemoveSummons(Fighter fighter)
+    public IEnumerator RemoveSummons(Fighter fighter)
     {
         List<Fighter> theirSummons = new List<Fighter>();
+        MoveEvent moveEvent = new MoveEvent();
+        moveEvent.AddFighter(fighter);
+
         int i = 0;
         while (i < Summons.Count)
         {
@@ -3635,6 +3638,7 @@ public class Fight : MonoBehaviour
             if (summon.GetSummoners().Contains(fighter))
             {
                 theirSummons.AddRange(summon.GetSummoned());
+                moveEvent.AddMove(summon.GetMove());
                 Summons.RemoveAt(i);
             }
             else
@@ -3652,6 +3656,13 @@ public class Fight : MonoBehaviour
             teamList.Remove(summoned);
             Fighters.Remove(summoned);
         }
+
+        if (theirSummons.Count > 0)
+        {
+            yield return DynamicWindow.DisplaySummoning(moveEvent, theirSummons, true);
+        }
+
+        yield break;
     }
 
     private IEnumerator Start()

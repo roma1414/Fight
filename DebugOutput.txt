@@ -11,28 +11,51 @@ Necromancer   Overall: 8.48  Health: 100  Mana: 220  Health Co = 1
 ###################################################################
 ###################################################################
 
-Necromancer uses Summon Skeleton!
+Necromancer uses Summon Skeleton Hero!
 
 
 Round 2
 
-Lightning Blade  +  Fire Mage  +  Katerina  vs  Necromancer  +  Skeleton
+Lightning Blade  +  Fire Mage  +  Katerina  vs  Necromancer  +  Skeleton Hero
 
 Lightning Blade   Overall: 7.145294  Health: 100  Mana: 220  Health Co = 1
 Fire Mage   Overall: 8.41  Health: 100  Mana: 220  Health Co = 1
 Katerina   Overall: 8.558824  Health: 100  Mana: 220  Health Co = 1
 
-Necromancer   Overall: 8.408  Health: 100  Mana: 212  Health Co = 1
+Necromancer   Overall: 8.183  Health: 100  Mana: 187  Health Co = 1
+Skeleton Hero   Overall: 6.157647  Health: 100  Mana: 80  Health Co = 1
+
+###################################################################
+###################################################################
+
+Skeleton Hero uses Slash against Katerina!
+It misses Katerina!
+Necromancer uses Summon Skeleton!
+
+
+Round 3
+
+Lightning Blade  +  Fire Mage  +  Katerina  vs  Necromancer  +  Skeleton Hero  +  Skeleton
+
+Lightning Blade   Overall: 7.145294  Health: 100  Mana: 220  Health Co = 1
+Fire Mage   Overall: 8.41  Health: 100  Mana: 220  Health Co = 1
+Katerina   Overall: 8.558824  Health: 100  Mana: 220  Health Co = 1
+
+Necromancer   Overall: 8.111  Health: 100  Mana: 179  Health Co = 1
+Skeleton Hero   Overall: 6.155147  Health: 100  Mana: 79  Health Co = 1
 Skeleton   Overall: 4.01  Health: 100  Mana: 80  Health Co = 1
 
 ###################################################################
 ###################################################################
 
-Skeleton uses Straight Punch against Lightning Blade!
+Skeleton Hero uses Slash against Lightning Blade!
 It misses Lightning Blade!
+Skeleton uses Straight Punch against Katerina!
+It misses Katerina!
 Lightning Blade, Fire Mage, and Katerina use Lightning Blast, Fireball, and Wind Scythe against Necromancer!
-It hits Necromancer and does 197 damage!
+It hits Necromancer and does 199 damage!
 Necromancer is defeated!
+Skeleton Hero disappears!
 Skeleton disappears!
 
 ###################################################################
@@ -40,7 +63,7 @@ Skeleton disappears!
 
 The fight is over!
 Team 1 wins!
-Number of rounds: 2
+Number of rounds: 3
 Surviving fighters:
 
 Lightning Blade  Health: 100  Mana: 195
