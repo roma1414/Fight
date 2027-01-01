@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: FlameLance_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 1130838782788587566, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -2159438533172439384, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 1168853595989528407, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -2423494618980317744, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 7419899133466336793, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 7108966013976911614, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 1299305785524675371, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 2900961654307575224, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 896165873843238777, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -6767824965271059409, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -357123123511748337, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 8414260152059538984, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -8738607118854653467, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 6127561444258824014, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: 8809149047908226765, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  - {fileID: -499206287968431397, guid: 5032c931e040441f6a75e91e536e5a08, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 11

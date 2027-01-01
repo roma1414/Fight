@@ -3249,6 +3249,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &523091934 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4941131483449042336, guid: 0a2faa069bb7c409087fb7a69f9129cb, type: 3}
+  m_PrefabInstance: {fileID: 5707582397636231493}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &525911624
 GameObject:
   m_ObjectHideFlags: 0
@@ -5973,17 +5984,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: 0, y: 0, z: 0, w: 0}
   m_Softness: {x: 0, y: 0}
---- !u!114 &898992118 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
-  m_PrefabInstance: {fileID: 6504874435088330228}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &908108378
 GameObject:
   m_ObjectHideFlags: 0
@@ -6268,17 +6268,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd73d84f571a443aaad31702303b2512, type: 3}
---- !u!114 &939399490 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
-  m_PrefabInstance: {fileID: 5374974486738129342}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &957128925
 GameObject:
   m_ObjectHideFlags: 0
@@ -8214,6 +8203,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1292102975}
   m_CullTransparentMesh: 1
+--- !u!114 &1294170115 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8987420360953825968, guid: cd73d84f571a443aaad31702303b2512, type: 3}
+  m_PrefabInstance: {fileID: 933464908}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &1295120143
 GameObject:
   m_ObjectHideFlags: 0
@@ -12853,11 +12853,11 @@ MonoBehaviour:
   NarutoMode: 0
   Teams: 2
   Team1:
-  - {fileID: 939399490}
   - {fileID: 175420731}
-  - {fileID: 312144939}
+  - {fileID: 523091934}
   Team2:
-  - {fileID: 898992118}
+  - {fileID: 312144939}
+  - {fileID: 1294170115}
   Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}

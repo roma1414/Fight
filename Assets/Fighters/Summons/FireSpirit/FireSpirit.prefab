@@ -68,9 +68,12 @@ MonoBehaviour:
   Traits: 
   Moves:
   - {fileID: 11400000, guid: 3a9d010988cade8489beef962a949ca9, type: 2}
-  - {fileID: 11400000, guid: 28c53b5eb0f824e3cb1d959ec13c4b4e, type: 2}
+  - {fileID: 11400000, guid: 7eab3cdcddf624f84a5773993315a8ca, type: 2}
   - {fileID: 11400000, guid: d0d9c696314964874bed4e6bf719ab8e, type: 2}
   - {fileID: 11400000, guid: 3b2e4194d981746b7811ed2235b6baf9, type: 2}
   - {fileID: 11400000, guid: 5c7dcfc142d5a4211a2025e7ebe7e6fe, type: 2}
   - {fileID: 11400000, guid: 4a9543fa68a7a4a77913fa8a8a13b6e9, type: 2}
+  - {fileID: 11400000, guid: 075aa7820967345b7ac8c3100aadd73d, type: 2}
+  - {fileID: 11400000, guid: d13c6a8f918194cc0a7976e35d54ab00, type: 2}
+  - {fileID: 11400000, guid: ce37810029df0447c88dc47e8e8211fe, type: 2}
   DodgeColor: {r: 1, g: 0.39607844, b: 0, a: 1}

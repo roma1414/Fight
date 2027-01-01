@@ -1,0 +1,15 @@
+Edit the ATTACHED 4 x 4 Flame Lance sprite atlas. This is a precise edit of the attached design, not a redesign. Preserve its 16 frames, 4-column by 4-row order, recognizable elongated golden fire spear, barbed pointed spearhead, hot thin white-yellow shaft, orange/red flame textures and formation-to-launch-to-impact-to-embers sequence.
+
+Make ONLY these requested changes:
+1. Make spear creation a little more dramatic: during frames 1-5, bright orange/gold flame tongues SPIT OUT TO BOTH SIDES from the forming lance, sweeping left and right like short fiery wings. Add a few energetic sparks and a compact ignition flare as the spear takes shape. The side flames should grow with formation then retract before launch. These are actual distinct flame ribbons and jets with transparent gaps, NOT a large fog cloud, not smoke, and not another spear.
+2. The lance must hit the invisible target just ABOVE THE CENTER of each 512-square cell: impact anchor at local pixel (256,220), 36 pixels above the middle. Move the contact flashes and main burst to that anchor, and adjust the projectile's approach so it reaches that spot. Do not strike near the top edge.
+
+Production layout: ONE transparent square RGBA PNG atlas, ideally 2048 x 2048, exactly FOUR columns and FOUR rows of equal 512 x 512 cells. No labels, no text, no numbers, no borders, no visible grid lines or gutters. All effects stay within their own cell with clear transparent margins.
+
+Local coordinates below are within each 512 x 512 cell, origin top-left:
+Row 1: 01 tiny ignition near (256,460), small sparks spit to sides. 02 short forming spear low in frame with short left/right flame jets. 03 longer forming spear with stronger curved side flame tongues. 04 complete spear low in frame, tip around y=330 and tail around y=475, most dramatic brief side-flame flare.
+Row 2: 05 same fully formed spear near bottom with retreating side flames. 06 fully formed spear hovering low, minimal residual sparks, coherent pointed design. 07 spear launches upward, tip near y=305, shaft and narrow tail below. 08 further upward flight, tip near y=265.
+Row 3: 09 tip approaches y=230, thin fire trail below. 10 contact spark AT (256,220), spear shaft below. 11 brighter contact star AT (256,220). 12 spear fragments into a compact fiery burst centered AT (256,220).
+Row 4: 13 full fire-petal impact burst centered AT (256,220). 14 dissolving flame ribbons around that point. 15 sparse orange embers around that point. 16 two faint dying cinders around that point, almost empty.
+
+No caster, no enemy, no target silhouette, no hands, no floor, no scenery or shadows. Upper portions of formation frames remain empty. Preserve the transparent background and soft flame-edge alpha. Fully transparent negative spaces between flame tongues and around all sprites. No opaque black, gray, white or checkerboard backdrop; no giant colored haze.

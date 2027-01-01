@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Tsunami Wall
   Level: 9
-  Mana: 33
+  Mana: 32
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 4

@@ -1,0 +1,50 @@
+{
+  "duration_seconds" : 1.3333333333333333,
+  "frame_count" : 16,
+  "ground_anchor_top_origin" : [
+    256,
+    465
+  ],
+  "preview_extra_final_hold_seconds" : 0.5,
+  "preview_frame_durations_seconds" : [
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.57999999999999996
+  ],
+  "recommended_fps" : 12,
+  "segments" : [
+    {
+      "first_frame" : 1,
+      "last_frame" : 4,
+      "name" : "circle tracing and charge"
+    },
+    {
+      "first_frame" : 5,
+      "last_frame" : 8,
+      "name" : "upward eruption"
+    },
+    {
+      "first_frame" : 9,
+      "last_frame" : 11,
+      "name" : "towering pillar"
+    },
+    {
+      "first_frame" : 12,
+      "last_frame" : 16,
+      "name" : "decay and embers"
+    }
+  ]
+}

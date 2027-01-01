@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: PyrePillar_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 6356981066336954486, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -568347122005860924, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -6708449177933252574, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 7683202408457126682, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -5528717269905326694, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 9186044864619960257, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -8238847529783545117, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 1966743832877437992, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 7242752143387834745, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -1468641995515176840, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 3210859148350989199, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -1364620810089026553, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 5846379207212573884, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 1877683672913417962, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: -4506370748974177408, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  - {fileID: 5436124330570351362, guid: 2f70ea2a13dc34740a6fcb4db32f7800, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 5

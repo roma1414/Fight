@@ -1,0 +1,35 @@
+Use case: stylized-concept.
+Asset type: Flashfire spell animation spritesheet for a 2D fantasy RPG, composited over an existing target fighter.
+
+Create ONE square transparent RGBA PNG atlas, ideally 2048 x 2048, arranged in an EXACT FOUR-COLUMN by FOUR-ROW grid of 16 equal 512 x 512 cells. Frames read LEFT TO RIGHT, TOP TO BOTTOM. No labels, numbers, grid lines, borders or gutters.
+
+Spell: a TINY glowing fire spark floats up toward an invisible target, stops and hovers briefly, then detonates in a SUDDEN ENORMOUS FIRE EXPLOSION. The dramatic contrast between an innocent tiny spark and the instantaneous huge blast is essential. The pause must be clear. Do not slowly grow the spark into a fireball before exploding.
+
+Style: polished hand-painted cartoon fantasy game VFX, crisp expressive silhouettes, orange-red fire, golden-yellow inner flames, hot creamy-white highlights, soft transparent glow very close to the flames. Dynamic flame petals, radial blast streaks and scattered embers. No heavy smoke, no broad background haze.
+
+FIXED FRONT VIEW. No person, no enemy or target silhouette, no caster, no hands, no scenery, floor or shadows. Draw only the spell. The invisible target's hit point is local (256,220), just above the center of each 512-square cell.
+The spark's actual bright body is ONLY about 10-14 pixels across (at most 28 pixels including its soft glow and tiny tail), not a large flame. The later explosion is about 360-400 pixels across, centered at (256,220). Keep ALL flames, fragments and glow inside their own cells, with at least 20 pixels of fully transparent space at the edges. Natural complete flame tips, no cut-off shapes.
+
+EXACT SEQUENCE:
+ROW 1, tiny floating spark:
+01: one tiny orange-gold ember at (245,425), mostly empty frame, short faint wisp underneath.
+02: same tiny spark floats to (250,380), subtle curved flickering tail.
+03: same tiny spark at (260,335), keep it tiny.
+04: same tiny spark at (268,290), still tiny, very short drifting trail.
+ROW 2, arrival and clear pause:
+05: tiny spark floats to (262,250).
+06: tiny spark reaches (256,220), its destination.
+07: spark HOLDS STILL at (256,220), subtle flicker, identical tiny scale.
+08: spark HOLDS STILL at (256,220), subtle flicker, identical tiny scale, frame remains almost entirely empty.
+ROW 3, pause then instantaneous detonation:
+09: tiny spark STILL at (256,220), a brighter white-hot pinpoint at its center, no growth and no large halo.
+10: SUDDEN massive yellow-white radial flash centered at (256,220), about 280 pixels across with sharp short orange flame rays.
+11: huge full fire explosion centered at (256,220), about 360 pixels across, bright hot center and dramatically curling orange-red flame petals.
+12: explosive expansion to 400 pixels across, long radial flame tongues and fragments, complete tips within x=48..464 and y=20..428; many irregular transparent openings.
+ROW 4, blast breaks apart:
+13: a broken expanding crown of separate curved fire ribbons around the SAME center (256,220), hollowing center with transparent gaps.
+14: separated smaller flame fragments and sparks drifting outward, mostly transparent center.
+15: scattered dim orange cinders around the target point, mostly empty.
+16: nearly empty, two or three very faint tiny dying embers near (256,220).
+
+True transparent background including all empty areas and holes between flame strands. No opaque black, white, gray or checkerboard backdrop. One coherent aligned animation, not unrelated fire icons. The tiny spark stays tiny until the abrupt frame-10 explosion.

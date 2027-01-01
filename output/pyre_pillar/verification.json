@@ -1,0 +1,241 @@
+{
+  "atlas_grid" : [
+    4,
+    4
+  ],
+  "atlas_size" : [
+    2048,
+    2048
+  ],
+  "frame_count" : 16,
+  "frame_size" : [
+    512,
+    512
+  ],
+  "frames" : [
+    {
+      "alpha_32_bounds" : [
+        129,
+        464,
+        373,
+        495
+      ],
+      "file" : "Pyre_Pillar_01.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 52439,
+      "transparent_pixels" : 209705,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        109,
+        404,
+        405,
+        495
+      ],
+      "file" : "Pyre_Pillar_02.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 83132,
+      "transparent_pixels" : 179012,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        104,
+        386,
+        408,
+        496
+      ],
+      "file" : "Pyre_Pillar_03.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 89372,
+      "transparent_pixels" : 172772,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        99,
+        345,
+        409,
+        497
+      ],
+      "file" : "Pyre_Pillar_04.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 115470,
+      "transparent_pixels" : 146674,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        103,
+        256,
+        410,
+        507
+      ],
+      "file" : "Pyre_Pillar_05.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 161352,
+      "transparent_pixels" : 100792,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        102,
+        213,
+        408,
+        507
+      ],
+      "file" : "Pyre_Pillar_06.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 199171,
+      "transparent_pixels" : 62973,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        102,
+        99,
+        408,
+        507
+      ],
+      "file" : "Pyre_Pillar_07.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 224407,
+      "transparent_pixels" : 37737,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        101,
+        32,
+        406,
+        507
+      ],
+      "file" : "Pyre_Pillar_08.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 223205,
+      "transparent_pixels" : 38939,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        107,
+        23,
+        409,
+        509
+      ],
+      "file" : "Pyre_Pillar_09.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 218051,
+      "transparent_pixels" : 44093,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        105,
+        23,
+        409,
+        496
+      ],
+      "file" : "Pyre_Pillar_10.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 229217,
+      "transparent_pixels" : 32927,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        101,
+        23,
+        407,
+        495
+      ],
+      "file" : "Pyre_Pillar_11.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 231776,
+      "transparent_pixels" : 30368,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        102,
+        23,
+        405,
+        494
+      ],
+      "file" : "Pyre_Pillar_12.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 221888,
+      "transparent_pixels" : 40256,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        109,
+        23,
+        405,
+        490
+      ],
+      "file" : "Pyre_Pillar_13.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 222708,
+      "transparent_pixels" : 39436,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        113,
+        37,
+        399,
+        486
+      ],
+      "file" : "Pyre_Pillar_14.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 231719,
+      "transparent_pixels" : 30425,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        113,
+        62,
+        391,
+        483
+      ],
+      "file" : "Pyre_Pillar_15.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 219978,
+      "transparent_pixels" : 42166,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        292,
+        366,
+        302,
+        377
+      ],
+      "file" : "Pyre_Pillar_16.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 72335,
+      "transparent_pixels" : 189809,
+      "width" : 512
+    }
+  ]
+}

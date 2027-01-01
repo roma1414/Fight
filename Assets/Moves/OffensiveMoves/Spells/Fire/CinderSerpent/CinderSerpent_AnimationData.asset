@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: CinderSerpent_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 7449702076933454555, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 2388826218515739725, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -2513334045893697109, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -6986637135024349200, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -2925938993429721194, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -1787562087227443977, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -7350351474615068612, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -7506472675563062020, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 1013897404574585798, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 8884325851387358802, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -6025700541837421232, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -12360295929196396, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 1130663955392141737, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 2356641424450685081, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 619403504453877438, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: 4218716079548098157, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 10

@@ -424,49 +424,42 @@ public class SelectMoveWindow : MonoBehaviour
         moveEvent.SetMoveType(SelectedMove.GetMoveType());
 
         moveEvent.SetTargetType(SelectedMove.GetTargetType());
-        if (SelectedMove == ProtectMove)
+        switch (SelectedTarget.GetTargetType())
         {
-            moveEvent.AddTarget(SelectedFighter);
-        }
-        else
-        {
-            switch (SelectedTarget.GetTargetType())
-            {
-                case Enums.TargetType.Enemy:
-                case Enums.TargetType.EnemiesWithStatuses:
-                case Enums.TargetType.TeamMember:
-                case Enums.TargetType.TeamMembersWithStatuses:
-                case Enums.TargetType.DeadFighter:
-                    moveEvent.AddTarget(SelectedTarget.GetFighterTarget());
+            case Enums.TargetType.Enemy:
+            case Enums.TargetType.EnemiesWithStatuses:
+            case Enums.TargetType.TeamMember:
+            case Enums.TargetType.TeamMembersWithStatuses:
+            case Enums.TargetType.DeadFighter:
+                moveEvent.AddTarget(SelectedTarget.GetFighterTarget());
+                break;
+            case Enums.TargetType.EnemyTeam:
+                {
+                    List<Fighter> enemyTeam = Fight.GetTeamList(SelectedTarget.GetTargetTeam());
+                    moveEvent.AddTargets(enemyTeam);
+                    moveEvent.SetTargetTeam(SelectedTarget.GetTargetTeam());
                     break;
-                case Enums.TargetType.EnemyTeam:
-                    {
-                        List<Fighter> enemyTeam = Fight.GetTeamList(SelectedTarget.GetTargetTeam());
-                        moveEvent.AddTargets(enemyTeam);
-                        moveEvent.SetTargetTeam(SelectedTarget.GetTargetTeam());
-                        break;
-                    }
-                case Enums.TargetType.AllEnemies:
-                    {
-                        List<Fighter> enemies = AI.GetEnemies(Fight, SelectedFighter);
-                        moveEvent.AddTargets(enemies);
-                        break;
-                    }
-                case Enums.TargetType.Team:
-                    {
-                        moveEvent.SetTargetTeam(SelectedTarget.GetTargetTeam());
-                        List<Fighter> team = Fight.GetTeamList(SelectedFighter.GetTeam());
-                        moveEvent.AddTargets(team);
-                        moveEvent.SetTargetTeam(SelectedFighter.GetTeam());
-                        break;
-                    }
-                case Enums.TargetType.Self:
-                    moveEvent.AddTarget(SelectedFighter);
+                }
+            case Enums.TargetType.AllEnemies:
+                {
+                    List<Fighter> enemies = AI.GetEnemies(Fight, SelectedFighter);
+                    moveEvent.AddTargets(enemies);
                     break;
-                default:
-                    Debug.LogError("Error! Unexpected SelectedTarget.GetTargetType() in GetUserMoveEvent!");
+                }
+            case Enums.TargetType.Team:
+                {
+                    moveEvent.SetTargetTeam(SelectedTarget.GetTargetTeam());
+                    List<Fighter> team = Fight.GetTeamList(SelectedFighter.GetTeam());
+                    moveEvent.AddTargets(team);
+                    moveEvent.SetTargetTeam(SelectedFighter.GetTeam());
                     break;
-            }
+                }
+            case Enums.TargetType.Self:
+                moveEvent.AddTarget(SelectedFighter);
+                break;
+            default:
+                Debug.LogError("Error! Unexpected SelectedTarget.GetTargetType() in GetUserMoveEvent!");
+                break;
         }
 
         onMoveEventSelected(moveEvent);
@@ -732,6 +725,9 @@ public class SelectMoveWindow : MonoBehaviour
     public void OnSkipClickEvent()
     {
         SelectedMove = ProtectMove;
+        SelectedTarget = new Target();
+        SelectedTarget.SetFighterTarget(SelectedFighter);
+        SelectedTarget.SetTargetType(Enums.TargetType.Self);
         Advance = true;
     }
 

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Fire Tempest Wall
   Level: 9
-  Mana: 25
+  Mana: 24
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 6

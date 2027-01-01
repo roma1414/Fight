@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: CinderSerpent_Loop
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 8884325851387358802, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -6025700541837421232, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -12360295929196396, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  - {fileID: -6025700541837421232, guid: c05073ea3b26543c9a42b483d1048113, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 0

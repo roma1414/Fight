@@ -1,0 +1,52 @@
+{
+  "duration_seconds" : 1,
+  "flash_frame_1_based" : 4,
+  "flash_to_full_strength_seconds" : 0.125,
+  "flash_to_near_full_height_seconds" : 0.0625,
+  "frame_count" : 16,
+  "full_strength_frame_1_based" : 6,
+  "near_full_height_eruption_frame_1_based" : 5,
+  "preview_extra_final_hold_seconds" : 0.5,
+  "preview_frame_durations_seconds" : [
+    0.059999999999999998,
+    0.059999999999999998,
+    0.070000000000000007,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.070000000000000007,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.070000000000000007,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.059999999999999998,
+    0.070000000000000007,
+    0.56000000000000005
+  ],
+  "recommended_fps" : 16,
+  "segments" : [
+    {
+      "first_frame" : 1,
+      "last_frame" : 4,
+      "name" : "summoning sigil and flash"
+    },
+    {
+      "first_frame" : 5,
+      "last_frame" : 6,
+      "name" : "explosive upward burst"
+    },
+    {
+      "first_frame" : 7,
+      "last_frame" : 11,
+      "name" : "massive pillar"
+    },
+    {
+      "first_frame" : 12,
+      "last_frame" : 16,
+      "name" : "breakup and embers"
+    }
+  ],
+  "sigil_front_edge_y" : 480
+}

@@ -29,6 +29,17 @@ public class Hit
     public List<Move> GetDefensiveMoves() { return DefensiveMoves; }
     public List<Fighter> GetDefenders() { return Defenders; }
     public Enums.HitResult GetResult() { return Result; }
+
+    public float GetTotalManaUsed()
+    {
+        float totalManaUsed = 0;
+        foreach (Move defensiveMove in DefensiveMoves)
+        {
+            totalManaUsed += defensiveMove.GetMana();
+        }
+        return totalManaUsed;
+    }
+    
     public void SetDamage(int damage) { Damage = damage; }
     public void SetDefenders(List<Fighter> defenders) { Defenders = defenders; }
     public void SetDefensiveMoves(List<Move> defensiveMoves) { DefensiveMoves = defensiveMoves; }

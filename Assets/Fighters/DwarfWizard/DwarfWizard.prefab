@@ -51,7 +51,7 @@ MonoBehaviour:
   Speed: 3
   Strength: 7
   Intelligence: 7
-  Projectile: 1
+  Projectile: 2
   DamageResistance: 0.35
   Mana: 220
   MaxMana: 220
@@ -75,4 +75,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 81d83b0ac27a74f84adfc8484fdc0778, type: 2}
   - {fileID: 11400000, guid: adc5f9dbc27d24706b71bfcfd9f5431d, type: 2}
   - {fileID: 11400000, guid: 5cac230636c8f496b91d050a0f1e684b, type: 2}
+  - {fileID: 11400000, guid: d5c261949d4dbe740a33d1e39b3ff7e8, type: 2}
+  - {fileID: 11400000, guid: d866fa33696e44ff18f6d7035f88c571, type: 2}
   DodgeColor: {r: 0.3333333, g: 0.4196079, b: 0.1843137, a: 1}

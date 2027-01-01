@@ -1,0 +1,34 @@
+Edit the referenced Flame Lance spritesheet to correct the spell's POSITION and ACTION. Keep the same narrow fiery spear design, golden spearhead, white-hot straight shaft, orange flame edges, polished cartoon RPG VFX style, true transparent background and exact 4-column x 4-row regular grid of 16 square cells. The reference is design reference and edit target; replace its earlier motion with the following sequence.
+
+Each cell is a 512 x 512 animation canvas. Coordinates below are LOCAL to each cell, measured from its top-left. This spell is an effect overlaid on a fighter; no fighter, enemy, caster or hands may be drawn.
+
+CRITICAL GEOMETRY:
+- Formation and aiming happen NEAR THE VERY BOTTOM. The FULL formed lance is compact, 125 pixels tall, with its TIP at (256,355) and tail at (256,480). Its entire body is in the BOTTOM THIRD, not the center. Leave the top two thirds of every formation/hover cell COMPLETELY EMPTY and transparent.
+- During the aiming hover the lance stays in that same bottom position. Subtle flickering flames and tiny +/-3 degree aiming adjustments around its tail are enough; do NOT raise it early.
+- It then shoots vertically UPWARD toward the unseen target.
+- The hit location is exactly (256,220): JUST ABOVE THE MIDDLE of the square, not at the top. The impact burst must be centered there. Preserve transparent space above and below.
+
+16 keyframes, left to right then next row:
+ROW 1 = formation near bottom:
+01: tiny ignition ember at (256,468).
+02: growing tiny point and short fiery shaft from y=425 to 480.
+03: longer fire spear takes shape from y=390 to 480.
+04: complete compact slender spear, tip y=355, tail y=480.
+ROW 2 = four aiming hover poses, all NEAR BOTTOM with empty upper two thirds:
+05: same complete compact spear, tip near (253,355), tail (256,480), faint fire flicker.
+06: same pose, tip (256,354), tail (256,480), different subtle flame flicker.
+07: same pose, tip near (259,355), tail (256,480), tiny aiming adjustment.
+08: locks aim straight at (256,220), tip (256,355), tail (256,480), bright core, still held low.
+ROW 3 = flight and first impact:
+09: launch upward, tip y=330, tail y=455, narrow downward jet ending before y=486.
+10: fast upward travel, tip y=280, tail y=405, thin downward fire trail.
+11: tip reaches (256,220), tail y=345, SMALL sharp contact spark right at the tip at y=220.
+12: impact flash centered at (256,220), compact irregular fiery star about 110 pixels across, shaft begins breaking apart below it.
+ROW 4 = impact then decay:
+13: full impact burst centered exactly at (256,220), about 160 pixels across, flame fragments radiate around that point, no intact spear.
+14: smaller separate flame ribbons and sparks centered near (256,220).
+15: a few small orange embers around (256,220).
+16: almost empty, two faint tiny dying cinders near (256,220).
+
+Aiming poses 05-08 will be held/repeated for one second in the exported animation; draw them consistently without premature flight.
+Keep every sprite inside its own cell. Lances are THIN with a recognizable elongated diamond/barbed spearhead, not thick columns of fire. Minimal glow clinging to the flame, no diffuse haze, no background clouds. All cells are genuinely RGBA transparent, with no colored backdrop, checkerboard, borders, grid lines, labels, numbers, ground or shadows. Never allow content to bleed into adjacent cells.

@@ -1,0 +1,377 @@
+{
+  "atlas_grid" : [
+    6,
+    4
+  ],
+  "atlas_size" : [
+    3072,
+    2048
+  ],
+  "frame_count" : 24,
+  "frame_size" : [
+    512,
+    512
+  ],
+  "frames" : [
+    {
+      "alpha_32_bounds" : [
+        243,
+        456,
+        268,
+        479
+      ],
+      "file" : "Flame_Lance_01.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 1262,
+      "source_keyframe" : 1,
+      "transparent_pixels" : 260882,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        240,
+        426,
+        272,
+        480
+      ],
+      "file" : "Flame_Lance_02.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 5154,
+      "source_keyframe" : 2,
+      "transparent_pixels" : 256989,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        391,
+        272,
+        479
+      ],
+      "file" : "Flame_Lance_03.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 6852,
+      "source_keyframe" : 3,
+      "transparent_pixels" : 255289,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        240,
+        355,
+        272,
+        479
+      ],
+      "file" : "Flame_Lance_04.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 10867,
+      "source_keyframe" : 4,
+      "transparent_pixels" : 251277,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_05.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 8400,
+      "source_keyframe" : 5,
+      "transparent_pixels" : 253744,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        238,
+        355,
+        274,
+        479
+      ],
+      "file" : "Flame_Lance_06.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 10909,
+      "source_keyframe" : 6,
+      "transparent_pixels" : 251235,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_07.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 11558,
+      "source_keyframe" : 7,
+      "transparent_pixels" : 250586,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_08.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 12350,
+      "source_keyframe" : 8,
+      "transparent_pixels" : 249794,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_09.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 8400,
+      "source_keyframe" : 5,
+      "transparent_pixels" : 253744,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        238,
+        355,
+        274,
+        479
+      ],
+      "file" : "Flame_Lance_10.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 10909,
+      "source_keyframe" : 6,
+      "transparent_pixels" : 251235,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_11.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 11558,
+      "source_keyframe" : 7,
+      "transparent_pixels" : 250586,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_12.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 12350,
+      "source_keyframe" : 8,
+      "transparent_pixels" : 249794,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_13.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 8400,
+      "source_keyframe" : 5,
+      "transparent_pixels" : 253744,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        238,
+        355,
+        274,
+        479
+      ],
+      "file" : "Flame_Lance_14.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 10909,
+      "source_keyframe" : 6,
+      "transparent_pixels" : 251235,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_15.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 11558,
+      "source_keyframe" : 7,
+      "transparent_pixels" : 250586,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        355,
+        273,
+        479
+      ],
+      "file" : "Flame_Lance_16.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 12350,
+      "source_keyframe" : 8,
+      "transparent_pixels" : 249794,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        330,
+        274,
+        479
+      ],
+      "file" : "Flame_Lance_17.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 13160,
+      "source_keyframe" : 9,
+      "transparent_pixels" : 248984,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        239,
+        275,
+        274,
+        424
+      ],
+      "file" : "Flame_Lance_18.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 13397,
+      "source_keyframe" : 10,
+      "transparent_pixels" : 248747,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        224,
+        195,
+        278,
+        343
+      ],
+      "file" : "Flame_Lance_19.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 9621,
+      "source_keyframe" : 11,
+      "transparent_pixels" : 252523,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        205,
+        178,
+        305,
+        348
+      ],
+      "file" : "Flame_Lance_20.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 14664,
+      "source_keyframe" : 12,
+      "transparent_pixels" : 247480,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        174,
+        164,
+        325,
+        328
+      ],
+      "file" : "Flame_Lance_21.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 23654,
+      "source_keyframe" : 13,
+      "transparent_pixels" : 238490,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        189,
+        160,
+        323,
+        280
+      ],
+      "file" : "Flame_Lance_22.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 17393,
+      "source_keyframe" : 14,
+      "transparent_pixels" : 244751,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        219,
+        186,
+        293,
+        254
+      ],
+      "file" : "Flame_Lance_23.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 6631,
+      "source_keyframe" : 15,
+      "transparent_pixels" : 255513,
+      "width" : 512
+    },
+    {
+      "alpha_32_bounds" : [
+        234,
+        210,
+        277,
+        230
+      ],
+      "file" : "Flame_Lance_24.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "partial_alpha_pixels" : 4046,
+      "source_keyframe" : 16,
+      "transparent_pixels" : 258098,
+      "width" : 512
+    }
+  ]
+}

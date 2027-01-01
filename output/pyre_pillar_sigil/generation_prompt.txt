@@ -1,0 +1,31 @@
+Edit the referenced Pyre Pillar animation atlas. Keep the polished hand-painted cartoon fantasy fire style, transparent background, fixed ground anchor, and 16-frame FOUR-COLUMN by FOUR-ROW regular grid. Revise the summoning mark, eruption speed, and size as follows.
+
+The plain glowing ellipse must become an unmistakable INTRICATE SUMMONING SIGIL laid flat under the unseen target: two concentric magic circles, a large interlocking angular star/triangles inside, radial spokes, and a band of small geometric arcane rune shapes. Make these patterns clearly visible in the opening frames. No readable lettering. Perspective compresses the circular seal into a wide ellipse on the invisible ground. Center at (256,450) in each 512-square cell, about 365 pixels wide and 75 pixels high. All spaces between luminous lines remain transparent. This is a magical symbol, not a simple ring or a solid glowing disk.
+
+The sigil briefly FLASHES yellow-white, and a DEVASTATING MASSIVE FIRE GEYSER erupts almost instantly upward. Reach full height in only ONE TO TWO FRAMES after the flash, rather than slowly growing through many frames.
+
+At peak the column must take up MOST OF EACH FRAME: about x=45..467 and y=22..488 in each 512 x 512 cell, around 80 percent of frame width and over 90 percent of frame height. A huge broad tall pillar with a violently surging white-yellow core, thick rolling orange-red flames, multiple long spiky tongues rushing upward and sharp upward flame streaks showing extreme speed. Keep a vertical column silhouette with a broad anchored base. It should feel several times more powerful and wider than the reference. All fire tips and sparks stay inside their own cell with clear transparent outer margins.
+
+EXACT 16-FRAME STORY, LEFT TO RIGHT, TOP TO BOTTOM:
+ROW 1, summoning and flash:
+01: dim broken arcane sigil begins appearing at the bottom, inner star and geometric runes already hinted.
+02: complete intricate double-ring summoning sigil with the inner star and rune band glowing orange.
+03: the whole sigil charges bright gold, small flame spikes and upward sparks, patterns still readable.
+04: single brilliant yellow-white FLASH along all sigil lines, with radial sharp flare tips and scattered sparks; the symbol remains an open line design.
+ROW 2, explosive launch and devastating full pillar:
+05: sudden violent column already surges to near the top at y=60, broad roaring base, very long upward flame streaks. The jump from frame 04 must feel explosive, almost instantaneous.
+06: column instantly reaches full height and full width, x45..467 y22..488, massive blast; the sigil is partially visible at its base.
+07: sustained full-size immense fire column, completely different upward-flowing flame shapes, white-yellow interior and thick orange-red sides.
+08: full-size broad pillar with a hot rising surge and long jagged crest; fixed base.
+ROW 3, huge pillar then breakup:
+09: full-size peak power, dense towering inferno covering most of the frame.
+10: another full-size flame motion pose, powerful vertical upward flow.
+11: full-size pillar begins tearing into several long flame tongues at the top while the lower column remains broad.
+12: the huge column breaks into separate towering fire ribbons with transparent openings between them; the sigil begins dimming.
+ROW 4, collapse and dissipation:
+13: several large separated long vertical flame ribbons and embers rising from the base, many transparent gaps.
+14: much smaller flame wisps and fading sigil fragments near the bottom.
+15: sparse embers and two or three very faint fragments of the sigil.
+16: almost completely transparent, just a few tiny dying embers; sigil gone.
+
+Atlas ideally 2048 x 2048 with EXACT 4 x 4 equal 512-square cells. No gutters, grid lines, borders, labels, text or frame numbers. No caster, target, fighter silhouette, hands, scenery, floor texture, smoke or shadows. True RGBA transparency in all empty areas and between the sigil's strokes; no black, gray, white or checkerboard backdrop. No global orange fog or broad background glow.

@@ -1,0 +1,185 @@
+{
+  "atlas_grid" : [
+    4,
+    4
+  ],
+  "atlas_size" : [
+    2048,
+    2048
+  ],
+  "frame_count" : 16,
+  "frame_size" : [
+    512,
+    512
+  ],
+  "frames" : [
+    {
+      "file" : "Flame_Lance_01.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 10231,
+      "transparent_pixels" : 251913,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_02.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 13715,
+      "transparent_pixels" : 248429,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_03.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 11717,
+      "transparent_pixels" : 250427,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_04.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 13155,
+      "transparent_pixels" : 248989,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_05.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 17396,
+      "transparent_pixels" : 244748,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_06.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 18505,
+      "transparent_pixels" : 243639,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_07.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 18265,
+      "transparent_pixels" : 243879,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_08.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 14496,
+      "transparent_pixels" : 247648,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_09.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 17347,
+      "transparent_pixels" : 244797,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_10.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 21202,
+      "transparent_pixels" : 240942,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_11.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 25667,
+      "transparent_pixels" : 236477,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_12.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 30223,
+      "transparent_pixels" : 231921,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_13.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 42950,
+      "transparent_pixels" : 219194,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_14.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 34114,
+      "transparent_pixels" : 228030,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_15.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 13255,
+      "transparent_pixels" : 248889,
+      "width" : 512
+    },
+    {
+      "file" : "Flame_Lance_16.png",
+      "height" : 512,
+      "nontransparent_edge_pixels" : 0,
+      "opaque_pixels" : 0,
+      "partial_alpha_pixels" : 2589,
+      "transparent_pixels" : 259555,
+      "width" : 512
+    }
+  ],
+  "preview_durations_seconds" : [
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.080000000000000002,
+    0.080000000000000002,
+    0.089999999999999997,
+    0.57999999999999996
+  ],
+  "preview_includes_final_hold" : true,
+  "recommended_animation_fps" : 12,
+  "source_size" : [
+    1254,
+    1254
+  ]
+}
