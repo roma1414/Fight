@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Holy Shield
   Level: 8
-  Mana: 33
+  Mana: 25
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 9

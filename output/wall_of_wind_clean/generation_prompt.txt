@@ -1,0 +1,11 @@
+Precise background extraction and alpha cleanup of the ATTACHED WALL OF WIND sprite atlas. This is an edit of the provided frames, not a new spell design.
+
+PROBLEM TO FIX: a pale gray/white fog layer fills the empty regions around the primary wind wall, making the SQUARE CELL PERIMETER visible when the animation is composited in a game. Remove that stray surrounding fog completely. Pixels outside the actual wind wall and its meaningful individual wind ribbons must have ALPHA ZERO. No weak leftover white opacity, no fog veil, no glow cloud, no square gradient, no colored corners.
+
+Preserve all TWELVE original frames, the exact SIX-COLUMN by TWO-ROW reading order, animation progression, wall shape and placement, diagonal spiraling wind bands, icy-white/pale-cyan highlights, gray-blue shading, and wispy details belonging to the primary wall. Keep the earlier growing frames, strong middle wall frames and later fading/dissolving wind ribbons. Preserve semi-transparency inside the actual wind effect so the fighter behind it can show through. Do not replace the wind with an opaque white panel. Do not redraw into a different style, add particles, add smoke, add a floor or a background.
+
+Cut the transparency tightly to the NATURAL WALL SILHOUETTE and each legitimate dissolving ribbon. A short delicate feather at wind edges is fine, but it must quickly reach TRUE ZERO ALPHA. Any empty space between separate wisps must also be transparent. In the last fading frames keep only the sparse wind streaks themselves, removing the surrounding square of mist.
+
+Layout: exact SIX columns by TWO rows, landscape aspect ratio 3:1, ideally 3072 x 1024, with 12 equal square 512 x 512 cells. Each main wall stays large in its cell, centered consistently, with about 12-20 pixels of completely transparent outer clearance. The borders of every cell and the empty corners must be completely transparent. No visible gutters or grid lines. No captions, labels, numbers or text.
+
+Actual RGBA transparency is mandatory. Do not paint an opaque black/white/gray or checkerboard background. The only visible content must be the twelve isolated wind wall sprites with natural boundaries.

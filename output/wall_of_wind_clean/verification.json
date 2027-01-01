@@ -1,0 +1,152 @@
+{
+  "atlas_grid" : [
+    6,
+    2
+  ],
+  "atlas_size" : [
+    3072,
+    1024
+  ],
+  "frame_count" : 12,
+  "frame_size" : [
+    512,
+    512
+  ],
+  "frames" : [
+    {
+      "cleared_source_haze_pixels" : 60721,
+      "file" : "Wall_Of_Wind_01.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 71277,
+      "width" : 512,
+      "zero_alpha_pixels" : 190867
+    },
+    {
+      "cleared_source_haze_pixels" : 46101,
+      "file" : "Wall_Of_Wind_02.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 118713,
+      "width" : 512,
+      "zero_alpha_pixels" : 143431
+    },
+    {
+      "cleared_source_haze_pixels" : 33723,
+      "file" : "Wall_Of_Wind_03.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 146397,
+      "width" : 512,
+      "zero_alpha_pixels" : 115747
+    },
+    {
+      "cleared_source_haze_pixels" : 29894,
+      "file" : "Wall_Of_Wind_04.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 163965,
+      "width" : 512,
+      "zero_alpha_pixels" : 98179
+    },
+    {
+      "cleared_source_haze_pixels" : 27269,
+      "file" : "Wall_Of_Wind_05.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 173965,
+      "width" : 512,
+      "zero_alpha_pixels" : 88179
+    },
+    {
+      "cleared_source_haze_pixels" : 24324,
+      "file" : "Wall_Of_Wind_06.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 179428,
+      "width" : 512,
+      "zero_alpha_pixels" : 82716
+    },
+    {
+      "cleared_source_haze_pixels" : 23248,
+      "file" : "Wall_Of_Wind_07.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 182618,
+      "width" : 512,
+      "zero_alpha_pixels" : 79526
+    },
+    {
+      "cleared_source_haze_pixels" : 28172,
+      "file" : "Wall_Of_Wind_08.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 174146,
+      "width" : 512,
+      "zero_alpha_pixels" : 87998
+    },
+    {
+      "cleared_source_haze_pixels" : 41520,
+      "file" : "Wall_Of_Wind_09.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 149143,
+      "width" : 512,
+      "zero_alpha_pixels" : 113001
+    },
+    {
+      "cleared_source_haze_pixels" : 68273,
+      "file" : "Wall_Of_Wind_10.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 87557,
+      "width" : 512,
+      "zero_alpha_pixels" : 174587
+    },
+    {
+      "cleared_source_haze_pixels" : 79925,
+      "file" : "Wall_Of_Wind_11.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 39239,
+      "width" : 512,
+      "zero_alpha_pixels" : 222905
+    },
+    {
+      "cleared_source_haze_pixels" : 35229,
+      "file" : "Wall_Of_Wind_12.png",
+      "height" : 512,
+      "nonzero_16px_border_pixels" : 0,
+      "nonzero_edge_pixels" : 0,
+      "nonzero_rgb_in_zero_alpha" : 0,
+      "partial_alpha_pixels" : 7339,
+      "width" : 512,
+      "zero_alpha_pixels" : 254805
+    }
+  ],
+  "preview_final_hold_seconds" : 0.5,
+  "preview_fps" : 12,
+  "transparent_border_pixels" : 16
+}

@@ -2321,12 +2321,16 @@ public class Fight : MonoBehaviour
                 }
             }
 
-            if (targetManaUsedAvoid <= targetManaUsedBlock)
+            if (targetManaUsedAvoid < targetManaUsedBlock) //(targetManaUsedAvoid <= targetManaUsedBlock)
             {
                 return avoidMoveHit;
             }
+            else if (targetManaUsedBlock < targetManaUsedAvoid)
+            {
+                return defensiveMovesHit;
+            }
 
-            return defensiveMovesHit;
+            return (avoidMoveHit.GetTotalManaUsed() <= defensiveMovesHit.GetTotalManaUsed()) ? avoidMoveHit : defensiveMovesHit;
         }
 
         return defensiveMovesHit;

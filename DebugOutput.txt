@@ -11,5 +11,5 @@ Skeleton   Overall: 4.01  Health: 100  Mana: 80  Health Co = 1
 ###################################################################
 ###################################################################
 
-Fire Mage and Dwarf Wizard use Throwing Knife and Throwing Knife against Skeleton!
-It's avoided with Katerina's Flight!
+Fire Mage and Dwarf Wizard use Magic Missile and Magic Missile against Skeleton!
+Katerina blocks it with Wall of Wind!

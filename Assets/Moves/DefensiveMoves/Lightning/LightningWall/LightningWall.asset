@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Move
   Name: Lightning Wall
   Level: 7
-  Mana: 18
+  Mana: 14
   RoundsToCast: 0
   UsesPerFight: 0
   CastingSpeed: 8

@@ -5,6 +5,84 @@ TextureImporter:
   - first:
       213: 8593410667358696502
     second: WallOfWind_0
+  - first:
+      213: -2994417523226230455
+    second: WallOfWind_1
+  - first:
+      213: 1744578172831536558
+    second: WallOfWind_2
+  - first:
+      213: -6330931523064554314
+    second: WallOfWind_3
+  - first:
+      213: 1781704673415828121
+    second: WallOfWind_4
+  - first:
+      213: -2060329440235896704
+    second: WallOfWind_5
+  - first:
+      213: 2073809217670286784
+    second: WallOfWind_6
+  - first:
+      213: 4022577137942346493
+    second: WallOfWind_7
+  - first:
+      213: -1799004584102525495
+    second: WallOfWind_8
+  - first:
+      213: -8258616304424668242
+    second: WallOfWind_9
+  - first:
+      213: -2421062833336803088
+    second: WallOfWind_10
+  - first:
+      213: 8836987648421259201
+    second: WallOfWind_11
+  - first:
+      213: -2115924701328243418
+    second: WallOfWind_12
+  - first:
+      213: 3899811666110724508
+    second: WallOfWind_13
+  - first:
+      213: 4577336830439007594
+    second: WallOfWind_14
+  - first:
+      213: -2669061965389621151
+    second: WallOfWind_15
+  - first:
+      213: -2631947664659009791
+    second: WallOfWind_16
+  - first:
+      213: -5682920099567601258
+    second: WallOfWind_17
+  - first:
+      213: 4092295610736544129
+    second: WallOfWind_18
+  - first:
+      213: 5720888828041959290
+    second: WallOfWind_19
+  - first:
+      213: 6647574997594739563
+    second: WallOfWind_20
+  - first:
+      213: 3176439087529281359
+    second: WallOfWind_21
+  - first:
+      213: -5058383351223957446
+    second: WallOfWind_22
+  - first:
+      213: 5455962753230607011
+    second: WallOfWind_23
+  - first:
+      213: -8764386218815539642
+    second: WallOfWind_24
+  - first:
+      213: 5756993625580554714
+    second: WallOfWind_25
+  - first:
+      213: -1913081047722118204
+    second: WallOfWind_26
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -130,9 +208,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 362
-        width: 362
-        height: 362
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -151,20 +229,20 @@ TextureImporter:
       name: WallOfWind_1
       rect:
         serializedVersion: 2
-        x: 362
-        y: 362
-        width: 362
-        height: 362
+        x: 512
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cec801d935ebd4994a29f70082a97255
-      internalID: -1234516301
+      spriteID: 94145e2b021b176d0800000000000000
+      internalID: -2994417523226230455
       vertices: []
       indices: 
       edges: []
@@ -173,20 +251,20 @@ TextureImporter:
       name: WallOfWind_2
       rect:
         serializedVersion: 2
-        x: 724
-        y: 362
-        width: 362
-        height: 362
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: df671fab5b36f43bf8ec9eefa8d8cb0d
-      internalID: 204111837
+      spriteID: ea51682ea9cf53810800000000000000
+      internalID: 1744578172831536558
       vertices: []
       indices: 
       edges: []
@@ -195,20 +273,20 @@ TextureImporter:
       name: WallOfWind_3
       rect:
         serializedVersion: 2
-        x: 1086
-        y: 362
-        width: 362
-        height: 362
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 55450d81a75bf4ef28fe9610d60b2f11
-      internalID: 1249355812
+      spriteID: 6bc1a6e82530428a0800000000000000
+      internalID: -6330931523064554314
       vertices: []
       indices: 
       edges: []
@@ -217,20 +295,20 @@ TextureImporter:
       name: WallOfWind_4
       rect:
         serializedVersion: 2
-        x: 1448
-        y: 362
-        width: 362
-        height: 362
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9918724f4ee414bea999829beaed4181
-      internalID: 67885029
+      spriteID: 9929a99e5f2e9b810800000000000000
+      internalID: 1781704673415828121
       vertices: []
       indices: 
       edges: []
@@ -239,20 +317,20 @@ TextureImporter:
       name: WallOfWind_5
       rect:
         serializedVersion: 2
-        x: 1810
-        y: 362
-        width: 362
-        height: 362
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d334385fc17f34c6a988bf3650fe9816
-      internalID: -813331302
+      spriteID: 080c57a4a4d3863e0800000000000000
+      internalID: -2060329440235896704
       vertices: []
       indices: 
       edges: []
@@ -263,18 +341,18 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cadb22be35a2e491ab29d0362c61e77b
-      internalID: -583401209
+      spriteID: 0cd0b27fe76a7cc10800000000000000
+      internalID: 2073809217670286784
       vertices: []
       indices: 
       edges: []
@@ -283,20 +361,20 @@ TextureImporter:
       name: WallOfWind_7
       rect:
         serializedVersion: 2
-        x: 362
+        x: 512
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 83119e4b0251b4a54b94c41b56fbc209
-      internalID: 1241088089
+      spriteID: dfa39ac289013d730800000000000000
+      internalID: 4022577137942346493
       vertices: []
       indices: 
       edges: []
@@ -305,20 +383,20 @@ TextureImporter:
       name: WallOfWind_8
       rect:
         serializedVersion: 2
-        x: 724
+        x: 1024
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a16b342387b604a15b9eb1fe680e87f4
-      internalID: -1392053843
+      spriteID: 9c5054fbcd6a807e0800000000000000
+      internalID: -1799004584102525495
       vertices: []
       indices: 
       edges: []
@@ -327,20 +405,20 @@ TextureImporter:
       name: WallOfWind_9
       rect:
         serializedVersion: 2
-        x: 1086
+        x: 1536
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f15bb5b33dca842da88642bd9996c725
-      internalID: 830164315
+      spriteID: ea3b4862a30836d80800000000000000
+      internalID: -8258616304424668242
       vertices: []
       indices: 
       edges: []
@@ -349,20 +427,20 @@ TextureImporter:
       name: WallOfWind_10
       rect:
         serializedVersion: 2
-        x: 1448
+        x: 2048
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 396374f2f98714c228ac91d22b222a6f
-      internalID: 850860016
+      spriteID: 0f02f003e28a66ed0800000000000000
+      internalID: -2421062833336803088
       vertices: []
       indices: 
       edges: []
@@ -371,20 +449,20 @@ TextureImporter:
       name: WallOfWind_11
       rect:
         serializedVersion: 2
-        x: 1810
+        x: 2560
         y: 0
-        width: 362
-        height: 362
+        width: 512
+        height: 512
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 584a987dc8eb84ae5bed0b461c734161
-      internalID: -854151571
+      spriteID: 1c7e9a4227943aa70800000000000000
+      internalID: 8836987648421259201
       vertices: []
       indices: 
       edges: []
@@ -393,7 +471,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: fb5811a7a166a4011bbb9dc4a6268210
+    spriteID: 2852da7e5326040bd92006c0a7a250d9
     internalID: 0
     vertices: []
     indices: 
@@ -403,20 +481,20 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":2.0},"gridSpriteSize":{"x":362.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       WallOfWind_0: 8593410667358696502
-      WallOfWind_1: -1234516301
-      WallOfWind_10: 850860016
-      WallOfWind_11: -854151571
-      WallOfWind_2: 204111837
-      WallOfWind_3: 1249355812
-      WallOfWind_4: 67885029
-      WallOfWind_5: -813331302
-      WallOfWind_6: -583401209
-      WallOfWind_7: 1241088089
-      WallOfWind_8: -1392053843
-      WallOfWind_9: 830164315
+      WallOfWind_1: -2994417523226230455
+      WallOfWind_10: -2421062833336803088
+      WallOfWind_11: 8836987648421259201
+      WallOfWind_2: 1744578172831536558
+      WallOfWind_3: -6330931523064554314
+      WallOfWind_4: 1781704673415828121
+      WallOfWind_5: -2060329440235896704
+      WallOfWind_6: 2073809217670286784
+      WallOfWind_7: 4022577137942346493
+      WallOfWind_8: -1799004584102525495
+      WallOfWind_9: -8258616304424668242
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
