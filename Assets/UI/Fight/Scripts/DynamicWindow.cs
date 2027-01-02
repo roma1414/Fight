@@ -1243,7 +1243,7 @@ public class DynamicWindow : MonoBehaviour
             }
 
             // Stop loop animations for any statuses that ended on the target as a result of the attack
-            
+
         }
 
         yield return new WaitForSeconds(.15f);
@@ -1572,34 +1572,6 @@ public class DynamicWindow : MonoBehaviour
         }
     }
 
-    public IEnumerator DisplayTeamIntro(int team)
-    {
-        HidePanels();
-        ConfigureFightWindowForTeam(team);
-        TeamPanel.SetActive(true);
-        StatementTextPanel.SetActive(true);
-        StartFighterPanelStatuses();
-
-        List<float> fighterOveralls = new List<float>();
-        foreach (Fighter fighter in Fight.GetTeamList(team))
-        {
-            fighterOveralls.Add(fighter.GetOverallRating());
-        }
-        StatementTitle.text = $"Team {team}";
-        StatementText.text = $"Overall Rating: {Fight.SumList(fighterOveralls):F1}";
-
-        string animation = GetTeamAnimation();
-        TeamAnimator.Play(animation, 0, 0f);
-        yield return new WaitForSeconds(4f);
-
-        foreach (Fighter fighter in Fight.GetTeamList(team))
-        {
-            yield return DisplayFighterIntro(fighter);
-        }
-        
-        yield break;
-    }
-
     public IEnumerator DisplayFighterIntro(Fighter fighter)
     {
         HidePanels();
@@ -1827,6 +1799,34 @@ public class DynamicWindow : MonoBehaviour
         DefenseCoroutines.Clear();
 
         yield return new WaitForSeconds(.75f);
+    }
+
+    public IEnumerator DisplayTeamIntro(int team)
+    {
+        HidePanels();
+        ConfigureFightWindowForTeam(team);
+        TeamPanel.SetActive(true);
+        StatementTextPanel.SetActive(true);
+        StartFighterPanelStatuses();
+
+        List<float> fighterOveralls = new List<float>();
+        foreach (Fighter fighter in Fight.GetTeamList(team))
+        {
+            fighterOveralls.Add(fighter.GetOverallRating());
+        }
+        StatementTitle.text = $"Team {team}";
+        StatementText.text = $"Overall Rating: {Fight.SumList(fighterOveralls):F1}";
+
+        string animation = GetTeamAnimation();
+        TeamAnimator.Play(animation, 0, 0f);
+        yield return new WaitForSeconds(4f);
+
+        foreach (Fighter fighter in Fight.GetTeamList(team))
+        {
+            yield return DisplayFighterIntro(fighter);
+        }
+        
+        yield break;
     }
 
     public string GetFighterAnimation()
