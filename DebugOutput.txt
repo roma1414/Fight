@@ -1,23 +1,67 @@
 Round 1
 
-Katerina  vs  Skeleton
+Katerina  +  Fire Mage  vs  Lightning Blade  +  Skeleton  vs  Necromancer  +  Paladin
+
 
 Katerina   Overall: 8.558824  Health: 100  Mana: 220  Health Co = 1
+Fire Mage   Overall: 8.41  Health: 100  Mana: 220  Health Co = 1
 
+Lightning Blade   Overall: 7.145294  Health: 100  Mana: 220  Health Co = 1
 Skeleton   Overall: 4.01  Health: 100  Mana: 80  Health Co = 1
 
+Necromancer   Overall: 8.48  Health: 100  Mana: 220  Health Co = 1
+Paladin   Overall: 7.895294  Health: 100  Mana: 180  Health Co = 1
+
 ###################################################################
 ###################################################################
 
-Katerina uses Spiral Fang against Skeleton!
-It hits Skeleton and does 79 damage!
+Paladin uses Holy Blade against Lightning Blade!
+It misses Lightning Blade!
+Lightning Blade uses Lightning Blast against Fire Mage!
+Fire Mage blocks it with Fire Tempest Wall!
+Necromancer uses Drain Health against Fire Mage!
+Fire Mage blocks it with Fire Tempest Wall!
+Katerina and Fire Mage use Spiral Fang and Pyre Pillar against Paladin!
+It hits Paladin and does 93 damage!
 
 
 Round 2
 
-Katerina  vs  Skeleton
+Katerina  +  Fire Mage  vs  Lightning Blade  +  Skeleton  vs  Necromancer  +  Paladin
+
 
 Katerina   Overall: 8.477824  Health: 100  Mana: 202  Health Co = 1
+Fire Mage   Overall: 7.762  Health: 100  Mana: 148  Health Co = 1
 
-Skeleton   Overall: 3.247063  Health: 21  Mana: 80  Health Co = 0.75625
+Lightning Blade   Overall: 7.032794  Health: 100  Mana: 195  Health Co = 1
+Skeleton   Overall: 4.01  Health: 100  Mana: 80  Health Co = 1
 
+Necromancer   Overall: 8.335999  Health: 100  Mana: 204  Health Co = 1
+Paladin   Overall: 5.921357  Health: 7  Mana: 147  Health Co = 0.66875
+
+###################################################################
+###################################################################
+
+Lightning Blade uses Lightning Cut against Katerina!
+Katerina deflects it!
+Necromancer uses Arcane Prison against Lightning Blade!
+It misses Lightning Blade!
+Fire Mage uses Cinder Serpent against Paladin!
+It hits Paladin and does 3 damage!
+Paladin is trapped and unable to move!
+Katerina uses Wind Bullets against Skeleton!
+It hits Skeleton and does 37 damage!
+
+
+Round 3
+
+Katerina  +  Fire Mage  vs  Lightning Blade  +  Skeleton  vs  Necromancer  +  Paladin
+
+
+Katerina   Overall: 8.423823  Health: 100  Mana: 190  Health Co = 1
+Fire Mage   Overall: 7.582  Health: 100  Mana: 128  Health Co = 1
+
+Lightning Blade   Overall: 6.978794  Health: 100  Mana: 183  Health Co = 1
+Skeleton   Overall: 4.01  Health: 63  Mana: 80  Health Co = 1
+
+Necromancer   Overall: 8.174  Health: 100  Mana: 186  Health Co = 1

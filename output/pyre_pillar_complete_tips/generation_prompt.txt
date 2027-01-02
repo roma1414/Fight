@@ -1,9 +1,0 @@
-Make one precise correction to this Pyre Pillar 4 x 4 sprite atlas: RESTORE THE COMPLETE TOPS OF THE FIRE COLUMNS so they stop just below the top of their own cells.
-
-The current column frames have abruptly FLAT CLIPPED TOPS at the cell boundary. Replace those flat cuts with natural COMPLETE FLAME CRESTS: several long tapered jagged orange-red tongues surrounding the yellow-white central flame, all ending visibly in points. The tallest point must end about 18 pixels BELOW the top of its 512 x 512 cell, leaving a small fully transparent gap above it. Every tongue, spark and glow must fit in the same cell. No horizontal straight cut across the fire. Do not simply shrink a flat-topped cropped image; genuinely draw the missing pointed flame crowns.
-
-Preserve EVERYTHING ELSE as closely as possible: the intricate flashing summoning sigil, the very rapid eruption, the massive broad column width covering most of each cell, colors, body textures, fire movement, anchored base, 16 frames, 4-column x 4-row order, and transparent background. Keep the columns around 400-420 pixels wide. Keep the base/sigil near y=480. Slightly shorten the vertical middle of the column only as necessary to fit its restored crest between y=18 and y=480, keeping its huge powerful appearance.
-
-Apply the crest correction to column frames 05-13, including the full-strength frames 06-11 and the long breakup wisps. In every affected frame the fire's top must have an obvious natural silhouette and transparent air above it. Preserve the early sigil-only frames 01-04 and the final fading frames 14-16.
-
-ONE square RGBA PNG, 2048 x 2048 ideally, EXACT FOUR columns by FOUR rows with 16 equal square 512 x 512 cells. No new text, numbers, labels, borders, grid lines, characters, floor, smoke or scenery. Transparent negative space around the fire and between the sigil strokes. No opaque backdrop, no checkerboard, no global haze.

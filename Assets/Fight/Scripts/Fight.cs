@@ -758,7 +758,7 @@ public class Fight : MonoBehaviour
                     fighterPrintString += "  Statuses:";
                     for (int j = 0; j < Team3[i].GetStatuses().Count; j++)
                     {
-                        fighterPrintString += " " + Util.EnumToText(Team3[i].GetStatuses()[i].GetStatusType());
+                        fighterPrintString += " " + Util.EnumToText(Team3[i].GetStatuses()[j].GetStatusType());
                     }
                 }
                 if (theirPowerUpMoves.Count > 0)
