@@ -1,0 +1,114 @@
+[
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 1,
+    "height" : 512,
+    "nontransparent_pixels" : 3451,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 2,
+    "height" : 512,
+    "nontransparent_pixels" : 7744,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 3,
+    "height" : 512,
+    "nontransparent_pixels" : 11951,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 4,
+    "height" : 512,
+    "nontransparent_pixels" : 15258,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 5,
+    "height" : 512,
+    "nontransparent_pixels" : 15648,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 6,
+    "height" : 512,
+    "nontransparent_pixels" : 15050,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 7,
+    "height" : 512,
+    "nontransparent_pixels" : 15540,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 8,
+    "height" : 512,
+    "nontransparent_pixels" : 33152,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 9,
+    "height" : 512,
+    "nontransparent_pixels" : 83430,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 10,
+    "height" : 512,
+    "nontransparent_pixels" : 119358,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 11,
+    "height" : 512,
+    "nontransparent_pixels" : 117623,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 12,
+    "height" : 512,
+    "nontransparent_pixels" : 109563,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 13,
+    "height" : 512,
+    "nontransparent_pixels" : 100307,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 14,
+    "height" : 512,
+    "nontransparent_pixels" : 58138,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 15,
+    "height" : 512,
+    "nontransparent_pixels" : 27187,
+    "width" : 512
+  },
+  {
+    "edge_nontransparent_pixels" : 0,
+    "frame" : 16,
+    "height" : 512,
+    "nontransparent_pixels" : 2464,
+    "width" : 512
+  }
+]

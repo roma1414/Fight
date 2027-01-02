@@ -1241,6 +1241,9 @@ public class DynamicWindow : MonoBehaviour
                 Move move = moves[index];
                 StartFighterPanelBuff(target, move);
             }
+
+            // Stop loop animations for any statuses that ended on the target as a result of the attack
+            
         }
 
         yield return new WaitForSeconds(.15f);

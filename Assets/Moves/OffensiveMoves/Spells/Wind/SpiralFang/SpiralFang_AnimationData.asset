@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d2916c73314bb89a1ff80a53f5c6a, type: 3}
+  m_Name: SpiralFang_AnimationData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationData
+  Frames:
+  - {fileID: 6500088366235003682, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -339815058208670629, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -8940040604464354856, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -2891776232775506274, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -6188996943256060599, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: 3647327026153693322, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -3656935161241685297, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -2356564612119376874, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -797727600911300377, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: 7574059302512158405, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: 603833158899274057, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -2193351288116334644, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: 495753613758017546, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -7593540220118128205, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: -5323519176280712767, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  - {fileID: 2883801318195542820, guid: 41b92550800bf49cda764afc917628bd, type: 3}
+  FramesPerSecond: 12
+  ImpactFrame: 7
