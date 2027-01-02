@@ -2110,17 +2110,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1000, y: 1000}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &312144939 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2429084419416812759, guid: e33f09b20c857454aa6295a971491eb0, type: 3}
-  m_PrefabInstance: {fileID: 8598419501218714352}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &322238531
 GameObject:
   m_ObjectHideFlags: 0
@@ -3249,6 +3238,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &523091934 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4941131483449042336, guid: 0a2faa069bb7c409087fb7a69f9129cb, type: 3}
+  m_PrefabInstance: {fileID: 5707582397636231493}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &525911624
 GameObject:
   m_ObjectHideFlags: 0
@@ -3611,6 +3611,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 577999631}
   m_CullTransparentMesh: 1
+--- !u!114 &578215398 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 13987981516588832, guid: d6959e5de904a41bba33acecbd36f1e4, type: 3}
+  m_PrefabInstance: {fileID: 1791903755187291977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -5973,28 +5984,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: 0, y: 0, z: 0, w: 0}
   m_Softness: {x: 0, y: 0}
---- !u!114 &898992118 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4774210660610818441, guid: cc8b702fbc65f4ac39e0f4193355f54b, type: 3}
-  m_PrefabInstance: {fileID: 6504874435088330228}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
---- !u!114 &900578511 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4246504691402231654, guid: 1111c416372bb4b02a672e8ca46dbb49, type: 3}
-  m_PrefabInstance: {fileID: 1089934232}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &908108378
 GameObject:
   m_ObjectHideFlags: 0
@@ -6279,17 +6268,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd73d84f571a443aaad31702303b2512, type: 3}
---- !u!114 &939399490 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5907968299919404634, guid: ad5cbb835d6964c9288025fa955d4853, type: 3}
-  m_PrefabInstance: {fileID: 5374974486738129342}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4feff7ba81aada2428e3ed14f8e11b54, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fighter
 --- !u!1 &957128925
 GameObject:
   m_ObjectHideFlags: 0
@@ -12873,16 +12851,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Fight
   DebugLevel: 1
   NarutoMode: 0
-  Teams: 3
+  Teams: 2
   Team1:
-  - {fileID: 312144939}
   - {fileID: 175420731}
+  - {fileID: 523091934}
   Team2:
-  - {fileID: 939399490}
+  - {fileID: 578215398}
   - {fileID: 1294170115}
-  Team3:
-  - {fileID: 898992118}
-  - {fileID: 900578511}
+  Team3: []
   MapArt: {fileID: 11400000, guid: 952f3b8e8da5a498b91b01d5b5f4ef0d, type: 2}
   SelectMovePanel: {fileID: 646679249}
   SelectMoveWindow: {fileID: 646679253}

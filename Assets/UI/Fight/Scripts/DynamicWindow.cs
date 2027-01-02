@@ -1217,6 +1217,9 @@ public class DynamicWindow : MonoBehaviour
                 StopAttacks();
             }
         }
+        // End the target's old status loops before starting any new trapping loops.
+        List<Move> statusMoves = StopEndedStatusLoops(target, hitResult);
+
         // Stop attacks that trap the target and begin their loop animations.
         if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartiallyDeflected ||
             hitResult == Enums.HitResult.PartiallyBlocked)
@@ -1241,9 +1244,11 @@ public class DynamicWindow : MonoBehaviour
                 Move move = moves[index];
                 StartFighterPanelBuff(target, move);
             }
+        }
 
-            // Stop loop animations for any statuses that ended on the target as a result of the attack
-
+        if (statusMoves.Count > 0)
+        {
+            StartAttacks(statusMoves, null, AttacksContainer, AttacksPrefab, startFromHit: true, stopExistingAttacks: false);
         }
 
         yield return new WaitForSeconds(.15f);
@@ -1352,6 +1357,9 @@ public class DynamicWindow : MonoBehaviour
                 StopAttacks();
             }
         }
+        // End the target's old status loops before starting any new trapping loops.
+        List<Move> statusMoves = StopEndedStatusLoops(target, hitResult);
+
         // Stop attacks that trap the target and begin their loop animations.
         if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartiallyDeflected ||
             hitResult == Enums.HitResult.PartiallyBlocked)
@@ -1376,6 +1384,11 @@ public class DynamicWindow : MonoBehaviour
                 Move move = moves[index];
                 StartFighterPanelBuff(target, move);
             }
+        }
+
+        if (statusMoves.Count > 0)
+        {
+            StartAttacks(statusMoves, null, TargetAttacksContainer, TargetAttacksPrefab, startFromHit: true, stopExistingAttacks: false);
         }
 
         yield return new WaitForSeconds(.15f);
@@ -2268,9 +2281,12 @@ public class DynamicWindow : MonoBehaviour
         buff.Coroutine = StartCoroutine(PlayStatus(image, animation));
     }
 
-    public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab, bool startFromHit = false)
+    public void StartAttacks(List<Move> moves, List<float> delays, RectTransform container, Image prefab, bool startFromHit = false, bool stopExistingAttacks = true)
     {
-        StopAttacks();
+        if (stopExistingAttacks)
+        {
+            StopAttacks();
+        }
 
         for (int i = 0; i < moves.Count; i++)
         {
@@ -2296,12 +2312,17 @@ public class DynamicWindow : MonoBehaviour
         HorizontalLayoutGroup attacksLayoutGroup = container.GetComponent<HorizontalLayoutGroup>();
         float availableWidthAttacks = container.rect.width - attacksLayoutGroup.padding.left - attacksLayoutGroup.padding.right;
         float totalAttackImageWidths = 0f;
+        int containerAttackCount = 0;
         foreach (AttackAnimation attack in ActiveAttacks)
         {
-            totalAttackImageWidths += attack.Image.rectTransform.rect.width;
+            if (attack.Image.rectTransform.parent == container)
+            {
+                totalAttackImageWidths += attack.Image.rectTransform.rect.width;
+                containerAttackCount++;
+            }
         }
-        float attacksLayoutGroupSpacing = ActiveAttacks.Count > 1
-            ? Mathf.Min(0f, (availableWidthAttacks - totalAttackImageWidths) / (ActiveAttacks.Count - 1))
+        float attacksLayoutGroupSpacing = containerAttackCount > 1
+            ? Mathf.Min(0f, (availableWidthAttacks - totalAttackImageWidths) / (containerAttackCount - 1))
             : 0f;
 
         attacksLayoutGroup.spacing = attacksLayoutGroupSpacing;
@@ -2577,6 +2598,39 @@ public class DynamicWindow : MonoBehaviour
                 Destroy(image.gameObject);
         }
         SpawnedDefenseImages.Clear();
+    }
+
+    private List<Move> StopEndedStatusLoops(Fighter target, Enums.HitResult hitResult)
+    {
+        List<Move> statusMoves = new List<Move>();
+        if (hitResult == Enums.HitResult.Hit || hitResult == Enums.HitResult.PartialHit ||
+            hitResult == Enums.HitResult.PartiallyBlocked || hitResult == Enums.HitResult.PsychicSuccess ||
+            hitResult == Enums.HitResult.PartiallyAvoided)
+        {
+            foreach (Status status in target.GetStatuses())
+            {
+                Enums.StatusType statusType = status.GetStatusType();
+                if (statusType != Enums.StatusType.Trapped && statusType != Enums.StatusType.PsychicParalysis &&
+                    statusType != Enums.StatusType.PsychicControl)
+                {
+                    continue;
+                }
+
+                if (hitResult == Enums.HitResult.PsychicSuccess && statusType == Enums.StatusType.Trapped)
+                {
+                    continue;
+                }
+
+                Move statusMove = status.GetMove();
+                if (statusMove != null && statusMoves.Contains(statusMove) == false)
+                {
+                    StopFighterPanelBuff(target, statusMove);
+                    statusMoves.Add(statusMove);
+                }
+            }
+        }
+
+        return statusMoves;
     }
 
     public void StopFighterPanelBuff(Fighter fighter, Move move)

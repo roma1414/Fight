@@ -1288,7 +1288,7 @@ public class Fight : MonoBehaviour
             yield return DynamicWindow.DisplayAttackAgainstFightersTarget(moveEvent, target, resultString, hit);
         }
 
-        switch (result) // Removes UnderPsychic and Trapped statuses before applying attack statuses. The attack landed or partially landed.
+        switch (result) // Clear old psychic statuses, and traps for non-psychic hits, before applying attack statuses.
         {
             case Enums.HitResult.Hit:
             case Enums.HitResult.PartialHit:
@@ -1298,7 +1298,10 @@ public class Fight : MonoBehaviour
                 {
                     target.RemoveStatus(Enums.StatusType.PsychicControl);
                     target.RemoveStatus(Enums.StatusType.PsychicParalysis);
-                    target.RemoveStatus(Enums.StatusType.Trapped);
+                    if (result != Enums.HitResult.PsychicSuccess)
+                    {
+                        target.RemoveStatus(Enums.StatusType.Trapped);
+                    }
 
                     bool alreadyPrintedTrappedResultString = false;
                     bool alreadyCheckedForTrappedStatus = false;
